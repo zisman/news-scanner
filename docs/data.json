@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T03:00:34+00:00",
+ "updated": "2026-11-30T03:30:24+00:00",
  "feeds": [
   {
    "site": "Ynet",
    "url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
    "ok": true,
    "found": 30,
-   "matched": 23,
+   "matched": 22,
    "error": ""
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.ynet.co.il/Integration/StoryRss1854.xml",
    "ok": true,
    "found": 30,
-   "matched": 19,
+   "matched": 18,
    "error": ""
   },
   {
@@ -124,10 +124,10 @@
   {
    "site": "וואלה",
    "url": "https://rss.walla.co.il/feed/1?type=main",
-   "ok": true,
-   "found": 13,
-   "matched": 9,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "site": "וואלה",
@@ -334,7 +334,7 @@
    "url": "https://sports.yahoo.com/rss/",
    "ok": true,
    "found": 50,
-   "matched": 4,
+   "matched": 5,
    "error": ""
   },
   {
@@ -342,7 +342,7 @@
    "url": "https://sports.yahoo.com/nba/rss/",
    "ok": true,
    "found": 50,
-   "matched": 42,
+   "matched": 40,
    "error": ""
   },
   {
@@ -382,7 +382,7 @@
    "url": "https://www.nytimes.com/athletic/rss/news/",
    "ok": true,
    "found": 100,
-   "matched": 14,
+   "matched": 15,
    "error": ""
   },
   {
@@ -397,8 +397,8 @@
    "site": "ספורט 5",
    "url": "https://news.google.com/rss/search?q=site%3Asport5.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 97,
-   "matched": 10,
+   "found": 99,
+   "matched": 13,
    "error": ""
   },
   {
@@ -406,7 +406,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Asport1.maariv.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 46,
+   "matched": 45,
    "error": ""
   },
   {
@@ -437,7 +437,7 @@
    "site": "כאן",
    "url": "https://news.google.com/rss/search?q=site%3Akan.org.il%20%D7%A1%D7%A4%D7%95%D7%A8%D7%98%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 94,
+   "found": 95,
    "matched": 0,
    "error": ""
   },
@@ -445,8 +445,8 @@
    "site": "כאן",
    "url": "https://news.google.com/rss/search?q=site%3Akan.org.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 82,
-   "matched": 25,
+   "found": 83,
+   "matched": 26,
    "error": ""
   },
   {
@@ -485,7 +485,7 @@
    "site": "The Times of Israel",
    "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20sports%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 18,
+   "found": 16,
    "matched": 1,
    "error": ""
   },
@@ -494,30 +494,30 @@
    "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 32,
+   "matched": 34,
    "error": ""
   },
   {
    "site": "Sports Rabbi",
    "url": "https://www.sportsrabbi.com/feed/",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "found": 10,
+   "matched": 6,
+   "error": ""
   },
   {
    "site": "ESPN",
    "url": "https://news.google.com/rss/search?q=site%3Aespn.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 16,
+   "matched": 19,
    "error": ""
   },
   {
    "site": "NBA.com",
    "url": "https://news.google.com/rss/search?q=site%3Anba.com/news%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 13,
+   "found": 14,
    "matched": 4,
    "error": ""
   },
@@ -525,16 +525,16 @@
    "site": "UEFA.com",
    "url": "https://news.google.com/rss/search?q=site%3Auefa.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 31,
-   "matched": 6,
+   "found": 33,
+   "matched": 7,
    "error": ""
   },
   {
    "site": "EuroLeague",
    "url": "https://news.google.com/rss/search?q=site%3Aeuroleaguebasketball.net%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 100,
-   "matched": 14,
+   "found": 30,
+   "matched": 8,
    "error": ""
   },
   {
@@ -542,22 +542,22 @@
    "url": "https://news.google.com/rss/search?q=site%3Agoal.com/en%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 60,
+   "matched": 58,
    "error": ""
   },
   {
    "site": "BasketNews",
    "url": "https://news.google.com/rss/search?q=site%3Abasketnews.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 100,
-   "matched": 10,
+   "found": 52,
+   "matched": 8,
    "error": ""
   },
   {
    "site": "Reuters",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com/sports%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 100,
+   "found": 99,
    "matched": 12,
    "error": ""
   },
@@ -565,8 +565,8 @@
    "site": "Reuters",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com/world%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 48,
-   "matched": 14,
+   "found": 50,
+   "matched": 15,
    "error": ""
   },
   {
@@ -590,7 +590,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20politics%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 11,
+   "matched": 14,
    "error": ""
   },
   {
@@ -598,7 +598,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20business%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 2,
+   "matched": 3,
    "error": ""
   },
   {
@@ -613,7 +613,7 @@
    "site": "Fox Sports",
    "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
    "ok": true,
-   "found": 12,
+   "found": 13,
    "matched": 0,
    "error": ""
   },
@@ -622,7 +622,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Anbcsports.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 12,
+   "matched": 14,
    "error": ""
   },
   {
@@ -630,14 +630,14 @@
    "url": "https://www.si.com/feed",
    "ok": true,
    "found": 90,
-   "matched": 9,
+   "matched": 6,
    "error": ""
   },
   {
    "site": "The Independent",
    "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.uk/sport%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 95,
+   "found": 56,
    "matched": 17,
    "error": ""
   },
@@ -677,7 +677,7 @@
    "site": "talkSPORT",
    "url": "https://news.google.com/rss/search?q=site%3Atalksport.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 56,
+   "found": 57,
    "matched": 20,
    "error": ""
   },
@@ -741,8 +741,8 @@
    "site": "מקור ראשון",
    "url": "https://news.google.com/rss/search?q=site%3Amakorrishon.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 68,
-   "matched": 16,
+   "found": 65,
+   "matched": 15,
    "error": ""
   },
   {
@@ -773,7 +773,7 @@
    "site": "כלכליסט",
    "url": "https://news.google.com/rss/search?q=site%3Acalcalist.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 78,
+   "found": 68,
    "matched": 13,
    "error": ""
   },
@@ -806,7 +806,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Akikar.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 26,
+   "matched": 28,
    "error": ""
   },
   {
@@ -829,7 +829,7 @@
    "site": "העין השביעית",
    "url": "https://news.google.com/rss/search?q=site%3Athe7eye.org.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 21,
+   "found": 20,
    "matched": 2,
    "error": ""
   },
@@ -845,8 +845,8 @@
    "site": "הכנסת",
    "url": "https://news.google.com/rss/search?q=site%3Aknesset.gov.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 20,
-   "matched": 17,
+   "found": 23,
+   "matched": 20,
    "error": ""
   },
   {
@@ -854,15 +854,15 @@
    "url": "https://news.google.com/rss/search?q=site%3Agov.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 6,
+   "matched": 11,
    "error": ""
   },
   {
    "site": "חדשות מקומיות",
    "url": "https://news.google.com/rss/search?q=%22%D7%A8%D7%90%D7%A9%20%D7%94%D7%A2%D7%99%D7%A8%22%20OR%20%22%D7%A8%D7%90%D7%A9%20%D7%94%D7%9E%D7%95%D7%A2%D7%A6%D7%94%22%20OR%20%22%D7%9E%D7%95%D7%A2%D7%A6%D7%AA%20%D7%94%D7%A2%D7%99%D7%A8%22%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 18,
-   "matched": 10,
+   "found": 21,
+   "matched": 9,
    "error": ""
   },
   {
@@ -878,7 +878,7 @@
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
    "found": 31,
-   "matched": 7,
+   "matched": 8,
    "error": ""
   },
   {
@@ -990,7 +990,7 @@
    "url": "https://www.politico.eu/feed/",
    "ok": true,
    "found": 10,
-   "matched": 6,
+   "matched": 7,
    "error": ""
   },
   {
@@ -1150,7 +1150,7 @@
    "url": "https://www.euractiv.com/feed/",
    "ok": true,
    "found": 100,
-   "matched": 67,
+   "matched": 69,
    "error": ""
   },
   {
@@ -1334,7 +1334,7 @@
    "url": "https://www.newsweek.com/rss",
    "ok": true,
    "found": 20,
-   "matched": 2,
+   "matched": 0,
    "error": ""
   },
   {
@@ -1365,7 +1365,7 @@
    "site": "Roll Call",
    "url": "https://news.google.com/rss/search?q=site%3Arollcall.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 4,
+   "found": 3,
    "matched": 1,
    "error": ""
   },
@@ -1382,7 +1382,7 @@
    "url": "https://www.thefp.com/feed",
    "ok": true,
    "found": 20,
-   "matched": 0,
+   "matched": 1,
    "error": ""
   },
   {
@@ -1421,7 +1421,7 @@
    "site": "The Washington Times",
    "url": "https://news.google.com/rss/search?q=site%3Awashingtontimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 55,
+   "found": 59,
    "matched": 16,
    "error": ""
   },
@@ -1460,17 +1460,17 @@
   {
    "site": "מאמון",
    "url": "https://news.google.com/rss/search?q=site%3Amamon.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
-   "ok": true,
+   "ok": false,
    "found": 0,
    "matched": 0,
-   "error": ""
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "site": "פאנדר",
    "url": "https://news.google.com/rss/search?q=site%3Afunder.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 100,
-   "matched": 33,
+   "found": 84,
+   "matched": 30,
    "error": ""
   },
   {
@@ -1534,15 +1534,15 @@
    "url": "https://news.google.com/rss/search?q=site%3Afinance.yahoo.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 16,
+   "matched": 23,
    "error": ""
   },
   {
    "site": "Barron's",
    "url": "https://news.google.com/rss/search?q=site%3Abarrons.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 53,
-   "matched": 4,
+   "found": 61,
+   "matched": 5,
    "error": ""
   },
   {
@@ -3318,6 +3318,74 @@
  ],
  "items": [
   {
+   "site": "The New York Times",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "טראמפ"
+   ],
+   "title": "North Korean Leader Kim Jong Un to Visit China",
+   "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+   "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:22:29+00:00",
+   "first_seen": "2026-11-30T02:30:26+00:00"
+  },
+  {
+   "site": "The New York Times",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "סין"
+   ],
+   "title": "North Korean Leader Kim Jong Un to Visit China",
+   "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+   "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:22:29+00:00",
+   "first_seen": "2026-11-30T02:30:26+00:00"
+  },
+  {
+   "site": "Investing.com",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
+   "keywords": [
+    "ריבית בארה\"ב"
+   ],
+   "title": "BOJ chief signals strong chance of December rate hike",
+   "summary": "",
+   "link": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
+   "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT03G_L.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:18:27+00:00",
+   "first_seen": "2026-11-30T02:30:26+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "ליברפול"
+   ],
+   "title": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
+   "summary": "Everton 1-1 Liverpool: After an early strike from Dominik Szoboszlai, Jeremie Frimpong’s error highlighted a right-back reliance on Ronald Araujo, who could not start after suffering from fever during the week",
+   "link": "https://sports.yahoo.com/soccer/articles/liverpool-left-one-regret-spurning-152408994.html",
+   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/1897cf26ae02cfa3e8850053f601b1d3.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:17:41+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "The Jerusalem Post",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -3335,56 +3403,320 @@
    "first_seen": "2026-11-30T01:30:27+00:00"
   },
   {
-   "site": "Bloomberg",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
+   "site": "The Independent",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
    "keywords": [
-    "הקונגרס",
-    "טראמפ"
+    "ליברפול"
    ],
-   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
-   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
-   "image": "",
-   "url": "",
+   "title": "Liverpool left with one regret after spurning derby opportunity in Everton stalemate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2NnWlp6UV80Z0FLRlhmNmM0M2U1SW1Zdl9DUWc3MnNFMFdCb0FucTNDVEp0dE91ZjFUV202U3FuNXdVSm1lUVlhRzVqbXh4ZzhiUGd4S0JSbVBjX0hPUVk0LWlQM1RxQ1o2RElMVVJDM2g4cmYtWDVZRS1HUzlPUlJPSDhvb19MOEt1aXh4a2k3UU55MlBTZG80VzNVang3Sl9FWTJEMUpxQkZlbkFoaGtHNFk?oc=5",
+   "image": "https://static.independent.co.uk/2026/11/29/15/01M8KSGTA7YYYGHAAEH1ZSSTKX.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+   "url": "https://www.independent.co.uk/sport/football/liverpool-everton-jeremie-frimpong-ronald-araujo-iraola-b3093450.html",
    "gtried": 0,
-   "itried": 1,
-   "published": "2026-11-30T02:51:32+00:00",
-   "first_seen": "2026-11-30T03:00:34+00:00"
+   "itried": 0,
+   "published": "2026-11-30T03:17:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
-   "site": "Bloomberg",
+   "site": "The Free Press",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "title": "Is It Over for Bibi? Not So Fast.",
+   "summary": "Gadi Eisenkot’s window to become Israel’s next prime minister is about to expire, which is why Netanyahu is now pulling every trick in the book to prevent him from succeeding, writes Neria Kraus.",
+   "link": "https://www.thefp.com/p/benjamin-netanyahu-gadi-eisenkot-coalition",
+   "image": "https://substackcdn.com/image/fetch/$s_!mkBD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fe09e06-6f14-487b-92e6-130cb25d2469_1024x683.jpeg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:16:02+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "The Athletic",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "בוסטון סלטיקס"
+   ],
+   "title": "Joe Mazzulla: Celtics will be judged by how they handle losing skid",
+   "summary": "Boston has blown double-digit halftime leads against Denver, Sacramento and Atlanta during its losing skid.",
+   "link": "https://www.nytimes.com/athletic/7823773/2026/11/29/joe-mazzulla-celtics-losing-skid/",
+   "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29214948/mazzulla-scaled.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:15:39+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "פציעות",
+    "תוצאות"
+   ],
+   "title": "What Giannis Antetokounmpo told Erik Spoelstra that led Heat to deploy him off the bench vs. Cavs",
+   "summary": "As the Miami Heat (12-7) beat the New York Knicks on Friday , 108-105, the team followed it up with another close win over the Cleveland Cavaliers (9-11) on Sunday, 124-119, but it featured a vastly different role for Giannis Antetokounmpo. While Antetokounmpo was a…",
+   "link": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-told-erik-spoelstra-031125270.html",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/8853bb0c9a9c0feffaaf39b74bb772a6.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:11:25+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "גולדן סטייט",
+    "סטף קרי",
+    "פציעות"
+   ],
+   "title": "Warriors' Steph Curry outlines Dec. 7 or Dec. 10 as possible return dates from oblique injury",
+   "summary": "Golden State Warriors star Steph Curry, who tore his oblique Nov. 11, said he is targeting a Dec.",
+   "link": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-outlines-dec-030912036.html",
+   "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/e809a8a75c3c33fc2658827deb386600.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:09:12+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "איראן"
+   ],
+   "title": "ארה\"ב: השמדנו כלי שיט איראני שניסה להטמין מוקשים במצר הורמוז",
+   "summary": "כלי שיט בלתי מאויש של משמרות המהפכה הושמד בתקיפת מטוס קרב אמריקני כשניסה להטמין מוקשים ימיים. לפי פיקוד המרכז של צבא ארה\"ב, נתיבי השיט המרכזיים בהורמוז נקיים ממוקשים.",
+   "link": "https://www.ynet.co.il/news/article/hymtbpqj7g",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/27/S1WOE00VvJXx/S1WOE00VvJXx_0_0_1280_720_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:08:56+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "יורוליג",
+   "keywords": [
+    "יורוליג",
+    "פנרבחצ'ה"
+   ],
+   "title": "“No Longer Sustainable For Me”: Gabby Williams Explains Her Decision to Ditch Europe for Unrivaled in WNBA Offseason",
+   "summary": "After winning the EuroLeague with Fenerbahçe in the spring, followed by the WNBA title with the Golden State Valkyries and Finals MVP honors, Gabby Williams is skipping Europe this winter, and her body is the reason. In between, she played in the FIBA World Cup in Berlin,…",
+   "link": "https://sports.yahoo.com/wnba/articles/no-longer-sustainable-gabby-williams-030601292.html",
+   "image": "https://media.zenfs.com/en/essentiallysports_articles_591/3955e58657009d127f551d7167017903.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:06:01+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "גולדן סטייט"
+   ],
+   "title": "“No Longer Sustainable For Me”: Gabby Williams Explains Her Decision to Ditch Europe for Unrivaled in WNBA Offseason",
+   "summary": "After winning the EuroLeague with Fenerbahçe in the spring, followed by the WNBA title with the Golden State Valkyries and Finals MVP honors, Gabby Williams is skipping Europe this winter, and her body is the reason. In between, she played in the FIBA World Cup in Berlin,…",
+   "link": "https://sports.yahoo.com/wnba/articles/no-longer-sustainable-gabby-williams-030601292.html",
+   "image": "https://media.zenfs.com/en/essentiallysports_articles_591/3955e58657009d127f551d7167017903.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:06:01+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "סטף קרי",
+    "פציעות"
+   ],
+   "title": "Stephen Curry provides the latest encouraging updates on his torn oblique injury",
+   "summary": "Steph Curry seems to be on the right track to come back soon from his injury.",
+   "link": "https://sports.yahoo.com/nba/articles/stephen-curry-provides-latest-encouraging-030454893.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/8d4431119313caa73e3db34f3491181e0fb7fd62b882019a5a130699e874ee65/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_news_articles_584%2F3f9e96e8d3a5c4339ab9ae22051224b0",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:04:54+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "כאן",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "סעודיה"
+   ],
+   "title": "ההגנה האזרחית בסעודיה פרסמה התרעה על סכנה אפשרית, ודקות לאחר מכן הודיעה כי הסכנה חלפה",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcm9iS19YWGktUHp1MC1CMUtSdndWMkpKNWMzZzJXVFVuQnU4dGtCVEFxYnh3dll1d0plMnBNRS0xeFpXRVZSel9JbmF5dkJmQ19GQW9FUjNwZ0RONk9pOVVEU29BWkpoRVRiTXFOenJRbnZpazRtVUdydllOLVpiRFNn?oc=5",
+   "image": "",
+   "url": "https://www.kan.org.il/content/kan-news/defense/live-1124604/liveid-1124658/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-11-30T03:01:56+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי",
+    "הנציבות האירופית"
+   ],
+   "title": "EU gigafactory blueprint struggling to win industry confidence",
+   "summary": "Enthusiasism for von der Leyen flagship AI training initiative is fading as deadlines slip",
+   "link": "https://www.rapporteur.com/news/is-industry-falling-out-of-love-with-the-eus-ai-gigafactories/",
+   "image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-2305443191.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:01:35+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "EU countries close in on carbon market overhaul by Christmas",
+   "summary": "Pushback against the EU's fuel CO2 price will be divisive, among both diplomats and MEPs",
+   "link": "https://www.rapporteur.com/news/eu-countries-eye-deal-on-small-firms-in-carbon-market-overhaul/",
+   "image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-2229491008-1182x788.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:41+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "Europe in ‘desperate need’ of scabies data, researcher says",
+   "summary": "Scabies cases are rising in parts of Europe, but reporting remains voluntary in most countries",
+   "link": "https://www.rapporteur.com/news/europe-in-desperate-need-of-scabies-data-researcher-says/",
+   "image": "https://www.rapporteur.com/content/uploads/2026/11/scabies-1016x788.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:18+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "How El Niño is heating up the EU fish market",
+   "summary": "After a failed fishing season in Peru, aquaculture producers in Europe are facing higher costs",
+   "link": "https://www.rapporteur.com/news/how-el-nino-is-heating-up-the-eu-fish-market/",
+   "image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1228291744.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:05+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
    "category": "פוליטיקה",
    "subcategory": "המזרח התיכון והעולם",
    "keywords": [
     "סין"
    ],
-   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
-   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
-   "image": "",
+   "title": "How El Niño is heating up the EU fish market",
+   "summary": "After a failed fishing season in Peru, aquaculture producers in Europe are facing higher costs",
+   "link": "https://www.rapporteur.com/news/how-el-nino-is-heating-up-the-eu-fish-market/",
+   "image": "https://www.rapporteur.com/content/uploads/2026/11/GettyImages-1228291744.jpg",
    "url": "",
    "gtried": 0,
-   "itried": 1,
-   "published": "2026-11-30T02:51:32+00:00",
-   "first_seen": "2026-11-30T03:00:34+00:00"
+   "itried": 0,
+   "published": "2026-11-30T03:00:05+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
-   "site": "Bloomberg",
-   "category": "כלכלה",
-   "subcategory": "הייטק וסטארטאפים",
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
    "keywords": [
-    "אנבידיה"
+    "לפיד",
+    "נתניהו"
    ],
-   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
-   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
-   "image": "",
+   "title": "EU-Israel relations poised for a reset",
+   "summary": "A thaw is on the way if Yair Lapid becomes foreign minister",
+   "link": "https://www.rapporteur.com/news/eu-israel-relations-poised-for-a-reset/",
+   "image": "https://www.rapporteur.com/content/uploads/2021/06/h_56966708-1-1024x656.jpg",
    "url": "",
    "gtried": 0,
-   "itried": 1,
-   "published": "2026-11-30T02:51:32+00:00",
-   "first_seen": "2026-11-30T03:00:34+00:00"
+   "itried": 0,
+   "published": "2026-11-30T03:00:04+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "עזה"
+   ],
+   "title": "EU-Israel relations poised for a reset",
+   "summary": "A thaw is on the way if Yair Lapid becomes foreign minister",
+   "link": "https://www.rapporteur.com/news/eu-israel-relations-poised-for-a-reset/",
+   "image": "https://www.rapporteur.com/content/uploads/2021/06/h_56966708-1-1024x656.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:04+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Euractiv",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "EU-Israel relations poised for a reset",
+   "summary": "A thaw is on the way if Yair Lapid becomes foreign minister",
+   "link": "https://www.rapporteur.com/news/eu-israel-relations-poised-for-a-reset/",
+   "image": "https://www.rapporteur.com/content/uploads/2021/06/h_56966708-1-1024x656.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:04+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "N12",
@@ -3404,8 +3736,166 @@
    "url": "",
    "gtried": 0,
    "itried": 0,
-   "published": "2026-11-30T02:50:00+00:00",
+   "published": "2026-11-30T03:00:00+00:00",
    "first_seen": "2026-11-29T21:30:26+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "מפלגות",
+   "keywords": [
+    "יהדות התורה",
+    "ש\"ס"
+   ],
+   "title": "חוק גיוס תמורת ממשלה: יהדות התורה עם רגל אחת בגוש השינוי | עם שילה פריד",
+   "summary": "יהדות התורה הודיעה על פתיחת משא ומתן רשמי עם גוש השינוי, אחרי שבועות של מגעים חשאיים סביב חוק הגיוס. אבל רגע לפני שהטיוטות המשפטיות הגיעו לשולחן, נתניהו הניח הצעת אחדות משופרת שלדבריו כוללת גם את החרדים.",
+   "link": "https://www.ynet.co.il/news/theheadline/article/68uc332r4",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bytxh00Y17x/Bytxh00Y17x_0_0_850_479_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "title": "חוק גיוס תמורת ממשלה: יהדות התורה עם רגל אחת בגוש השינוי | עם שילה פריד",
+   "summary": "יהדות התורה הודיעה על פתיחת משא ומתן רשמי עם גוש השינוי, אחרי שבועות של מגעים חשאיים סביב חוק הגיוס. אבל רגע לפני שהטיוטות המשפטיות הגיעו לשולחן, נתניהו הניח הצעת אחדות משופרת שלדבריו כוללת גם את החרדים.",
+   "link": "https://www.ynet.co.il/news/theheadline/article/68uc332r4",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bytxh00Y17x/Bytxh00Y17x_0_0_850_479_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "חקיקה ומשפט",
+   "keywords": [
+    "חוק הגיוס"
+   ],
+   "title": "חוק גיוס תמורת ממשלה: יהדות התורה עם רגל אחת בגוש השינוי | עם שילה פריד",
+   "summary": "יהדות התורה הודיעה על פתיחת משא ומתן רשמי עם גוש השינוי, אחרי שבועות של מגעים חשאיים סביב חוק הגיוס. אבל רגע לפני שהטיוטות המשפטיות הגיעו לשולחן, נתניהו הניח הצעת אחדות משופרת שלדבריו כוללת גם את החרדים.",
+   "link": "https://www.ynet.co.il/news/theheadline/article/68uc332r4",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/Bytxh00Y17x/Bytxh00Y17x_0_0_850_479_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Politico Europe",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "Why bid to force TikTok Europe sale doesn’t add up",
+   "summary": "Pulling off a U.S.-style takeover of TikTok’s EU operations would require powers that Brussels and national capitals don't have, legal experts say.",
+   "link": "https://www.politico.eu/article/why-bid-to-force-tiktok-europe-sale-doesnt-add-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "image": "https://www.politico.eu/wp-content/uploads/2026/11/29/GettyImages-2291433322-1024x699.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Politico Europe",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי",
+    "הימין הקיצוני באירופה",
+    "צרפת"
+   ],
+   "title": "Costa bets his legacy on EU fear",
+   "summary": "The European Council president needs to persuade the EU’s 27 leaders to compromise on the bloc’s next 7-year budget. It’s quite a gamble.",
+   "link": "https://www.politico.eu/article/antonio-costa-bets-his-entire-legacy-on-eu-fear/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "image": "https://www.politico.eu/wp-content/uploads/2026/11/28/costacms.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T03:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Investing.com",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
+   "keywords": [
+    "ריבית בארה\"ב"
+   ],
+   "title": "Gold extends recovery as investors await U.S. jobs data and Fed rate clues",
+   "summary": "",
+   "link": "https://www.investing.com/news/commodities-news/gold-extends-recovery-as-investors-await-us-jobs-data-and-fed-rate-clues-5054852",
+   "image": "https://content-media.investing.com/news/moved_LYNXMPEHAA062_L.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T02:52:59+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Bloomberg",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "הקונגרס",
+    "טראמפ"
+   ],
+   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
+   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 2,
+   "published": "2026-11-30T02:51:32+00:00",
+   "first_seen": "2026-11-30T03:00:34+00:00"
+  },
+  {
+   "site": "Bloomberg",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "סין"
+   ],
+   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
+   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 2,
+   "published": "2026-11-30T02:51:32+00:00",
+   "first_seen": "2026-11-30T03:00:34+00:00"
+  },
+  {
+   "site": "Bloomberg",
+   "category": "כלכלה",
+   "subcategory": "הייטק וסטארטאפים",
+   "keywords": [
+    "אנבידיה"
+   ],
+   "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
+   "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands.",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 2,
+   "published": "2026-11-30T02:51:32+00:00",
+   "first_seen": "2026-11-30T03:00:34+00:00"
   },
   {
    "site": "Investing.com",
@@ -3438,7 +3928,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T02:46:28+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -3455,7 +3945,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T02:46:28+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -3540,7 +4030,7 @@
     "פציעות"
    ],
    "title": "Steph Curry progressing in torn oblique rehab: 'Kind of a new experience'",
-   "summary": "Curry said it wasn’t a specific play in the Rockets game that caused the injury — he just felt it early in the game.",
+   "summary": "Curry said it wasn’t a specific play that caused the injury — he just felt it early in the game and now it's been a process to get back",
    "link": "https://www.nytimes.com/athletic/7823792/2026/11/29/stephen-curry-warriors-torn-oblique-injury-rehab-update/",
    "image": "https://static01.nyt.com/athletic/uploads/wp/2026/11/29212122/GettyImages-2304739481.jpg",
    "url": "",
@@ -3617,6 +4107,23 @@
    "itried": 0,
    "published": "2026-11-30T02:41:16+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
+  },
+  {
+   "site": "BBC News",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "הימין הקיצוני באירופה"
+   ],
+   "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+   "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+   "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T02:40:09+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "N12",
@@ -3705,7 +4212,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T02:36:35+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -3722,7 +4229,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T02:36:19+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -3739,7 +4246,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-30T02:30:22+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -3843,43 +4350,9 @@
    "image": "",
    "url": "https://www.reuters.com/sports/basketball/blazers-rally-past-pelicans-ja-morants-return--flm-2026-11-30/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T02:28:00+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
-  },
-  {
-   "site": "The New York Times",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "טראמפ"
-   ],
-   "title": "North Korean Leader Kim Jong Un to Visit China",
-   "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
-   "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-30T02:27:26+00:00",
-   "first_seen": "2026-11-30T02:30:26+00:00"
-  },
-  {
-   "site": "The New York Times",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "סין"
-   ],
-   "title": "North Korean Leader Kim Jong Un to Visit China",
-   "summary": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
-   "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-   "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-china-kim-mglb/30int-china-kim-mglb-mediumSquareAt3X.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-30T02:27:26+00:00",
-   "first_seen": "2026-11-30T02:30:26+00:00"
   },
   {
    "site": "BasketNews",
@@ -3991,6 +4464,25 @@
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
   {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "גולדן סטייט",
+    "סטף קרי",
+    "פציעות"
+   ],
+   "title": "Warriors' Stephen Curry targeting Dec. 7 or 10 return from oblique injury",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHlYQUZic2lBalAxNG5WSW1fNVBUWFMzb01TVXhHa2lsOTVEOHNyRnQtaWY1OVpVTTFPZmdEaWg1UkFMbnRnTlhpSG9TMEN6dW9wS3hIM3pFbTQtOVU2QTBZTGdCT2J3amg5Y3lPX3VsVTZnZUk3RXhRcGVJYTZUczhDNXAwZjdjUEN0VEliMUxtWnJKMDhnMDhDQUJSd0tWUG9YTkltV25tTkNxVkNhYzhScTBtbFZLSnVOM2ppbw?oc=5",
+   "image": "",
+   "url": "https://www.espn.com/nba/story/_/id/50640635/warriors-stephen-curry-targeting-december-7-return-oblique-injury-vs-pelicans",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-11-30T02:16:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "France 24",
    "category": "פוליטיקה",
    "subcategory": "אירופה",
@@ -4023,7 +4515,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/sport/article/21960947",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-30T02:12:32+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -4062,23 +4554,6 @@
    "itried": 0,
    "published": "2026-11-30T02:11:28+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
-  },
-  {
-   "site": "Investing.com",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "ריבית בארה\"ב"
-   ],
-   "title": "BOJ chief signals strong chance of December rate hike",
-   "summary": "",
-   "link": "https://www.investing.com/news/economy-news/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says-5054797",
-   "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAT03G_L.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-30T02:07:11+00:00",
-   "first_seen": "2026-11-30T02:30:26+00:00"
   },
   {
    "site": "Fox News",
@@ -4253,7 +4728,7 @@
    "image": "",
    "url": "https://blogs.timesofisrael.com/beyond-gaza-the-syrian-lives-israel-saved-and-the-story-nobody-tells/",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-30T02:01:00+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -4371,7 +4846,7 @@
    "keywords": [
     "פורטלנד טרייל בלייזרס"
    ],
-   "title": "Observations From the Blazers Win Against the Pelicans",
+   "title": "2 Observations From the Blazers Win Against the Pelicans",
    "summary": "Appearing out of sync all game, the Portland Trail Blazers used a huge fourth quarter burst to outlast the New Orleans Pelicans.",
    "link": "https://www.si.com/nba/trailblazers/onsi/observations-from-the-blazers-win-against-the-pelicans?utm_source=RSS",
    "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_6463,h_3635,x_1063,y_609/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_trail_blazers/01m8n13ddxcbtn3fd5nr.jpg",
@@ -4416,21 +4891,56 @@
    "first_seen": "2026-11-28T14:00:32+00:00"
   },
   {
-   "site": "AP",
-   "category": "ספורט",
-   "subcategory": "NBA",
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
    "keywords": [
-    "NBA"
+    "S&P 500",
+    "נאסד\"ק"
    ],
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "image": "",
-   "url": "",
-   "gtried": 3,
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/f1c7cb8d398defcd17f04d12180bab9e242f7624aca9f03c085788ec836288b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fbd68df8a0d372f225407cebe22424dbb.jpg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-015113841.html",
+   "gtried": 0,
    "itried": 0,
-   "published": "2026-11-30T01:57:59+00:00",
-   "first_seen": "2026-11-29T06:00:30+00:00"
+   "published": "2026-11-30T01:51:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "הייטק וסטארטאפים",
+   "keywords": [
+    "אנבידיה"
+   ],
+   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/f1c7cb8d398defcd17f04d12180bab9e242f7624aca9f03c085788ec836288b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fbd68df8a0d372f225407cebe22424dbb.jpg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-015113841.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T01:51:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "עבודה ושכר",
+   "keywords": [
+    "שוק העבודה"
+   ],
+   "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/f1c7cb8d398defcd17f04d12180bab9e242f7624aca9f03c085788ec836288b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Fbd68df8a0d372f225407cebe22424dbb.jpg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-015113841.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T01:51:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "Investing.com",
@@ -4814,7 +5324,7 @@
    "image": "",
    "url": "https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-30T01:37:00+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -4887,23 +5397,6 @@
    "itried": 0,
    "published": "2026-11-30T01:34:00+00:00",
    "first_seen": "2026-11-30T02:00:33+00:00"
-  },
-  {
-   "site": "NBC Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA"
-   ],
-   "title": "NBA",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzM3pkOF9SQTlvX2labXF0Q2xUcWc3NEpRb2dUZkhYX3hKLV85UGhUejg0LTJUaTlUcmpBODh0TUMyN0k?oc=5",
-   "image": "",
-   "url": "https://www.nbcsports.com/nba",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-30T01:33:24+00:00",
-   "first_seen": "2026-11-28T20:00:31+00:00"
   },
   {
    "site": "Bloomberg",
@@ -5179,7 +5672,7 @@
    "keywords": [
     "ריבית בארה\"ב"
    ],
-   "title": "BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View",
+   "title": "BOJ’s Ueda Speech Reinforces December Rate Hike Bets",
    "summary": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing expectations of another rate hike next month.",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
    "image": "",
@@ -5348,6 +5841,23 @@
    "first_seen": "2026-11-30T01:30:27+00:00"
   },
   {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "Recap: Nurkic’s triumphant return vs. Phoenix lifts Utah Jazz to their fourth win",
+   "summary": "Perhaps those who poo-pooed the idea of a heliocentric Utah Jazz team — every player a satellite orbiting the celestial body of Jusuf Nurkic — should take a moment to consider their place in the universe. Case in point: the Utah Jazz are undefeated this season with the…",
+   "link": "https://sports.yahoo.com/nba/articles/recap-nurkic-triumphant-return-vs-010920092.html",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6ea2e45f909dd1bd71cee35e82212104.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-30T01:09:20+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "Fox News",
    "category": "פוליטיקה",
    "subcategory": "המזרח התיכון והעולם",
@@ -5456,7 +5966,7 @@
    "image": "",
    "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-30T01:05:00+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -5911,6 +6421,23 @@
    "itried": 0,
    "published": "2026-11-30T00:33:45+00:00",
    "first_seen": "2026-11-30T01:00:30+00:00"
+  },
+  {
+   "site": "Reuters",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "סין"
+   ],
+   "title": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
+   "image": "",
+   "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-11-30T00:32:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "Daily Mail",
@@ -6793,9 +7320,10 @@
    "category": "פוליטיקה",
    "subcategory": "מדיניות חוץ וביטחון",
    "keywords": [
-    "איראן"
+    "איראן",
+    "עזה"
    ],
-   "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+   "title": "Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
    "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
    "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T204103Z_1952920499_RC2QXOAIAC55_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-PORT-1795996155.jpg?resize=1920%2C1080&quality=80",
@@ -6812,7 +7340,7 @@
    "keywords": [
     "סעודיה"
    ],
-   "title": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
+   "title": "Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
    "summary": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
    "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T204103Z_1952920499_RC2QXOAIAC55_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-PORT-1795996155.jpg?resize=1920%2C1080&quality=80",
@@ -7192,6 +7720,23 @@
    "first_seen": "2026-11-30T00:00:33+00:00"
   },
   {
+   "site": "AP",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 3,
+   "itried": 0,
+   "published": "2026-11-29T23:42:13+00:00",
+   "first_seen": "2026-11-29T06:00:30+00:00"
+  },
+  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "NBA",
@@ -7345,7 +7890,7 @@
    "image": "",
    "url": "https://www.euroleaguebasketball.net/es/euroleague/teams/benetton-treviso/tre",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-29T23:35:27+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -8107,6 +8652,23 @@
    "first_seen": "2026-11-30T01:30:27+00:00"
   },
   {
+   "site": "AP",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "הבית הלבן"
+   ],
+   "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZk92RnVGZkdJRE1sbTZnQUlKRFdXSE1jc19RZGt6VGZZaWEwZ1UzUTdyb3dhOEZUakVNTG5VekluYVowOC16QTd6RzJoV2xkWDRIb3ZydjlZMkgzTFhjWjRxRE1ESllieDJhZU80aUZLZFFnSjdFa0prT0dzOXk5dVVGTVZoQW91eTFka1RDT283RVdPc3g4eUlNelZXdEpyZE8w?oc=5",
+   "image": "",
+   "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b",
+   "gtried": 0,
+   "itried": 5,
+   "published": "2026-11-29T22:58:00+00:00",
+   "first_seen": "2026-11-30T00:30:25+00:00"
+  },
+  {
    "site": "The New York Times",
    "category": "פוליטיקה",
    "subcategory": "אירופה",
@@ -8582,6 +9144,23 @@
    "first_seen": "2026-11-30T01:00:30+00:00"
   },
   {
+   "site": "Goal.com",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "יובנטוס"
+   ],
+   "title": "Video: Nico Paz shines on the night Juventus collapse after reckless red card",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbTVyUDJ5VXdLZ0hWWWtYMlAtY2RhOTgtdlgzcTBCWDc1aXVGUHVqYzYwYmc4VFRYaE1qamF2M2tNYTJ6YV9WSmx3aVJTZVJvdU5fVjBjQldNRlB3WFppcUxmWExHNUZMSWNydEtVQS1wcFEtRzVnaGNISi1ZTHI0RWFfaXRZVXd5OE1yNEFENkxWX281OF9ZN0JfdGFoVmRlaWk2ZXhUbktpVUZwR0xsZHNjZzltVUhYQ0JXWGNVMEZyYzg?oc=5",
+   "image": "https://assets.goal.com/images/v3/getty-2307417718/crop/MM5DENJRGI5DCNBRGM5G433XMU5DONBUHIZTEMI=/GettyImages-2307417718.jpg",
+   "url": "https://www.goal.com/en/news/video-nico-paz-shines-on-the-night-juventus-collapse-after-reckless-red-card/blt39ece31c781d797f",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-29T22:37:29+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "Semafor",
    "category": "פוליטיקה",
    "subcategory": "מדיניות חוץ וביטחון",
@@ -8632,6 +9211,23 @@
    "itried": 0,
    "published": "2026-11-29T22:36:50+00:00",
    "first_seen": "2026-11-29T23:00:32+00:00"
+  },
+  {
+   "site": "NBC Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "NBA",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBzM3pkOF9SQTlvX2labXF0Q2xUcWc3NEpRb2dUZkhYX3hKLV85UGhUejg0LTJUaTlUcmpBODh0TUMyN0k?oc=5",
+   "image": "",
+   "url": "https://www.nbcsports.com/nba",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-11-29T22:36:43+00:00",
+   "first_seen": "2026-11-28T20:00:31+00:00"
   },
   {
    "site": "Daily Mail",
@@ -9499,7 +10095,7 @@
    "image": "",
    "url": "https://www.euroleaguebasketball.net/fr/euroleague/teams/besiktas-fuzul-istanbul/games/bes/?season=2026-27",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-29T22:18:37+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -10092,6 +10688,23 @@
    "first_seen": "2026-11-29T21:00:36+00:00"
   },
   {
+   "site": "AP",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "רוסיה"
+   ],
+   "title": "Russia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45R0JYQ0dqdWxiMFhWUjVGbTlsRDVOUlNEU1p3aXNZQXVuaHVka1BRV1pxV1VwTVg3WFpjYWtQUlhPekU?oc=5",
+   "image": "",
+   "url": "https://apnews.com/hub/russia",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-11-29T22:05:08+00:00",
+   "first_seen": "2026-11-30T00:30:25+00:00"
+  },
+  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -10504,23 +11117,6 @@
    "first_seen": "2026-11-29T22:30:26+00:00"
   },
   {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA"
-   ],
-   "title": "Hawks at Knicks: start time, TV, streaming, radio, game thread",
-   "summary": "A rematch of the first-round series.",
-   "link": "https://sports.yahoo.com/nba/articles/hawks-knicks-start-time-tv-220000295.html",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/eb577a5877c36dd0b07332e4d7a31163.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T22:00:00+00:00",
-   "first_seen": "2026-11-30T00:30:25+00:00"
-  },
-  {
    "site": "Football Italia",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -10625,24 +11221,6 @@
    "first_seen": "2026-11-29T22:30:26+00:00"
   },
   {
-   "site": "Reuters",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ארסנל",
-    "ליברפול"
-   ],
-   "title": "Arsenal and City share spoils in controversial draw, Liverpool held by Everton, Brighton lose at home",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTU14VnYyQnlHQ1ZqNC12U2tQeVZsUUZqT3ZvdmNUMnVlT0ZUNElyNjVwTUR2dGc5Z3pvMDlYQXBxcXdab1BpWm1LbVRScWRITVpuUUdpdTVYWWhBN0NsUThXRzJndHlydWdwYUZUMnQ3NWlFZk5qdW9YU2VBekYwelJrZ1doSEZ1QVFNRFEzbHVJNWVrdEh6LTFSM1pZTjZfZTRVSkNnVGlwcDA?oc=5",
-   "image": "",
-   "url": "https://www.reuters.com/sports/soccer/liverpool-everton-share-spoils-thrilling-merseyside-derby-2026-11-29/",
-   "gtried": 0,
-   "itried": 2,
-   "published": "2026-11-29T21:57:19+00:00",
-   "first_seen": "2026-11-30T02:30:26+00:00"
-  },
-  {
    "site": "AP",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -10730,24 +11308,6 @@
    "first_seen": "2026-11-29T22:30:26+00:00"
   },
   {
-   "site": "Marca",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "בוסטון סלטיקס"
-   ],
-   "title": "Why Jaylen Brown ignored Jayson Tatum: The real story behind the viral NBA moment",
-   "summary": "The former Boston Celtics teammates shared an awkward exchange during their meeting as opponents, but the story goes deeper than one apparent snub",
-   "link": "https://www.marca.com/en/basketball/nba/philadelphia-76ers/2026/11/29/why-jaylen-brown-ignored-jayson-tatum-the-real-story-behind-the-viral-nba-moment.html",
-   "image": "https://e00-xlk-ue-marca-en.uecdn.es/files/og_thumbnail/uploads/2026/10/26/6adfc956bcc47.jpeg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T21:52:16+00:00",
-   "first_seen": "2026-11-29T22:30:26+00:00"
-  },
-  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
@@ -10764,23 +11324,6 @@
    "itried": 0,
    "published": "2026-11-29T21:52:00+00:00",
    "first_seen": "2026-11-29T19:30:26+00:00"
-  },
-  {
-   "site": "ESPN",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "פורטלנד טרייל בלייזרס"
-   ],
-   "title": "Trail Blazers' Ja Morant returns after missing month with hamstring strain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjdGWWpkNXExNWl2MDh1blhIYzBia05LVFE1a21tMzQxOXJFS0dmNC1IRldaUkpoRjNpalFBdDR0dWRyRTdncEZyc2FQeEU5R3dsaHlCQ2k5SndvcEtaeWw0Wm1paUt1OTh3OFI2MTN3ZGZOSHUxMEswNjAyQmU4MElfMGVhZDZXNV9OeEpXc040V3JLWXU1Qw?oc=5",
-   "image": "",
-   "url": "https://www.espn.com/nba/story/_/id/50637728/ja-morant-returns-missing-month-hamstring-strain",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T21:51:00+00:00",
-   "first_seen": "2026-11-29T23:00:32+00:00"
   },
   {
    "site": "The Guardian",
@@ -10959,24 +11502,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-11-29T21:45:00+00:00",
-   "first_seen": "2026-11-29T22:00:31+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "בוסטון סלטיקס"
-   ],
-   "title": "The Boston Celtics style of play is officially unwatchable",
-   "summary": "What has been contributing to a spate of rough play?",
-   "link": "https://sports.yahoo.com/nba/articles/boston-celtics-style-play-officially-214426378.html",
-   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/6388033ad064f90726b61c92ea500c17.png",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T21:44:26+00:00",
    "first_seen": "2026-11-29T22:00:31+00:00"
   },
   {
@@ -11174,24 +11699,6 @@
    "itried": 0,
    "published": "2026-11-29T21:36:00+00:00",
    "first_seen": "2026-11-29T22:00:31+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "גולדן סטייט"
-   ],
-   "title": "How to watch Warriors vs. Clippers",
-   "summary": "Golden State basketball is on the way! Come join our game thread and chat about tonight’s matchup here.",
-   "link": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/34180c7d612bbacedb45139f66b8186a.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T21:35:04+00:00",
-   "first_seen": "2026-11-30T00:00:33+00:00"
   },
   {
    "site": "בחדרי חרדים",
@@ -11406,23 +11913,6 @@
    "first_seen": "2026-11-29T23:30:26+00:00"
   },
   {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA"
-   ],
-   "title": "Den Questions: Early Season Awards",
-   "summary": "Nearly a quarter of the way through the season and the Wolves are holding steady despite mounting injuries.",
-   "link": "https://sports.yahoo.com/nba/articles/den-questions-early-season-awards-213000921.html",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/17a91d721bf80eaa0dac4f9ac96c9d0e.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T21:30:00+00:00",
-   "first_seen": "2026-11-30T00:00:33+00:00"
-  },
-  {
    "site": "TechCrunch",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -11438,25 +11928,6 @@
    "itried": 0,
    "published": "2026-11-29T21:29:31+00:00",
    "first_seen": "2026-11-29T21:30:26+00:00"
-  },
-  {
-   "site": "Sports Illustrated",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "פורטלנד טרייל בלייזרס",
-    "פציעות"
-   ],
-   "title": "What Blazers PG Ja Morant's Injury Return Means vs. Pelicans",
-   "summary": "The former All-NBA guard has been elevated from questionable to available just hours before tip-off.",
-   "link": "https://www.si.com/nba/trailblazers/onsi/ja-morant-set-to-return-from-hamstring-injury-against-pelicans?utm_source=RSS",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_5098,h_2867,x_2322,y_366/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_trail_blazers/01m8mk2sjmrjqkmny68r.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T21:29:04+00:00",
-   "first_seen": "2026-11-29T22:00:31+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -11562,6 +12033,23 @@
    "itried": 0,
    "published": "2026-11-29T21:26:48+00:00",
    "first_seen": "2026-11-29T21:00:36+00:00"
+  },
+  {
+   "site": "The Times of Israel",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "עזה"
+   ],
+   "title": "Mladenov: Israel’s decision to allow ISF is ‘critical and meaningful step’ to demilitarize Gaza",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOEQtRnJLRVVobUd4TXFlblJOSE5lMnhlaWRya25jR2RZdjZCS285TEw3UHlaejlBSVVOWWR6dkxRSFg0dGNWa2VmZ05JWDYxTGhnUy10dXFmVjdKenN2TEtBV0pmMXNLc2ZldHdEUm1MWWpBLWlTQXFXc1lPREthYmExS0xQb0R5TFJTdjhfcjh1bTFLLXdGWnJBU0N0M1laWnJFUFVvVHhFLUpCRmVYbW5UTXJmUGQyakRhZEZCcW1tczgzLU9zamRHLTc3NVlZNjJj?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-11-29T21:26:07+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "BBC News",
@@ -12487,23 +12975,6 @@
    "itried": 0,
    "published": "2026-11-29T20:58:14+00:00",
    "first_seen": "2026-11-29T21:00:36+00:00"
-  },
-  {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "הבית הלבן"
-   ],
-   "title": "White House downplays security risk of Jensen Huang's affair as the Nvidia CEO heads to Capitol Hill",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZk92RnVGZkdJRE1sbTZnQUlKRFdXSE1jc19RZGt6VGZZaWEwZ1UzUTdyb3dhOEZUakVNTG5VekluYVowOC16QTd6RzJoV2xkWDRIb3ZydjlZMkgzTFhjWjRxRE1ESllieDJhZU80aUZLZFFnSjdFa0prT0dzOXk5dVVGTVZoQW91eTFka1RDT283RVdPc3g4eUlNelZXdEpyZE8w?oc=5",
-   "image": "",
-   "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b",
-   "gtried": 0,
-   "itried": 5,
-   "published": "2026-11-29T20:58:00+00:00",
-   "first_seen": "2026-11-30T00:30:25+00:00"
   },
   {
    "site": "Goal.com",
@@ -14765,7 +15236,7 @@
    "image": "",
    "url": "https://www.bhol.co.il/news/1745947",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-29T20:08:00+00:00",
    "first_seen": "2026-11-30T02:30:26+00:00"
   },
@@ -14785,23 +15256,6 @@
    "itried": 3,
    "published": "2026-11-29T20:05:24+00:00",
    "first_seen": "2026-11-29T20:23:46+00:00"
-  },
-  {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "רוסיה"
-   ],
-   "title": "Russia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45R0JYQ0dqdWxiMFhWUjVGbTlsRDVOUlNEU1p3aXNZQXVuaHVka1BRV1pxV1VwTVg3WFpjYWtQUlhPekU?oc=5",
-   "image": "",
-   "url": "https://apnews.com/hub/russia",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T20:05:08+00:00",
-   "first_seen": "2026-11-30T00:30:25+00:00"
   },
   {
    "site": "ESPN",
@@ -16529,25 +16983,6 @@
    "first_seen": "2026-11-29T21:00:36+00:00"
   },
   {
-   "site": "BBC Sport",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ארסנל",
-    "מנצ'סטר סיטי",
-    "תוצאות"
-   ],
-   "title": "'We made life very difficult for ourselves' - Arteta",
-   "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
-   "link": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T19:46:05+00:00",
-   "first_seen": "2026-11-29T20:00:29+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -17594,8 +18029,8 @@
    "keywords": [
     "קואליציה"
    ],
-   "title": "לאחר ספירת רוב הקולות בספרד: מפלגת הימין הקיצוני התחזקה ב-50%",
-   "summary": "העיתון \"אל פאיס\" מדווח שמפלגת הימין הקיצוני צפויה לקבל 52 מושבים בפרלמנט, התחזקות ניכרת מה-33 שיש לה כיום, בצל משבר ההגירה. המפלגה העממית PP צפויה לזכות ב-132 מושבים ושתיהן יכולות לכונן קואליציה יציבה",
+   "title": "בסיום ספירת הקולות בספרד: מפלגת הימין הקיצוני התחזקה ב-50%",
+   "summary": "מפלגת הימין הקיצוני זכתה ב־52 מושבים בפרלמנט, התחזקות ניכרת מה־33 שיש לה כיום, בצל משבר ההגירה. המפלגה העממית PP צפויה לזכות ב־132 מושבים ושתיהן יכולות לכונן קואליציה יציבה",
    "link": "https://www.haaretz.co.il/news/world/europe/2026-11-29/ty-article/.premium/000001a2-288f-d445-a3ab-eebf682d0000",
    "image": "https://img.haarets.co.il/bs/000001a2-2936-d445-a3ab-efbf18f40000/3a/4a/a331a45247b693e8b3fc09cb40cf/336592-2.jpg?width=108&height=81",
    "url": "",
@@ -17611,8 +18046,8 @@
    "keywords": [
     "הימין הקיצוני באירופה"
    ],
-   "title": "לאחר ספירת רוב הקולות בספרד: מפלגת הימין הקיצוני התחזקה ב-50%",
-   "summary": "העיתון \"אל פאיס\" מדווח שמפלגת הימין הקיצוני צפויה לקבל 52 מושבים בפרלמנט, התחזקות ניכרת מה-33 שיש לה כיום, בצל משבר ההגירה. המפלגה העממית PP צפויה לזכות ב-132 מושבים ושתיהן יכולות לכונן קואליציה יציבה",
+   "title": "בסיום ספירת הקולות בספרד: מפלגת הימין הקיצוני התחזקה ב-50%",
+   "summary": "מפלגת הימין הקיצוני זכתה ב־52 מושבים בפרלמנט, התחזקות ניכרת מה־33 שיש לה כיום, בצל משבר ההגירה. המפלגה העממית PP צפויה לזכות ב־132 מושבים ושתיהן יכולות לכונן קואליציה יציבה",
    "link": "https://www.haaretz.co.il/news/world/europe/2026-11-29/ty-article/.premium/000001a2-288f-d445-a3ab-eebf682d0000",
    "image": "https://img.haarets.co.il/bs/000001a2-2936-d445-a3ab-efbf18f40000/3a/4a/a331a45247b693e8b3fc09cb40cf/336592-2.jpg?width=108&height=81",
    "url": "",
@@ -20114,7 +20549,7 @@
    "keywords": [
     "MLS"
    ],
-   "title": "MLS Winners and Losers: Lionel Messi's Inter Miami crash out, Son Heung-Min rescues LAFC and Nashville's record-breaking season ends in heartbreak",
+   "title": "MLS Winners & Losers: Messi's Miami get sent home, Nashville see record season ended, and FC Cincy lock in | Goal.com Canada",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1I1a00yYTB6QjlIOWZsRk5nX3p0NVk5dnNFcTFMbjAzYlRtT3pYU2tWZXpYX2ZBazdRdW9YYW03VWRJckI3anR6eVBHejh1dmwzU0pFYzBRMEMxbkdwbkYtNlI1VFZ5bzFBSjc0WU1wcWFPQktvblBWSVR2QWhpanlNY0gyQ3JrZWJ3ejkyVTVseTExcnliNkZRWXI3Si1Kam9tcGtMM1BIQnpRNU9fenc1eGQ?oc=5",
    "image": "https://assets.goal.com/images/v3/blt720e7d38dad5d0df/MLS%20WLs.jpg",
@@ -20331,6 +20766,24 @@
    "itried": 0,
    "published": "2026-11-29T18:11:10+00:00",
    "first_seen": "2026-11-29T18:30:27+00:00"
+  },
+  {
+   "site": "ישראל היום",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "יאיר גולן"
+   ],
+   "title": "יאיר גולן הגיע למלון דן אכדיה לפגישה עם איזנקוט",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6bE1wOG1wNjlvSVZ0X2NDX0xoRTVrLVNla05JYllWdExhSm5BNWhEbDRGTnRVUk5Ic0lVZUlSNGF6ak1FanFSSTd3bmJSTTE5VUJrNGRRVGxGQ1IxeG04T0E2VjNlSVk?oc=5",
+   "image": "",
+   "url": "https://www.israelhayom.co.il/israelnow/article/21959942",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-11-29T18:09:59+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -22227,23 +22680,6 @@
   {
    "site": "ONE",
    "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ברצלונה"
-   ],
-   "title": "בספרד הצהירו: “ברצלונה הבהירה מי שולטת בליגה”",
-   "summary": "בקטלוניה חגגו את ה-1:5 על אה קורוניה: \"הדומיננטיות שלה אינה נתונה למשא ומתן\", והרעיפו שבחים על ראפיניה שכבש שלושער: \"הופעה מדהימה של הקפטן\"",
-   "link": "https://www.one.co.il/Article/540247.html?ref=rss",
-   "image": "https://photo.one.co.il/Image/GG/7,1/1901255.webp",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T17:34:00+00:00",
-   "first_seen": "2026-11-29T18:00:31+00:00"
-  },
-  {
-   "site": "ONE",
-   "category": "ספורט",
    "subcategory": "לה ליגה",
    "keywords": [
     "ברצלונה"
@@ -23247,6 +23683,23 @@
    "first_seen": "2026-11-29T21:30:26+00:00"
   },
   {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "מטבעות וסחורות",
+   "keywords": [
+    "ביטקוין וקריפטו"
+   ],
+   "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTk4aVFldG40VFVIejZ3NXFxREJ1bWRSOVVoY2dURnNwNS1ybHZjTVBhVHdlQzBmTl92aFViLU1xS1VTejd2dllRNFFBTkpSaW9HVlFDcTIxc2R4bXIwd19JWDMzSmVDRlBsbTNtdE90Q09XeWhyMUNPZ0FmY3JONjY1QTNhSkJIZVpJWGhhM09zcEEtaGhnNkVGQ0VTbkNDVGdV?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/1dabaf3e99b5ecc91bfe67a2af5d8e756203ccc145e42f21987f7e0f5dabd4a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdecrypt_157%2Fbe1b7ab35e5ff40a79dbc62dd019dc4f.png",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-etfs-shatter-monthly-outflow-170102171.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-29T17:01:02+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "The Jerusalem Post",
    "category": "פוליטיקה",
    "subcategory": "המזרח התיכון והעולם",
@@ -23296,6 +23749,23 @@
    "itried": 0,
    "published": "2026-11-29T17:00:00+00:00",
    "first_seen": "2026-11-29T16:00:31+00:00"
+  },
+  {
+   "site": "Politico Europe",
+   "category": "פוליטיקה",
+   "subcategory": "אירופה",
+   "keywords": [
+    "האיחוד האירופי"
+   ],
+   "title": "UK-EU food deal ends the ‘sausage war’",
+   "summary": "After five years, the two sides have found a deal each can swallow.",
+   "link": "https://www.politico.eu/article/uk-eu-food-deal-ends-sausage-war/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "image": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/11/28/GettyImages-1235155565-scaled.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-29T17:00:00+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
   },
   {
    "site": "ישראל היום",
@@ -24156,23 +24626,6 @@
    "first_seen": "2026-11-29T17:00:31+00:00"
   },
   {
-   "site": "The Jerusalem Post",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "לבנון"
-   ],
-   "title": "Lebanon's legal paradoxes: Hunting Hezbollah, arrest over Nasrallah poster, Israel-linked funds",
-   "summary": "Lebanese authorities have reportedly stepped up efforts to pursue Hezbollah members implicated in the Bsharri case while a political activist is detained after removing a poster of Nasrallah.",
-   "link": "https://www.jpost.com/middle-east/article-916491",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/744740",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T16:33:24+00:00",
-   "first_seen": "2026-11-29T15:00:32+00:00"
-  },
-  {
    "site": "Ynet",
    "category": "פוליטיקה",
    "subcategory": "מפלגות",
@@ -24281,23 +24734,6 @@
   {
    "site": "Al-Monitor",
    "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "איראן"
-   ],
-   "title": "OPEC+ puts off contentious production capacity decision",
-   "summary": "Saudi Arabia, Russia and the 19 other OPEC+ members on Sunday put off a decision on contentious production capacity levels, citing market \"uncertainty\" as the Iran and Ukraine wars have muddied the outlook. Analysts had expected the Organization of the Petroleum Exporting…",
-   "link": "https://www.al-monitor.com/originals/2026/11/opec-puts-contentious-production-capacity-decision",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T16:30:23+00:00",
-   "first_seen": "2026-11-29T16:30:27+00:00"
-  },
-  {
-   "site": "Al-Monitor",
-   "category": "פוליטיקה",
    "subcategory": "המזרח התיכון והעולם",
    "keywords": [
     "אוקראינה",
@@ -24332,24 +24768,6 @@
    "first_seen": "2026-11-29T21:30:26+00:00"
   },
   {
-   "site": "ישראל היום",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "בן גביר",
-    "נתניהו"
-   ],
-   "title": "בן גביר הודיע: נתניהו מגבה אותי - המפכ\"ל לא ייצג את ישראל בכנס האינטרפול",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Xc2ItTEdHMzVpWDNqcHhLcDdQRXVQeEZrblpYRVlOcExmRTA2VlJsYXdndTVFZUhibGt3TXhZUngxamwtcUxINVNzNzh0YWhTSEtzd3luZnRPeFNQNHZFUjFNWUtrR3VO?oc=5",
-   "image": "",
-   "url": "https://www.israelhayom.co.il/news/local/article/21959153",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T16:29:11+00:00",
-   "first_seen": "2026-11-29T17:30:28+00:00"
-  },
-  {
    "site": "ספורט 5",
    "category": "ספורט",
    "subcategory": "לה ליגה",
@@ -24382,23 +24800,6 @@
    "itried": 0,
    "published": "2026-11-29T16:28:28+00:00",
    "first_seen": "2026-11-29T20:00:29+00:00"
-  },
-  {
-   "site": "The Washington Post",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "איראן"
-   ],
-   "title": "Elon Musk must answer for Iran’s Starlink use, key House Democrat says",
-   "summary": "Rep. Jim Himes, the incoming Intelligence Committee chair, said Iran’s unauthorized use of the satellite internet service is “on the list of things” SpaceX must address.",
-   "link": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T16:28:05+00:00",
-   "first_seen": "2026-11-29T17:00:31+00:00"
   },
   {
    "site": "N12",
@@ -24436,46 +24837,11 @@
    "first_seen": "2026-11-29T17:30:28+00:00"
   },
   {
-   "site": "בחדרי חרדים",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "איזנקוט",
-    "נתניהו"
-   ],
-   "title": "הליכוד מכחיש: נתניהו הציע לאיזנקוט לכהן מיד כראש הממשלה",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nQmVLUGlNVHUwT2Npb203NjVWTUhjeU11SHl5TUNrUW04Y3ppeWsxenFMVnhIYy10SFRzOXNPVWxOdVZsVmFaQVIwYw?oc=5",
-   "image": "",
-   "url": "https://www.bhol.co.il/news/1745922",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T16:28:00+00:00",
-   "first_seen": "2026-11-29T17:30:28+00:00"
-  },
-  {
    "site": "ערוץ 7",
    "category": "פוליטיקה",
    "subcategory": "מפלגות",
    "keywords": [
     "הליכוד"
-   ],
-   "title": "הליכוד: הדיווחים לפיהם נתניהו ביקש להתחיל את הרוטציה לאחר כמה חודשים - שקריים",
-   "summary": "",
-   "link": "https://www.inn.co.il/flashes/1143117",
-   "image": "https://www.inn.co.il/files/pictures/0/0.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T16:26:42+00:00",
-   "first_seen": "2026-11-29T17:30:28+00:00"
-  },
-  {
-   "site": "ערוץ 7",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "נתניהו"
    ],
    "title": "הליכוד: הדיווחים לפיהם נתניהו ביקש להתחיל את הרוטציה לאחר כמה חודשים - שקריים",
    "summary": "",
@@ -24561,23 +24927,6 @@
    "subcategory": "מפלגות",
    "keywords": [
     "הציונות הדתית"
-   ],
-   "title": "\"אני מאמין למנסור עבאס\": הח\"כ מהציונות הדתית באמירה מפתיעה מאוד",
-   "summary": "ח\"כ איתמר איתם (הציונות הדתית) תקף בריאיון ל-103fm את האפשרות להקמת ממשלה בתמיכת המפלגות הערביות, הזהיר מהשלכותיה והתייחס להצהרתו של מנסור עבאס על חמאס",
-   "link": "https://www.maariv.co.il/news/politics/article-1393524",
-   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,w_1200/1165141",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T16:21:51+00:00",
-   "first_seen": "2026-11-29T16:30:27+00:00"
-  },
-  {
-   "site": "מעריב",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "מנסור עבאס"
    ],
    "title": "\"אני מאמין למנסור עבאס\": הח\"כ מהציונות הדתית באמירה מפתיעה מאוד",
    "summary": "ח\"כ איתמר איתם (הציונות הדתית) תקף בריאיון ל-103fm את האפשרות להקמת ממשלה בתמיכת המפלגות הערביות, הזהיר מהשלכותיה והתייחס להצהרתו של מנסור עבאס על חמאס",
@@ -24732,6 +25081,23 @@
    "first_seen": "2026-11-29T16:30:27+00:00"
   },
   {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
+   "keywords": [
+    "נאסד\"ק"
+   ],
+   "title": "Nasdaq to expand trading hours. What does that mean?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFduREFCYUc3TjZ1UEVidVhQRm9tNXZDaWVHSEtNUXg0eG5pcExLRXk1U3RiUXljMW9uWDhMa09adG1wb1RPMVdVaVotdWxTWnFNSFlxLV93NkVLd1UyNnB0QWZVLVloVUx4bjRfa0JGVzU1SWZQQVlvVjNLbU43a1JCTnZ1UzFuZy1qVFJJVXhQbzdYd1Ryb2wyWk82dw?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/44289dfef31608093ba603300936689fadac92d70bef8c49fa51819e894033e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsnation_articles_600%2F412eb621ad6d06e0f0065f9aca81fad8.jpg_up.jpg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-expand-trading-hours-does-161604475.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-29T16:16:04+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "Goal.com",
    "category": "ספורט",
    "subcategory": "לה ליגה",
@@ -24778,7 +25144,7 @@
    "image": "",
    "url": "https://main.knesset.gov.il/apps/legislation/main/bills/154592",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-11-29T16:12:07+00:00",
    "first_seen": "2026-11-30T03:00:34+00:00"
   },
@@ -31988,23 +32354,6 @@
    "first_seen": "2026-11-29T11:30:28+00:00"
   },
   {
-   "site": "The Hill",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "סין"
-   ],
-   "title": "GOP, Trump on course to clash over chip export controls",
-   "summary": "President Trump’s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated…",
-   "link": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Trade-Policy_Lillis_AP_Julia-Demaree-Nikhinson.jpg?w=900",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T11:00:00+00:00",
-   "first_seen": "2026-11-29T11:47:33+00:00"
-  },
-  {
    "site": "Yahoo Finance",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -32107,23 +32456,6 @@
    "first_seen": "2026-11-29T11:30:28+00:00"
   },
   {
-   "site": "Al Jazeera English",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "אוקראינה"
-   ],
-   "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-   "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
-   "link": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0bf6f7-1795946231.jpg?resize=1920%2C1440",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-29T10:50:38+00:00",
-   "first_seen": "2026-11-29T11:30:28+00:00"
-  },
-  {
    "site": "Barron's",
    "category": "כלכלה",
    "subcategory": "שוק ההון בישראל",
@@ -32155,23 +32487,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-11-29T10:47:33+00:00",
-   "first_seen": "2026-11-29T11:00:32+00:00"
-  },
-  {
-   "site": "Al-Monitor",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "סעודיה"
-   ],
-   "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-   "summary": "By Timour Azhari and Mohammed Benmansour RIYADH, Nov 29 (Reuters) - The war in Yemen could end \"tomorrow\" if the Iran-aligned Houthis agree to a UN-backed peace plan, but the Saudi-led coalition will sustain military pressure for as long as needed to bring them to the…",
-   "link": "https://www.al-monitor.com/originals/2026/11/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-29T10:46:26+00:00",
    "first_seen": "2026-11-29T11:00:32+00:00"
   },
   {
@@ -34395,6 +34710,23 @@
    "first_seen": "2026-11-29T11:00:32+00:00"
   },
   {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "עבודה ושכר",
+   "keywords": [
+    "שוק העבודה"
+   ],
+   "title": "What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWnNfS1dsa01vdUU5SUUtWVN6OXgyYWFkVnYxNThmZmdTMU5fN0hyT2hPeXItTW9TRHRGNlFlTlI4MHo3Sm44aXJXTEthZTdWdjFHQzJtV3lXbi1fLVRmaHlsY2V4dVpGX0FaMDVLM0J6LXNGVTRnZWZWSmo2TDlfTzNraDdtZGhYWUI2WGlYeGpDME9LVHlrTTZR?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/e2ed8b7ebe0020b02b3b3e556c1078f964cc15cebc6c7b27015608cc4a970c93/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F93cdd1353bfcbc707327c3e2c643fc61",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/expect-markets-week-mrvl-okta-084135657.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-29T08:41:35+00:00",
+   "first_seen": "2026-11-30T03:30:24+00:00"
+  },
+  {
    "site": "גלובס",
    "category": "כלכלה",
    "subcategory": "שוק ההון בישראל",
@@ -34804,23 +35136,6 @@
    "itried": 0,
    "published": "2026-11-29T08:18:30+00:00",
    "first_seen": "2026-11-29T08:30:27+00:00"
-  },
-  {
-   "site": "The Times of Israel",
-   "category": "פוליטיקה",
-   "subcategory": "מפלגות",
-   "keywords": [
-    "ישר!"
-   ],
-   "title": "Eisenkot, Netanyahu begin meeting at IDF HQ amid efforts for potential unity government; Yashar meeting separately with B'Yachad",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUnV3bnNHek8wV1ZRZnh0MkpoUU1jMWVud0pyOWhISzBxcGhDTzliNk0tX1VkaHJnckR2MVl5N2l3cmQ3QWVKV1NMcWdxY0RId25LU3MzaGdzUFp0TU5ldTZ4SUN1SFprTFJSZzlkX21tUEFZekFTdHB1OEZaNEY1OGtpa0RNRzFoejNfdk9fOC1uTGhSWTd1Q19zR0hNNTAwSGQ3YUp5eGg3UHRSbXdzazRPYUNUNVI2RjVOYlZVSTVwdHZYUjNXQUJKZXpicWRPZjRhVE5zYmk2WjBJX1JFa0xkYUxFWFFjVDFQcTZHZzY1SWotMHpRVnloc0RlSHBG?oc=5",
-   "image": "",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-begin-meeting-at-idf-hq-amid-efforts-for-potential-unity-government-yashar-meeting-separately-with-byachad/",
-   "gtried": 2,
-   "itried": 3,
-   "published": "2026-11-29T08:18:02+00:00",
-   "first_seen": "2026-11-29T09:30:29+00:00"
   },
   {
    "site": "דה מרקר",
@@ -35867,7 +36182,7 @@
    "first_seen": "2026-11-21T14:00:32+00:00"
   },
   {
-   "site": "הכנסת",
+   "site": "gov.il",
    "category": "פוליטיקה",
    "subcategory": "כנסת וממשלה",
    "keywords": [
@@ -37452,14 +37767,14 @@
    "keywords": [
     "הפועל באר שבע"
    ],
-   "title": "\"הרשיתם לעצמכם\": מאחורי האסיפה הקשה בהפועל באר שבע",
+   "title": "\"רן החליט לפוצץ הכל\": מאחורי האסיפה הקשה בהפועל באר שבע",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KRWpPSmV5UUZ1RF9TWkRsRWtyU1A4ekNrMUJ5eHVZX3MySk5JQTYwLVJ6cjVJZDZTb3pvaEUtcVk2SHBWU0JfeDhqcWt6U1JyNklWTVB6cHBEc0JVbk5yLXhhbUtwXzh5R2VnUzdDSmY?oc=5",
    "image": "https://www.sport5.co.il/Sip_Storage/FILES/6/size944x700/1812056.jpg",
    "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=569413",
    "gtried": 0,
    "itried": 0,
-   "published": "2026-11-29T04:05:34+00:00",
+   "published": "2026-11-29T04:04:00+00:00",
    "first_seen": "2026-11-29T05:30:25+00:00"
   },
   {
@@ -41278,23 +41593,6 @@
    "first_seen": "2026-11-28T15:30:27+00:00"
   },
   {
-   "site": "The Hill",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "האיחוד האירופי"
-   ],
-   "title": "EU summit fails to reach budget agreement after 15 hours of negotiations",
-   "summary": "The European Union (EU) again failed to reach a budget agreement during talks in Brussels this week as a group of countries walked out of the meeting in protest over the budget’s size and negotiation format, leaving the transnational government without a settlement. European…",
-   "link": "https://thehill.com/policy/international/6245999-eu-budget-talks-fail/",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a5e0cc2eb8788.45442219-e1795879678295.jpeg?w=900",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T14:54:26+00:00",
-   "first_seen": "2026-11-28T15:00:32+00:00"
-  },
-  {
    "site": "Yahoo Finance",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -41310,23 +41608,6 @@
    "itried": 0,
    "published": "2026-11-28T14:52:50+00:00",
    "first_seen": "2026-11-29T04:30:29+00:00"
-  },
-  {
-   "site": "The Washington Times",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "האיחוד האירופי"
-   ],
-   "title": "Belgium EU Western Balkans",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQVc2azF2Z0pkaDZuUVlEQXNKOERzLU5nYXo0Z2RxSWM4dXRHZlVnMzlaV2xWdjlfazFTdTE4MkgwOVBGSkJqRWFiN2c1R0JGLXZYN1d4T0NTOEVVZzQ4eHVRSDFaalRZbEJNdzVVWVg0RFZPMEgyVGs2akh5YVpQdS1rVWZtd1FXeUVoektzbkJkdw?oc=5",
-   "image": "",
-   "url": "https://www.washingtontimes.com/multimedia/image/ap_belgium_eu_western_balkans_13_61jpg/",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-11-28T14:50:54+00:00",
-   "first_seen": "2026-11-28T21:00:32+00:00"
   },
   {
    "site": "זמן ישראל",
@@ -41499,23 +41780,6 @@
    "first_seen": "2026-11-28T14:30:31+00:00"
   },
   {
-   "site": "The Guardian",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "בריטניה"
-   ],
-   "title": "‘Andy holds the pen’: will Burnham’s 10-year plan live up to the hype?",
-   "summary": "Many hopes riding on PM’s promised blueprint and vision statement for the UK – but how far-reaching will it be? With Andy Burnham’s 10-year-plan due in little more than two weeks, the scramble for influence over the UK’s future direction has reached a fever pitch among MPs,…",
-   "link": "https://www.theguardian.com/politics/2026/nov/28/andy-holds-the-pen-will-burnhams-10-year-plan-live-up-to-the-hype",
-   "image": "https://i.guim.co.uk/img/media/16b534f184f9f7555f61d243db056498dd9c043c/56_6_4918_3935/master/4918.jpg?width=140&quality=85&auto=format&fit=max&s=e89bf2387f351d5baa7a05d71e74600a",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T14:00:41+00:00",
-   "first_seen": "2026-11-28T14:30:31+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "הליגה האירופית",
@@ -41635,23 +41899,6 @@
    "first_seen": "2026-11-29T10:00:34+00:00"
   },
   {
-   "site": "The Guardian",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "בריטניה"
-   ],
-   "title": "Argentina fails to block oil drilling off Falkland Islands",
-   "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil…",
-   "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
-   "image": "https://i.guim.co.uk/img/media/32371dbe4bb863597422e9658bc6f2ab94586f6c/301_0_2043_1635/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=ea56b0b7871d801ab073df12080686d1",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T13:22:10+00:00",
-   "first_seen": "2026-11-28T13:30:27+00:00"
-  },
-  {
    "site": "Fortune",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -41743,23 +41990,6 @@
    "subcategory": "בחירות וסקרים",
    "keywords": [
     "בחירות"
-   ],
-   "title": "משבר דיור ותסכול ציבורי גובר הכריעו את ממשלת סנצ'ס. הימין הקיצוני בדרך להרוויח מכך",
-   "summary": "אזרחי ספרד יצביעו מחר בבחירות עליהן הכריז ראש הממשלה בחודש שעבר. לפי סקרים השמרנים יזדקקו ל-vox הקיצונית להקמת קואליציה.",
-   "link": "https://www.haaretz.co.il/news/world/europe/2026-11-28/ty-article-magazine/.premium/000001a2-20fa-d62f-a5ff-effb00000000",
-   "image": "https://img.haarets.co.il/bs/000001a2-21c9-d809-adef-6bed53d90000/1d/da/880e31f4416d9094de4ff93686ad/313330.jpg?width=108&height=81",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T12:51:16+00:00",
-   "first_seen": "2026-11-28T13:00:37+00:00"
-  },
-  {
-   "site": "הארץ",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "הימין הקיצוני באירופה"
    ],
    "title": "משבר דיור ותסכול ציבורי גובר הכריעו את ממשלת סנצ'ס. הימין הקיצוני בדרך להרוויח מכך",
    "summary": "אזרחי ספרד יצביעו מחר בבחירות עליהן הכריז ראש הממשלה בחודש שעבר. לפי סקרים השמרנים יזדקקו ל-vox הקיצונית להקמת קואליציה.",
@@ -42044,23 +42274,6 @@
    "first_seen": "2026-11-29T02:30:26+00:00"
   },
   {
-   "site": "Deutsche Welle",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "האיחוד האירופי"
-   ],
-   "title": "As Spain votes, what could change for Europe?",
-   "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
-   "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
-   "image": "https://static.dw.com/image/80041532_6.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T11:24:00+00:00",
-   "first_seen": "2026-11-28T11:30:27+00:00"
-  },
-  {
    "site": "Bloomberg",
    "category": "כלכלה",
    "subcategory": "מאקרו ישראל",
@@ -42075,23 +42288,6 @@
    "gtried": 0,
    "itried": 3,
    "published": "2026-11-28T11:23:11+00:00",
-   "first_seen": "2026-11-28T12:00:32+00:00"
-  },
-  {
-   "site": "Bloomberg",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "האיחוד האירופי"
-   ],
-   "title": "Thailand Looks to Seal EU Trade Deal by End-2027, PM Anutin Says",
-   "summary": "Thailand expects to conclude talks on a free trade agreement with the European Union by the end of 2027, Prime Minister Anutin Charnvirakul said, adding that the recent conclusion of trade talks with the US has encouraged other partners to pursue deals with his country.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-looks-to-seal-eu-trade-deal-by-end-2027-pm-anutin-says",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-28T11:17:38+00:00",
    "first_seen": "2026-11-28T12:00:32+00:00"
   },
   {
@@ -42267,23 +42463,6 @@
    "first_seen": "2026-11-28T11:00:32+00:00"
   },
   {
-   "site": "Politico Europe",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "הימין הקיצוני באירופה"
-   ],
-   "title": "Santiago Abascal: Spain’s far-right kingmaker",
-   "summary": "The man who built Vox into Spain’s most successful far-right force now faces his biggest test: translating electoral gains into a lasting role in government.",
-   "link": "https://www.politico.eu/article/santiago-abascal-spain-election-2026-far-right-kingmaker/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "image": "https://www.politico.eu/wp-content/uploads/2026/11/27/GettyImages-1519755707-1024x683.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T10:45:17+00:00",
-   "first_seen": "2026-11-28T11:00:32+00:00"
-  },
-  {
    "site": "Bloomberg",
    "category": "כלכלה",
    "subcategory": "מאקרו ישראל",
@@ -42311,23 +42490,6 @@
    "summary": "A strike from Uruguayan Santiago Rodríguez ruins the Argentine's dream of winning his second American league in the first round",
    "link": "https://www.marca.com/en/football/mls/2026/11/28/messi-s-inter-eliminated-from-the-mls-by-columbus-with-a-goal-in-the-final-minute.html",
    "image": "https://e00-xlk-ue-marca-en.uecdn.es/files/og_thumbnail/uploads/2026/11/09/6af19d6b08815.jpeg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-28T10:36:41+00:00",
-   "first_seen": "2026-11-28T11:00:32+00:00"
-  },
-  {
-   "site": "Al Jazeera English",
-   "category": "פוליטיקה",
-   "subcategory": "אירופה",
-   "keywords": [
-    "הימין הקיצוני באירופה"
-   ],
-   "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-   "summary": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-   "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0a958205d5-1795855746.jpg?resize=1920%2C1440",
    "url": "",
    "gtried": 0,
    "itried": 0,
@@ -44505,23 +44667,6 @@
    "itried": 0,
    "published": "2026-11-27T23:06:00+00:00",
    "first_seen": "2026-11-27T23:22:30+00:00"
-  },
-  {
-   "site": "Financial Times",
-   "category": "כלכלה",
-   "subcategory": "הייטק וסטארטאפים",
-   "keywords": [
-    "בינה מלאכותית"
-   ],
-   "title": "OpenAI countersues Apple for stealing trade secrets",
-   "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-   "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-27T23:00:08+00:00",
-   "first_seen": "2026-11-27T19:00:32+00:00"
   },
   {
    "site": "וואלה",
@@ -49306,23 +49451,6 @@
    "first_seen": "2026-11-27T10:00:33+00:00"
   },
   {
-   "site": "JDN",
-   "category": "פוליטיקה",
-   "subcategory": "חקיקה ומשפט",
-   "keywords": [
-    "חוק הגיוס"
-   ],
-   "title": "המגעים להקמת הממשלה: מנסור עבאס צפוי להצהיר שחמאס הוא ארגון טרור",
-   "summary": "יו\"ר רע\"ם צפוי להגדיר את חמאס ארגון טרור, כפי שדרש גדי איזנקוט. עבאס הודיע שיתייחס לסוגיה בריאיון שישודר במוצאי שבת.",
-   "link": "https://www.jdn.co.il/news/2773470/",
-   "image": "https://www.jdn.co.il/wp-content/uploads/2026/11/F261117CG72.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-27T08:56:22+00:00",
-   "first_seen": "2026-11-27T09:00:34+00:00"
-  },
-  {
    "site": "Ynet",
    "category": "כלכלה",
    "subcategory": "מטבעות וסחורות",
@@ -51338,23 +51466,6 @@
    "itried": 3,
    "published": "2026-11-27T06:00:00+00:00",
    "first_seen": "2026-11-27T07:30:26+00:00"
-  },
-  {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוליג",
-   "keywords": [
-    "יורוליג"
-   ],
-   "title": "Watch the NextGen Vienna Pre-Qualifier free on EuroLeague TV",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0dvRnVvSTFPeC1PWUNhMlBCZVBIOGtlQUZyN0dkZ2psVzZ4ZkFYVHRKbDRkRkRLRjN2RHhkRGpseUt1NlJ4OFVBMDVieGhfeEtudlJad2xlNjFPMlFoRHFoZ05qdndrSWthMG9HLVQ2Nk4ySWZpbHlYcDA5RUk5YUJyVURXOUdQWDJMbFhXVXlFSHl6bGlPM1dTRnB4QmhaYU8tNDQ5VGlxbHFFcy12TUdwa2c?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/euroleague/news/watch-the-nextgen-vienna-pre-qualifier-free-on-euroleague-tv/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-27T06:00:00+00:00",
-   "first_seen": "2026-11-28T01:00:29+00:00"
   },
   {
    "site": "ביזפורטל",
@@ -57295,23 +57406,6 @@
    "first_seen": "2026-11-26T13:00:36+00:00"
   },
   {
-   "site": "ביזפורטל",
-   "category": "כלכלה",
-   "subcategory": "מטבעות וסחורות",
-   "keywords": [
-    "זהב"
-   ],
-   "title": "הזהב התאושש ל-3,570 דולר אחרי הצלילה מתחת ל-3,500 דולר",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BT2RyaVFxS1pPdkc2a2FnQ01jRUU2ZmxYVWcxbE4wNDI2WU4zTE5yWmhHdkNVZk42V2oza3g2Um5lY3YwVlpHcl9FaEZSc0tEanM5UGROMWJhQjJjMG1tUlNwMFI2Zi1xSFhVTVFpUWk?oc=5",
-   "image": "https://res.cloudinary.com/bizportal/image/upload/t_art1200/giflib/news/rsPhoto/sz_367/bizimg_8da2e46f65.jpg",
-   "url": "https://www.bizportal.co.il/globalmarkets/news/article/20050262",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-26T11:26:00+00:00",
-   "first_seen": "2026-11-26T14:30:26+00:00"
-  },
-  {
    "site": "Investing.com",
    "category": "כלכלה",
    "subcategory": "מאקרו ישראל",
@@ -60069,23 +60163,6 @@
    "first_seen": "2026-11-25T16:30:26+00:00"
   },
   {
-   "site": "Investing.com",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "נאסד\"ק"
-   ],
-   "title": "Ocugen receives Nasdaq notice for bid price deficiency, maintains listing",
-   "summary": "",
-   "link": "https://www.investing.com/news/sec-filings/ocugen-receives-nasdaq-notice-for-bid-price-deficiency-maintains-listing-93CH-5051783",
-   "image": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-11-26T00:00:37+00:00",
-   "first_seen": "2026-11-26T00:30:26+00:00"
-  },
-  {
    "site": "Bloomberg",
    "category": "כלכלה",
    "subcategory": "כלכלה עולמית",
@@ -60100,24 +60177,6 @@
    "gtried": 0,
    "itried": 3,
    "published": "2026-11-25T23:54:41+00:00",
-   "first_seen": "2026-11-26T00:00:35+00:00"
-  },
-  {
-   "site": "Bloomberg",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "הפדרל ריזרב",
-    "ריבית בארה\"ב"
-   ],
-   "title": "Holtz-Eakin: 50bps Hike Would Send ‘Important Message’",
-   "summary": "American Action Forum President Douglas Holtz-Eakin says a half-point Federal Reserve rate hike would send an important message that policymakers are serious about returning inflation to target. The former Congressional Budget Office director says, however, tariffs and market…",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-25/holtz-eakin-50bps-hike-would-send-important-message-video",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-25T23:44:52+00:00",
    "first_seen": "2026-11-26T00:00:35+00:00"
   },
   {
@@ -60169,23 +60228,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-11-25T23:10:57+00:00",
-   "first_seen": "2026-11-25T23:30:29+00:00"
-  },
-  {
-   "site": "Bloomberg",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "נאסד\"ק"
-   ],
-   "title": "Bloomberg Businessweek Daily Podcast: Nasdaq Bounces Back",
-   "summary": "The people, companies and trends shaping the global economy. Watch Carol and Tim LIVE every day on YouTube: http://bit.ly/3vTiACF On today’s episode: Michael Ball, Bloomberg News Macro Strategist & Jess Menton, Bloomberg News US Equities Team Lead Ian King, Bloomberg…",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-25/businessweek-daily-podcast-nasdaq-bounces-back-video",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-11-25T23:03:19+00:00",
    "first_seen": "2026-11-25T23:30:29+00:00"
   },
   {
@@ -70942,7 +70984,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-11-23T02:46:27+00:00",
    "first_seen": "2026-11-23T04:00:33+00:00"
   },
