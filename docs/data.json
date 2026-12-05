@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:00:37+00:00",
+ "updated": "2026-12-05T23:30:24+00:00",
  "feeds": [
   {
    "site": "Ynet",
@@ -84,26 +84,26 @@
   {
    "site": "N12",
    "url": "https://rcs.mako.co.il/rss/MainSliderRss.xml",
-   "ok": false,
-   "found": 0,
+   "ok": true,
+   "found": 3,
    "matched": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": ""
   },
   {
    "site": "N12",
    "url": "https://rcs.mako.co.il/rss/Sports-football-il.xml",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "found": 20,
+   "matched": 9,
+   "error": ""
   },
   {
    "site": "N12",
    "url": "https://rcs.mako.co.il/rss/Sports-football-world.xml",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "found": 20,
+   "matched": 10,
+   "error": ""
   },
   {
    "site": "N12",
@@ -148,10 +148,10 @@
   {
    "site": "וואלה",
    "url": "https://rss.walla.co.il/feed/2",
-   "ok": true,
-   "found": 30,
-   "matched": 2,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "site": "הארץ",
@@ -230,15 +230,15 @@
    "url": "https://feeds.bbci.co.uk/sport/rss.xml",
    "ok": true,
    "found": 58,
-   "matched": 15,
+   "matched": 16,
    "error": ""
   },
   {
    "site": "BBC Sport",
    "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
    "ok": true,
-   "found": 68,
-   "matched": 26,
+   "found": 67,
+   "matched": 28,
    "error": ""
   },
   {
@@ -277,7 +277,7 @@
    "site": "The Guardian",
    "url": "https://www.theguardian.com/football/rss",
    "ok": true,
-   "found": 63,
+   "found": 64,
    "matched": 37,
    "error": ""
   },
@@ -334,7 +334,7 @@
    "url": "https://sports.yahoo.com/rss/",
    "ok": true,
    "found": 50,
-   "matched": 5,
+   "matched": 2,
    "error": ""
   },
   {
@@ -342,7 +342,7 @@
    "url": "https://sports.yahoo.com/nba/rss/",
    "ok": true,
    "found": 50,
-   "matched": 42,
+   "matched": 41,
    "error": ""
   },
   {
@@ -397,8 +397,8 @@
    "site": "ספורט 5",
    "url": "https://news.google.com/rss/search?q=site%3Asport5.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 99,
-   "matched": 27,
+   "found": 98,
+   "matched": 16,
    "error": ""
   },
   {
@@ -437,7 +437,7 @@
    "site": "כאן",
    "url": "https://news.google.com/rss/search?q=site%3Akan.org.il%20%D7%A1%D7%A4%D7%95%D7%A8%D7%98%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 81,
+   "found": 79,
    "matched": 0,
    "error": ""
   },
@@ -445,15 +445,15 @@
    "site": "כאן",
    "url": "https://news.google.com/rss/search?q=site%3Akan.org.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 78,
-   "matched": 21,
+   "found": 76,
+   "matched": 20,
    "error": ""
   },
   {
    "site": "רשת 13",
    "url": "https://news.google.com/rss/search?q=site%3A13tv.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 62,
+   "found": 63,
    "matched": 0,
    "error": ""
   },
@@ -470,7 +470,7 @@
    "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
    "ok": true,
    "found": 30,
-   "matched": 17,
+   "matched": 18,
    "error": ""
   },
   {
@@ -494,16 +494,16 @@
    "url": "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 36,
+   "matched": 34,
    "error": ""
   },
   {
    "site": "Sports Rabbi",
    "url": "https://www.sportsrabbi.com/feed/",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "ok": true,
+   "found": 10,
+   "matched": 8,
+   "error": ""
   },
   {
    "site": "ESPN",
@@ -517,7 +517,7 @@
    "site": "NBA.com",
    "url": "https://news.google.com/rss/search?q=site%3Anba.com/news%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 13,
+   "found": 15,
    "matched": 4,
    "error": ""
   },
@@ -526,7 +526,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Auefa.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 43,
+   "matched": 47,
    "error": ""
   },
   {
@@ -534,7 +534,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aeuroleaguebasketball.net%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 29,
+   "matched": 34,
    "error": ""
   },
   {
@@ -557,7 +557,7 @@
    "site": "Reuters",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com/sports%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 78,
+   "found": 80,
    "matched": 9,
    "error": ""
   },
@@ -565,7 +565,7 @@
    "site": "Reuters",
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com/world%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 40,
+   "found": 39,
    "matched": 15,
    "error": ""
   },
@@ -574,7 +574,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Areuters.com/business%20OR%20site%3Areuters.com/markets%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 5,
+   "matched": 7,
    "error": ""
   },
   {
@@ -590,7 +590,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aapnews.com%20politics%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 20,
+   "matched": 19,
    "error": ""
   },
   {
@@ -606,14 +606,14 @@
    "url": "https://news.google.com/rss/search?q=site%3Ableacherreport.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 5,
+   "matched": 6,
    "error": ""
   },
   {
    "site": "Fox Sports",
    "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
    "ok": true,
-   "found": 19,
+   "found": 18,
    "matched": 1,
    "error": ""
   },
@@ -622,7 +622,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Anbcsports.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 11,
+   "matched": 12,
    "error": ""
   },
   {
@@ -630,32 +630,32 @@
    "url": "https://www.si.com/feed",
    "ok": true,
    "found": 83,
-   "matched": 11,
+   "matched": 10,
    "error": ""
   },
   {
    "site": "The Independent",
    "url": "https://news.google.com/rss/search?q=site%3Aindependent.co.uk/sport%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 58,
+   "found": 60,
    "matched": 9,
    "error": ""
   },
   {
    "site": "The Telegraph",
    "url": "https://www.telegraph.co.uk/sport/rss.xml",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 402: Payment Required"
+   "ok": true,
+   "found": 103,
+   "matched": 12,
+   "error": ""
   },
   {
    "site": "The Telegraph",
    "url": "https://www.telegraph.co.uk/football/rss.xml",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 402: Payment Required"
+   "ok": true,
+   "found": 120,
+   "matched": 56,
+   "error": ""
   },
   {
    "site": "Daily Mail",
@@ -670,14 +670,14 @@
    "url": "https://www.dailymail.co.uk/sport/football/index.rss",
    "ok": true,
    "found": 150,
-   "matched": 59,
+   "matched": 60,
    "error": ""
   },
   {
    "site": "talkSPORT",
    "url": "https://news.google.com/rss/search?q=site%3Atalksport.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
-   "found": 70,
+   "found": 68,
    "matched": 19,
    "error": ""
   },
@@ -717,7 +717,7 @@
    "site": "חדשות 13",
    "url": "https://news.google.com/rss/search?q=site%3A13tv.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 62,
+   "found": 63,
    "matched": 9,
    "error": ""
   },
@@ -741,8 +741,8 @@
    "site": "מקור ראשון",
    "url": "https://news.google.com/rss/search?q=site%3Amakorrishon.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 36,
-   "matched": 9,
+   "found": 34,
+   "matched": 8,
    "error": ""
   },
   {
@@ -757,7 +757,7 @@
    "site": "דבר",
    "url": "https://news.google.com/rss/search?q=site%3Adavar1.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 34,
+   "found": 35,
    "matched": 9,
    "error": ""
   },
@@ -773,7 +773,7 @@
    "site": "כלכליסט",
    "url": "https://news.google.com/rss/search?q=site%3Acalcalist.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 25,
+   "found": 28,
    "matched": 10,
    "error": ""
   },
@@ -781,8 +781,8 @@
    "site": "דה מרקר",
    "url": "https://news.google.com/rss/search?q=site%3Athemarker.com%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 22,
-   "matched": 10,
+   "found": 26,
+   "matched": 11,
    "error": ""
   },
   {
@@ -790,7 +790,7 @@
    "url": "https://www.inn.co.il/Rss.aspx",
    "ok": true,
    "found": 10,
-   "matched": 7,
+   "matched": 6,
    "error": ""
   },
   {
@@ -805,7 +805,7 @@
    "site": "כיכר השבת",
    "url": "https://news.google.com/rss/search?q=site%3Akikar.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 65,
+   "found": 63,
    "matched": 12,
    "error": ""
   },
@@ -813,7 +813,7 @@
    "site": "בחדרי חרדים",
    "url": "https://news.google.com/rss/search?q=site%3Abhol.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 59,
+   "found": 58,
    "matched": 26,
    "error": ""
   },
@@ -829,7 +829,7 @@
    "site": "העין השביעית",
    "url": "https://news.google.com/rss/search?q=site%3Athe7eye.org.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 4,
+   "found": 5,
    "matched": 0,
    "error": ""
   },
@@ -845,8 +845,8 @@
    "site": "הכנסת",
    "url": "https://news.google.com/rss/search?q=site%3Aknesset.gov.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 13,
-   "matched": 7,
+   "found": 8,
+   "matched": 4,
    "error": ""
   },
   {
@@ -854,7 +854,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Agov.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 4,
+   "matched": 2,
    "error": ""
   },
   {
@@ -877,8 +877,8 @@
    "site": "BBC News",
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
    "ok": true,
-   "found": 24,
-   "matched": 8,
+   "found": 23,
+   "matched": 7,
    "error": ""
   },
   {
@@ -933,8 +933,8 @@
    "site": "The Washington Post",
    "url": "https://feeds.washingtonpost.com/rss/politics",
    "ok": true,
-   "found": 28,
-   "matched": 22,
+   "found": 26,
+   "matched": 20,
    "error": ""
   },
   {
@@ -1062,7 +1062,7 @@
    "url": "https://www.ft.com/world?format=rss",
    "ok": true,
    "found": 25,
-   "matched": 10,
+   "matched": 9,
    "error": ""
   },
   {
@@ -1230,7 +1230,7 @@
    "url": "https://abcnews.go.com/abcnews/politicsheadlines",
    "ok": true,
    "found": 25,
-   "matched": 11,
+   "matched": 12,
    "error": ""
   },
   {
@@ -1278,7 +1278,7 @@
    "url": "https://feeds.bloomberg.com/markets/news.rss",
    "ok": true,
    "found": 20,
-   "matched": 6,
+   "matched": 7,
    "error": ""
   },
   {
@@ -1293,8 +1293,8 @@
    "site": "Bloomberg",
    "url": "https://feeds.bloomberg.com/technology/news.rss",
    "ok": true,
-   "found": 19,
-   "matched": 14,
+   "found": 18,
+   "matched": 13,
    "error": ""
   },
   {
@@ -1334,7 +1334,7 @@
    "url": "https://www.newsweek.com/rss",
    "ok": true,
    "found": 20,
-   "matched": 2,
+   "matched": 1,
    "error": ""
   },
   {
@@ -1422,7 +1422,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Awashingtontimes.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 14,
+   "matched": 15,
    "error": ""
   },
   {
@@ -1430,7 +1430,7 @@
    "url": "https://nypost.com/us-news/feed/",
    "ok": true,
    "found": 20,
-   "matched": 5,
+   "matched": 6,
    "error": ""
   },
   {
@@ -1438,7 +1438,7 @@
    "url": "https://nypost.com/news/feed/",
    "ok": true,
    "found": 20,
-   "matched": 5,
+   "matched": 6,
    "error": ""
   },
   {
@@ -1446,14 +1446,14 @@
    "url": "https://news.google.com/rss/search?q=site%3Abizportal.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 21,
+   "matched": 23,
    "error": ""
   },
   {
    "site": "ice",
    "url": "https://news.google.com/rss/search?q=site%3Aice.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 66,
+   "found": 74,
    "matched": 7,
    "error": ""
   },
@@ -1470,16 +1470,16 @@
    "url": "https://news.google.com/rss/search?q=site%3Afunder.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 11,
+   "matched": 9,
    "error": ""
   },
   {
    "site": "Geektime",
    "url": "https://www.geektime.co.il/feed/",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 30,
+   "matched": 14,
+   "error": ""
   },
   {
    "site": "בנק ישראל",
@@ -1534,7 +1534,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Afinance.yahoo.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 32,
+   "matched": 30,
    "error": ""
   },
   {
@@ -1542,7 +1542,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Abarrons.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 12,
+   "matched": 9,
    "error": ""
   },
   {
@@ -3318,6 +3318,57 @@
  ],
  "items": [
   {
+   "site": "The Jerusalem Post",
+   "category": "פוליטיקה",
+   "subcategory": "כנסת וממשלה",
+   "keywords": [
+    "כנסת"
+   ],
+   "title": "Protesters light Hanukkah candle outside Yashar MK Elisaf Peretz's home, call for unity government",
+   "summary": "Around 150 teens, reservists, bereaved families, and wounded soldiers lit the second Hanukkah candle outside MK Elisaf Peretz's Jerusalem home on Saturday night, urging a unity government.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917214",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749361",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-06T01:20:06+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "The Jerusalem Post",
+   "category": "פוליטיקה",
+   "subcategory": "מפלגות",
+   "keywords": [
+    "ישר!"
+   ],
+   "title": "Protesters light Hanukkah candle outside Yashar MK Elisaf Peretz's home, call for unity government",
+   "summary": "Around 150 teens, reservists, bereaved families, and wounded soldiers lit the second Hanukkah candle outside MK Elisaf Peretz's Jerusalem home on Saturday night, urging a unity government.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917214",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749361",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-06T01:20:06+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "The Jerusalem Post",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט"
+   ],
+   "title": "Protesters light Hanukkah candle outside Yashar MK Elisaf Peretz's home, call for unity government",
+   "summary": "Around 150 teens, reservists, bereaved families, and wounded soldiers lit the second Hanukkah candle outside MK Elisaf Peretz's Jerusalem home on Saturday night, urging a unity government.",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917214",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749361",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-06T01:20:06+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -3489,6 +3540,57 @@
    "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
+   "site": "Goal.com",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Beyond Raphinha and Gavi: Flick singles out Barcelona star for exceptional praise and reveals reason for his fury",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNak1IaHExVmpBR2NQSVF3WjlMbDB1TDY5dkJvRnpZdE5uaHd6aVg3VVF1a0tQa2NNU0tFdFUzM3V4enU5SUNSdVJtdTNpY3pDbWMyNW5GV3dTbTJlSjkwakNqM0t4U3hjWVFSX2dtdmpSTm16eF9OR0R1TVRQUjRsaVVPVGxuYTh2SkhKV0h1U0xndjNLaXVabkFfQ2lDRnlxNjBIVlc3MFkwRHU0UkFheUtOZS1rcVBPaGgxTXBVZlZBMDJ3Ny16c0x0NEcwVUhvSGdSaGZSQ043LUptTHNSOWJkVDhSMzVSMmhVQ3VpUjg0TnM?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T23:24:34+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Goal.com",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Beyond Raphinha and Gavi: Flick singles out Barcelona star for exceptional praise and reveals reason for his fury",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNak1IaHExVmpBR2NQSVF3WjlMbDB1TDY5dkJvRnpZdE5uaHd6aVg3VVF1a0tQa2NNU0tFdFUzM3V4enU5SUNSdVJtdTNpY3pDbWMyNW5GV3dTbTJlSjkwakNqM0t4U3hjWVFSX2dtdmpSTm16eF9OR0R1TVRQUjRsaVVPVGxuYTh2SkhKV0h1U0xndjNLaXVabkFfQ2lDRnlxNjBIVlc3MFkwRHU0UkFheUtOZS1rcVBPaGgxTXBVZlZBMDJ3Ny16c0x0NEcwVUhvSGdSaGZSQ043LUptTHNSOWJkVDhSMzVSMmhVQ3VpUjg0TnM?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T23:24:34+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Daily Mail",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "Bees deliver sting in the tail as Igor Thiago snatches late point for Brentford in 1-1 draw after comical sequence of Man City defending, writes MATT BARLOW",
+   "summary": "MATT BARLOW AT GTECH COMMUNITY STADIUM: Erling Haaland revived his vintage Zen celebration but Manchester City's peace was rocked byanother Brentford comeback.",
+   "link": "https://www.dailymail.com/sport/football/article-16342533/Brentford-Man-City-Igor-Thiago-Erling-Haaland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "image": "https://i.dailymail.com/1s/2026/12/05/22/112926469-0-image-a-57_1796511540924.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:23:11+00:00",
+   "first_seen": "2026-12-05T23:00:37+00:00"
+  },
+  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
@@ -3507,6 +3609,379 @@
    "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
+   "site": "BBC Sport",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "'No other team has our spirit' - Andrews on Man City draw",
+   "summary": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a late equaliser earned them a point at home against Manchester City.",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/45497470-f0fd-11f1-99a1-253766e7ad8b.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:21:46+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Sports Illustrated",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה",
+    "ריאל מדריד"
+   ],
+   "title": "Barcelona golea 4-1 al Celta y le saca nueve puntos al Real Madrid",
+   "summary": "Raphinha firmó un doblete para alcanzar el centenar de goles con el club azulgrana.",
+   "link": "https://www.si.com/mx/internacional/barcelona-golea-4-1-al-celta-y-le-saca-nueve-puntos-al-real-madrid?utm_source=RSS",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1024,h_576,x_0,y_94/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si_mexico/01m947zdjcj3x2bh99r1.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:20:20+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Sports Illustrated",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה",
+    "ריאל מדריד"
+   ],
+   "title": "Barcelona golea 4-1 al Celta y le saca nueve puntos al Real Madrid",
+   "summary": "Raphinha firmó un doblete para alcanzar el centenar de goles con el club azulgrana.",
+   "link": "https://www.si.com/mx/internacional/barcelona-golea-4-1-al-celta-y-le-saca-nueve-puntos-al-real-madrid?utm_source=RSS",
+   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1024,h_576,x_0,y_94/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si_mexico/01m947zdjcj3x2bh99r1.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:20:20+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "אינטר",
+    "ברצלונה",
+    "תוצאות"
+   ],
+   "title": "Barcelona win over Celta Vigo as Inter Milan draw at Frosinone",
+   "summary": "Barcelona extended their lead at the top of La Liga to nine points with a 4-1 win over Celta Vigo at the Nou Camp on Saturday. Gavi put Hansi Flick’s side ahead three minutes before half-time and Anthony Gordon doubled the advantage before the hour.",
+   "link": "https://sports.yahoo.com/soccer/articles/barcelona-win-over-celta-vigo-231830538.html",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T23:18:30+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה",
+    "לה ליגה",
+    "תוצאות"
+   ],
+   "title": "Barcelona win over Celta Vigo as Inter Milan draw at Frosinone",
+   "summary": "Barcelona extended their lead at the top of La Liga to nine points with a 4-1 win over Celta Vigo at the Nou Camp on Saturday. Gavi put Hansi Flick’s side ahead three minutes before half-time and Anthony Gordon doubled the advantage before the hour.",
+   "link": "https://sports.yahoo.com/soccer/articles/barcelona-win-over-celta-vigo-231830538.html",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T23:18:30+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "NBC Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "פרמייר ליג"
+   ],
+   "title": "Premier League",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQm5sZDlSaDkxOXF3UlUxaS13cVd0bVhndV9icGtzM3pfdmxJcHBlTnpibTlBYkcyNHhoMk9nRWZpTjM5U3JUY2xyclpaTlAyWnYtMndZWnZPRjA?oc=5",
+   "image": "",
+   "url": "https://www.nbcsports.com/soccer/premier-league",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-12-05T23:16:17+00:00",
+   "first_seen": "2026-12-05T16:30:31+00:00"
+  },
+  {
+   "site": "The Athletic",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "בוסטון סלטיקס",
+    "פורטלנד טרייל בלייזרס"
+   ],
+   "title": "NBA Cup live updates: Latest from Celtics vs. Pistons and Grizzlies vs. Trail Blazers quarterfinals today",
+   "summary": "Follow live coverage as the NBA Cup quarterfinals conclude with an intriguing doubleheader.",
+   "link": "https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-celtics-pistons-grizzlies-trail-blazers/vkXy14fKWcLP/",
+   "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_lXWksRbbTiBS_1440x960.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:15:13+00:00",
+   "first_seen": "2026-12-05T20:30:25+00:00"
+  },
+  {
+   "site": "The New York Times",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "בית המשפט העליון בארה\"ב"
+   ],
+   "title": "Army Set to Execute Nidal Hasan by Firing Squad",
+   "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday.",
+   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:13:49+00:00",
+   "first_seen": "2026-12-05T10:30:25+00:00"
+  },
+  {
+   "site": "CBS News",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "איראן"
+   ],
+   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/60x60/0fa0415edde75b3a5ea13bb5846be28c/gettyimages-2305026240.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:12:01+00:00",
+   "first_seen": "2026-12-04T13:30:26+00:00"
+  },
+  {
+   "site": "CBS News",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "טראמפ"
+   ],
+   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
+   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/60x60/0fa0415edde75b3a5ea13bb5846be28c/gettyimages-2305026240.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:12:01+00:00",
+   "first_seen": "2026-12-04T23:30:25+00:00"
+  },
+  {
+   "site": "The Guardian",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "אינטר",
+    "ברצלונה",
+    "תוצאות"
+   ],
+   "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+   "summary": "Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito…",
+   "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+   "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=140&quality=85&auto=format&fit=max&s=1f77c112e665ba24fd11ba3e1c416aff",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:10:57+00:00",
+   "first_seen": "2026-12-05T20:30:25+00:00"
+  },
+  {
+   "site": "The Guardian",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה",
+    "תוצאות"
+   ],
+   "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+   "summary": "Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito…",
+   "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+   "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=140&quality=85&auto=format&fit=max&s=1f77c112e665ba24fd11ba3e1c416aff",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:10:57+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Barcelona star names the 3 best players vs Celta Vigo",
+   "summary": "Barcelona star Jules Koundé has revealed the names of the three players who he feels stood out more than any others during the club’s latest outing.Hansi Flick’s Barca are for their part fresh of...",
+   "link": "https://sports.yahoo.com/soccer/articles/barcelona-star-names-3-best-231000782.html",
+   "image": "https://media.zenfs.com/en/get_spanish_football_news_articles_403/3f15458452115c750c11d453c909d247.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:10:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Barcelona star names the 3 best players vs Celta Vigo",
+   "summary": "Barcelona star Jules Koundé has revealed the names of the three players who he feels stood out more than any others during the club’s latest outing.Hansi Flick’s Barca are for their part fresh of...",
+   "link": "https://sports.yahoo.com/soccer/articles/barcelona-star-names-3-best-231000782.html",
+   "image": "https://media.zenfs.com/en/get_spanish_football_news_articles_403/3f15458452115c750c11d453c909d247.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:10:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "New York Post",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "טראמפ"
+   ],
+   "title": "Billie Holiday pardoned by Trump nearly 80 years after notorious hotel room drug raid",
+   "summary": "Holiday was convicted of narcotics possession in 1947 in Pennsylvania, leading the singer to receive a sentence of one year and a day behind bars.",
+   "link": "https://nypost.com/2026/12/05/us-news/billie-holiday-pardoned-by-trump-nearly-80-years-after-notorious-hotel-room-drug-raid/",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151140375.jpg?quality%3D90%26strip%3Dall",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:05:48+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "מפלגות",
+   "keywords": [
+    "ביחד",
+    "ישר!"
+   ],
+   "title": "הח\"כים שמרדו בבנט יתמזגו עם איזנקוט",
+   "summary": "עם השלמת ההליך, סיעת ישר תמנה 27 ח\"כים, ותשתווה לליכוד. לפיד יחזור ל\"יש עתיד\", ובנט יישאר לבד.",
+   "link": "https://www.ynet.co.il/news/article/rjvswzfg7x",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SJGJlMleQx/SJGJlMleQx_0_0_850_479_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:04:34+00:00",
+   "first_seen": "2026-12-05T22:00:39+00:00"
+  },
+  {
+   "site": "Ynet",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "בנט",
+    "לפיד"
+   ],
+   "title": "הח\"כים שמרדו בבנט יתמזגו עם איזנקוט",
+   "summary": "עם השלמת ההליך, סיעת ישר תמנה 27 ח\"כים, ותשתווה לליכוד. לפיד יחזור ל\"יש עתיד\", ובנט יישאר לבד.",
+   "link": "https://www.ynet.co.il/news/article/rjvswzfg7x",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SJGJlMleQx/SJGJlMleQx_0_0_850_479_0_medium.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:04:34+00:00",
+   "first_seen": "2026-12-05T22:00:39+00:00"
+  },
+  {
+   "site": "NBC Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "Extended HLs: Brentford v. Man City Matchweek 14",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTZPTkpLaG5fMWFBb3llNFMwMEFtby0wX3oyZl95UUVMRHZueTVla0tPeDhiaU0zbHhZOV9UVi1CblAwcE5ISTNuVkdDVXAtQnU4VTJUZzVZSGZNWjZnYy1lSHZzbzJVX3dHZVczWWhmZElnQkd2bHdlMTBaaUJWRUJTbkd5dXlfZVRwd0JVNFBiaTgtdHJ5S2luUzRfVXJpbGczeGN3RW1TUnlmUDdPN3M3eWxRUQ?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T23:03:45+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Daily Mail",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "קריסטל פאלאס",
+    "תוצאות"
+   ],
+   "title": "Crystal Palace suffer dramatic late collapse for second time in a week after conceding THREE times in final 11 minutes to draw with Aston Villa - as Unai Emery's side transform the boos into cheers yet again, writes JAMES SHARPE",
+   "summary": "JAMES SHARPE AT VILLA PARK: And yet, somehow, it was happening to them. 'Can we play you every week,' they sang.",
+   "link": "https://www.dailymail.com/sport/football/article-16342503/Crystal-Palace-suffer-dramatic-late-collapse-second-time-week-conceding-THREE-times-final-11-minutes-draw-Aston-Villa-Unai-Emerys-transform-boos-cheers-writes-JAMES-SHARPE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "image": "https://i.dailymail.com/1s/2026/12/05/17/112921611-0-image-a-30_1796492696751.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:02:48+00:00",
+   "first_seen": "2026-12-05T18:00:29+00:00"
+  },
+  {
+   "site": "Daily Mail",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "ארסנל",
+    "פרמייר ליג"
+   ],
+   "title": "'I don't care if they are champions!': Antonin Kinsky insists Tottenham must 'focus on ourselves' and not bitter rivals Arsenal - as they look to end miserable north London derby run",
+   "summary": "Tottenham's players will ignore Arsenal's status as Premier League champions as they try to end a woeful winless run in the north London derby.",
+   "link": "https://www.dailymail.com/sport/football/article-16347633/I-dont-care-champions-Antonin-Kinsky-insists-Tottenham-focus-not-bitter-rivals-Arsenal-look-end-miserable-north-London-derby-run.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "image": "https://i.dailymail.com/1s/2026/12/05/17/112921677-0-image-a-23_1796492859375.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T23:00:45+00:00",
+   "first_seen": "2026-12-05T23:00:37+00:00"
+  },
+  {
+   "site": "Bloomberg",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "הקונגרס"
+   ],
+   "title": "Pentagon Official Puts $45 Billion Price Tag on Munitions Gap",
+   "summary": "The US military needs $45 billion in additional funding to replenish and build up a dwindling munitions stockpile, a senior Pentagon official said Saturday, as Congress wrestles over the size and scope of a supplemental spending package.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/pentagon-official-puts-45-billion-price-tag-on-munitions-gap",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T23:00:26+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "NBC Sports",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -3522,6 +3997,23 @@
    "itried": 3,
    "published": "2026-12-05T23:00:10+00:00",
    "first_seen": "2026-12-05T17:00:33+00:00"
+  },
+  {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "Brentford 1-1 Man City (Dec 5, 2026) Game Analysis",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ubzhDT21ZWEpkMWZKTTk2NVZhYzJZNE1OWTlhc0dUWkVHa0lQRVN1MG84MkxBNjlXMW12Q01lQWV6ZGVManlJSTNVMk1Bbkx5UzVRNEZWM1pIR05zTFQxalFtaw?oc=5",
+   "image": "",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401879214",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T23:00:10+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Sports Illustrated",
@@ -3611,55 +4103,38 @@
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
   {
-   "site": "CBS News",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "איראן"
-   ],
-   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/60x60/0fa0415edde75b3a5ea13bb5846be28c/gettyimages-2305026240.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T22:58:17+00:00",
-   "first_seen": "2026-12-04T13:30:26+00:00"
-  },
-  {
-   "site": "CBS News",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "טראמפ"
-   ],
-   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/475d0b9b-e58a-4153-a768-604da0012060/thumbnail/60x60/0fa0415edde75b3a5ea13bb5846be28c/gettyimages-2305026240.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T22:58:17+00:00",
-   "first_seen": "2026-12-04T23:30:25+00:00"
-  },
-  {
-   "site": "Daily Mail",
+   "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
    "keywords": [
-    "מנצ'סטר סיטי"
+    "פרמייר ליג"
    ],
-   "title": "Bees deliver sting in the tail as Igor Thiago snatches late point for Brentford in 1-1 draw after comical sequence of Man City defending, writes MATT BARLOW",
-   "summary": "MATT BARLOW AT GTECH COMMUNITY STADIUM: Erling Haaland revived his vintage Zen celebration but Manchester City's peace was rocked byanother Brentford comeback.",
-   "link": "https://www.dailymail.com/sport/football/article-16342533/Brentford-Man-City-Igor-Thiago-Erling-Haaland.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "image": "https://i.dailymail.com/1s/2026/12/05/22/112926265-0-image-a-53_1796511075782.jpg",
+   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+   "link": "https://sports.yahoo.com/soccer/articles/chaos-confusion-game-nearly-didnt-225840927.html",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/e0478d42fe00325a57c06a907b11f563.jpg",
    "url": "",
    "gtried": 0,
    "itried": 0,
-   "published": "2026-12-05T22:56:52+00:00",
-   "first_seen": "2026-12-05T23:00:37+00:00"
+   "published": "2026-12-05T22:58:40+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "BBC Sport",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "פרמייר ליג"
+   ],
+   "title": "Chaos, confusion and a game that nearly didn't happen",
+   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:58:35+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Sports Illustrated",
@@ -3718,6 +4193,23 @@
    "first_seen": "2026-12-05T11:00:34+00:00"
   },
   {
+   "site": "ערוץ 7",
+   "category": "פוליטיקה",
+   "subcategory": "מפלגות",
+   "keywords": [
+    "יהדות התורה"
+   ],
+   "title": "מסתמן: לא תתקבל הלילה הכרעה על הצטרפות יהדות התורה לממשלה",
+   "summary": "<p>בתום פגישתם של הרב דב לנדו והרב משה הלל הירש מסתמן כי לא תתקבל הלילה הכרעה בסוגיית הצטרפות יהדות התורה לממשלה.</p>",
+   "link": "https://www.inn.co.il/flashes/1144118",
+   "image": "https://www.inn.co.il/files/pictures/0/0.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:53:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "יורוליג",
@@ -3753,6 +4245,23 @@
    "itried": 0,
    "published": "2026-12-05T22:52:00+00:00",
    "first_seen": "2026-12-05T20:00:32+00:00"
+  },
+  {
+   "site": "Sky Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "Man City latest: Maresca baffled by worrying error statistic after Brentford draw",
+   "summary": "",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg?20260820165453",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:50:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -3806,6 +4315,24 @@
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
   {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי",
+    "פרמייר ליג"
+   ],
+   "title": "Dias, Haaland And Anderson Get 7 | Manchester City Players Rated In Lackluster Draw Vs Brentford",
+   "summary": "Manchester City faced off against Brentford at the Gtech Community Stadium earlier tonight as they hoped to secure a good result on the road in the Premier League. The Mancunian giants made a decent s...",
+   "link": "https://sports.yahoo.com/soccer/articles/dias-haaland-anderson-7-manchester-224600308.html",
+   "image": "https://media.zenfs.com/en/the_4th_official_articles_868/50bad2e36c017389b83f3154563b820e.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:46:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "BBC Sport",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -3840,25 +4367,6 @@
    "itried": 0,
    "published": "2026-12-05T22:45:10+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
-  },
-  {
-   "site": "The Athletic",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "בוסטון סלטיקס",
-    "פורטלנד טרייל בלייזרס"
-   ],
-   "title": "NBA Cup live updates: Latest from Celtics vs. Pistons and Grizzlies vs. Trail Blazers quarterfinals today",
-   "summary": "Follow live coverage as the NBA Cup quarterfinals conclude with an intriguing doubleheader.",
-   "link": "https://www.nytimes.com/athletic/live-blogs/nba-cup-live-updates-scores-results-celtics-pistons-grizzlies-trail-blazers/vkXy14fKWcLP/",
-   "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/vkXy14fKWcLP_lXWksRbbTiBS_1440x960.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T22:45:09+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
    "site": "וואלה",
@@ -3932,6 +4440,24 @@
    "itried": 0,
    "published": "2026-12-05T22:40:58+00:00",
    "first_seen": "2026-12-05T07:30:26+00:00"
+  },
+  {
+   "site": "Bleacher Report",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "בוסטון סלטיקס"
+   ],
+   "title": "Boston Celtics vs. Detroit Pistons Live NBA Cup Updates, Scores and Highlights",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckdzcGdwY1V6blJ1blQybDZJRkZWMmEzWC1yRDRTNTFRWlAxSG0wUjlyWENwNy0yNFBETDNhREtFa1BRVWU2M0VyaXBtUjZZaktqZWdPSlNOMjEwaVF0TTFXanBYVnNONW5INXlOS0tWeDFQbWZtNUwyM1RYQmJmUE9VR1dTRkhaWFkxZGV2bk5qUkdHdEhBcEh4Z2oyWko5M0tNOEhzbnV3UUJSYTRyZWk4S195dnVzTWplRzdKMA?oc=5",
+   "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/br-app-nba-live-blog---16x9-high-quality-(26).jpg?w=1120&h=630",
+   "url": "https://bleacherreport.com/liveblogs/25541700-boston-celtics-vs-detroit-pistons-live-nba-cup-updates-scores-and-highlights",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:40:24+00:00",
+   "first_seen": "2026-12-05T23:00:37+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -4008,6 +4534,23 @@
    "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
+   "site": "Bloomberg",
+   "category": "כלכלה",
+   "subcategory": "מאקרו ישראל",
+   "keywords": [
+    "אינפלציה"
+   ],
+   "title": "Australia to Rein In Spending in Budget Update, Chalmers Says",
+   "summary": "Australian Treasurer Jim Chalmers said his upcoming budget update will include about half a dozen savings measures worth more than A$1 billion ($660 million) each, as the government faces mounting pressure to rein in spending amid stubborn inflation.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/australia-to-rein-in-spending-in-budget-update-chalmers-says",
+   "image": "",
+   "url": "",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T22:36:08+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "N12",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -4076,22 +4619,38 @@
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
   {
-   "site": "Bleacher Report",
+   "site": "N12",
    "category": "ספורט",
-   "subcategory": "NBA",
+   "subcategory": "ליגת האלופות",
    "keywords": [
-    "NBA",
-    "בוסטון סלטיקס"
+    "ברצלונה"
    ],
-   "title": "Boston Celtics vs. Detroit Pistons Live NBA Cup Updates, Scores and Highlights",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckdzcGdwY1V6blJ1blQybDZJRkZWMmEzWC1yRDRTNTFRWlAxSG0wUjlyWENwNy0yNFBETDNhREtFa1BRVWU2M0VyaXBtUjZZaktqZWdPSlNOMjEwaVF0TTFXanBYVnNONW5INXlOS0tWeDFQbWZtNUwyM1RYQmJmUE9VR1dTRkhaWFkxZGV2bk5qUkdHdEhBcEh4Z2oyWko5M0tNOEhzbnV3UUJSYTRyZWk4S195dnVzTWplRzdKMA?oc=5",
-   "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/br-app-nba-live-blog---16x9-high-quality-(26).jpg?w=1120&h=630",
-   "url": "https://bleacherreport.com/liveblogs/25541700-boston-celtics-vs-detroit-pistons-live-nba-cup-updates-scores-and-highlights",
+   "title": "צמד לראפיניה, 1:4 גדול לברצלונה על סלטה ויגו",
+   "summary": "גם גאבי וגורדון כבשו, הקטאלונים הגדילו את הפער בפסגה לתשע נקודות באופן זמני. בשלישי: מנצ`סטר סיטי",
+   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-bef5d6d681842a1032.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815392_A.jpg",
+   "url": "",
    "gtried": 0,
    "itried": 0,
-   "published": "2026-12-05T22:34:59+00:00",
-   "first_seen": "2026-12-05T23:00:37+00:00"
+   "published": "2026-12-05T22:35:00+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
+  },
+  {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "צמד לראפיניה, 1:4 גדול לברצלונה על סלטה ויגו",
+   "summary": "גם גאבי וגורדון כבשו, הקטאלונים הגדילו את הפער בפסגה לתשע נקודות באופן זמני. בשלישי: מנצ`סטר סיטי",
+   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-bef5d6d681842a1032.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815392_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:35:00+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
    "site": "Sports Illustrated",
@@ -4270,24 +4829,6 @@
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
    "keywords": [
-    "ארסנל",
-    "פרמייר ליג"
-   ],
-   "title": "'I don't care if they are champions!': Antonin Kinsky insists Tottenham must 'focus on ourselves' and not bitter rivals Arsenal - as they look to end miserable north London derby run",
-   "summary": "Tottenham's players will ignore Arsenal's status as Premier League champions as they try to end a woeful winless run in the north London derby.",
-   "link": "https://www.dailymail.com/sport/football/article-16347633/I-dont-care-champions-Antonin-Kinsky-insists-Tottenham-focus-not-bitter-rivals-Arsenal-look-end-miserable-north-London-derby-run.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "image": "https://i.dailymail.com/1s/2026/12/05/17/112921677-0-image-a-23_1796492859375.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T22:30:46+00:00",
-   "first_seen": "2026-12-05T23:00:37+00:00"
-  },
-  {
-   "site": "Daily Mail",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
     "פציעות",
     "פרמייר ליג"
    ],
@@ -4390,23 +4931,6 @@
    "first_seen": "2026-12-05T19:30:32+00:00"
   },
   {
-   "site": "NBC Sports",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "פרמייר ליג"
-   ],
-   "title": "Premier League",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sQm5sZDlSaDkxOXF3UlUxaS13cVd0bVhndV9icGtzM3pfdmxJcHBlTnpibTlBYkcyNHhoMk9nRWZpTjM5U3JUY2xyclpaTlAyWnYtMndZWnZPRjA?oc=5",
-   "image": "",
-   "url": "https://www.nbcsports.com/soccer/premier-league",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T22:26:06+00:00",
-   "first_seen": "2026-12-05T16:30:31+00:00"
-  },
-  {
    "site": "Goal.com",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -4416,8 +4940,8 @@
    "title": "For the eighth time: Barcelona fail to hide their biggest flaw",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWMzTThMLU5pV1NVSnJLdHhMdF9hdk14VUktQnZwRkxsbmxKRmFBMU9pX0tvcmVrTkJSSXNNb0RmQllKdEZ1QnBaOVVEUm8wcEJWMF8xelY4N0cxSUxTZXZGYXBTdkotQmRjN3lnVUwxekZvWUZzaUtFeXdpUDhzbzJRMG1UZ3pNU3pqUjIxYnpDd2xOR2tGa2o2SGIyRk1COGRsQTBZeWxMdjN3MHpTcFdPOA?oc=5",
-   "image": "",
-   "url": "",
+   "image": "https://assets.goal.com/images/v3/getty-2308452082/crop/MM5DIOBTGE5DENZRG45G433XMU5DAORRHE4Q====/GettyImages-2308452082.jpg",
+   "url": "https://www.goal.com/en-in/news/for-the-eighth-time-barcelona-fail-to-hide-their-biggest-flaw/bltda3a566e87b6f439",
    "gtried": 1,
    "itried": 0,
    "published": "2026-12-05T22:25:56+00:00",
@@ -4433,8 +4957,8 @@
    "title": "For the eighth time: Barcelona fail to hide their biggest flaw",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcWMzTThMLU5pV1NVSnJLdHhMdF9hdk14VUktQnZwRkxsbmxKRmFBMU9pX0tvcmVrTkJSSXNNb0RmQllKdEZ1QnBaOVVEUm8wcEJWMF8xelY4N0cxSUxTZXZGYXBTdkotQmRjN3lnVUwxekZvWUZzaUtFeXdpUDhzbzJRMG1UZ3pNU3pqUjIxYnpDd2xOR2tGa2o2SGIyRk1COGRsQTBZeWxMdjN3MHpTcFdPOA?oc=5",
-   "image": "",
-   "url": "",
+   "image": "https://assets.goal.com/images/v3/getty-2308452082/crop/MM5DIOBTGE5DENZRG45G433XMU5DAORRHE4Q====/GettyImages-2308452082.jpg",
+   "url": "https://www.goal.com/en-in/news/for-the-eighth-time-barcelona-fail-to-hide-their-biggest-flaw/bltda3a566e87b6f439",
    "gtried": 1,
    "itried": 0,
    "published": "2026-12-05T22:25:56+00:00",
@@ -4456,6 +4980,40 @@
    "itried": 0,
    "published": "2026-12-05T22:25:51+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
+  },
+  {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Barcelona 4-1 Celta Vigo (Dec 5, 2026) Game Analysis",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hY21uaFE0V1VMUkczQUx3S1lqU0hjQmhaVFlFaUlNRzNwZHR4ZGVPalBVR1BoUWozVDYxY19oLS14YnFsNVEyU2xBX0Q5ZnFDTV9wWEo4bkZTU0N3a2NhanljZw?oc=5",
+   "image": "",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T22:25:42+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Barcelona 4-1 Celta Vigo (Dec 5, 2026) Game Analysis",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hY21uaFE0V1VMUkczQUx3S1lqU0hjQmhaVFlFaUlNRzNwZHR4ZGVPalBVR1BoUWozVDYxY19oLS14YnFsNVEyU2xBX0Q5ZnFDTV9wWEo4bkZTU0N3a2NhanljZw?oc=5",
+   "image": "",
+   "url": "https://www.espn.com/soccer/report/_/gameId/401882783",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T22:25:42+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "ONE",
@@ -4666,6 +5224,59 @@
    "first_seen": "2026-12-05T20:00:32+00:00"
   },
   {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "ענן חלאילי",
+    "תוצאות"
+   ],
+   "title": "הדשא של השכן: מכבי חיפה ניצחה 0:2 בדרבי",
+   "summary": "חג שמח לירוקים: רן בן שמעון השיג את ניצחונו הראשון על הקווים, הודות לשערים של נובאקוביץ` (30) וחלאיילי (90+4). מכבי העפילה למקום החמישי, לפחות זמנית.",
+   "link": "https://www.mako.co.il/Sports-football-il/premier-league-q4_2026/Article-4a5f6c97da742a1026.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815325_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:22:00+00:00",
+   "first_seen": "2026-12-05T20:30:25+00:00"
+  },
+  {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "ליגת ווינר בכדורגל",
+   "keywords": [
+    "מכבי חיפה",
+    "תוצאות"
+   ],
+   "title": "הדשא של השכן: מכבי חיפה ניצחה 0:2 בדרבי",
+   "summary": "חג שמח לירוקים: רן בן שמעון השיג את ניצחונו הראשון על הקווים, הודות לשערים של נובאקוביץ` (30) וחלאיילי (90+4). מכבי העפילה למקום החמישי, לפחות זמנית.",
+   "link": "https://www.mako.co.il/Sports-football-il/premier-league-q4_2026/Article-4a5f6c97da742a1026.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815325_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:22:00+00:00",
+   "first_seen": "2026-12-05T20:30:25+00:00"
+  },
+  {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "נבחרות ישראל",
+   "keywords": [
+    "ליגת האומות"
+   ],
+   "title": "שבה לנצח: 1:2 לנבחרת הנשים על מלטה",
+   "summary": "ידידות: כץ וסלימהוגיץ׳ כבשו לזכות ישראל, במשחק הכנה לליגת האומות",
+   "link": "https://www.mako.co.il/Sports-football-il/q4_2026/Article-3bf517eac2842a1032.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815455_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:22:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "כאן",
    "category": "פוליטיקה",
    "subcategory": "מפלגות",
@@ -4790,6 +5401,23 @@
    "first_seen": "2026-12-05T16:30:31+00:00"
   },
   {
+   "site": "כיכר השבת",
+   "category": "פוליטיקה",
+   "subcategory": "כנסת וממשלה",
+   "keywords": [
+    "כנסת"
+   ],
+   "title": "ירושלים: ילד נפל מטריבונה בבית הכנסת ונפצע | בני ברק: ילד נפל מגובה",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAySXBZRF9jSzJ5SEN1cVhaZ1NKbmlGeTlXVWNmYjBPbnkwNmxfaTdzYi1zQU9Vak03eld5eU5hbWhsVEpsOEtlcjh1S0tNTDdOOTN5cGU4ZlA2bGlwb1lkUktlYnNHNXNFR3JpMkdRaEhvUmZrX2RN?oc=5",
+   "image": "https://i.kikar.co.il/2026/11/25/8b6f0b90-e8d3-11f1-a577-d1963366cedb__h1200_w1600.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+   "url": "https://www.kikar.co.il/haredim/boy-falls-synagogue-podium-jerusalem",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:18:08+00:00",
+   "first_seen": "2026-12-05T16:30:31+00:00"
+  },
+  {
    "site": "The Jerusalem Post",
    "category": "פוליטיקה",
    "subcategory": "פוליטיקאים",
@@ -4834,9 +5462,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNazFaUDVROVdxVElFcUM4RGdGZlp3S3dydHRUa3F6bUlhemJPRy1XR3g3TWhsc3dWVEJicVZxOXZ4b3YzbmFTcGdLVlNTSTlUbDhTalhHalhfSVBidkdpeklmUF8zNkZRZGw0WFBpS2trVkxzc1B3WEwxZmJYenk5ZDFVN3gtZXM2cFFRMUMyS2FSVU0?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://apnews.com/article/man-united-protest-pochettino-b5064596450ba1e802640e9bc8d1674f",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:18:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -4937,11 +5565,45 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mVjNkU0hRTmNyT3NvQzYyMllBR2cyTjhKTzZzZzBiZXAzZVFyaGFFeXZ0aEFBUHlHRlRkcWZUVUV3YlNmcjlsZzA5REpCZXVDaVNEN3Jtc29KUEZ1cHIzX3hId1FjZVRWVGNZVXptQ0E3VWtU?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://blogs.timesofisrael.com/the-toxic-power-of-the-gaza-brand/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:17:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
+  },
+  {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "\"ברצלונה הייתה יכולה לכבוש עשרה שערים\": בספרד התלהבו",
+   "summary": "הקטאלונים הרשימו שוב ב-1:4 על סלטה ויגו: \"קשה לראות איפה יאבדו נקודות\"",
+   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-8c34010cf2842a1026.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815453_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:17:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "N12",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "\"ברצלונה הייתה יכולה לכבוש עשרה שערים\": בספרד התלהבו",
+   "summary": "הקטאלונים הרשימו שוב ב-1:4 על סלטה ויגו: \"קשה לראות איפה יאבדו נקודות\"",
+   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-8c34010cf2842a1026.htm",
+   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815453_A.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:17:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "New York Post",
@@ -4989,9 +5651,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSTGdpTzBFU0hUZmVGNTJxUk12Nl96VTJTUC0wVERHVktGUXppRXpOSTVVZUdUNXgxVm13UVRhMlJTeloxMmprbS1iMHdKemVLLXdiZGJWbXBSc2FOTVFNNGJkWmE4SmFxVExIOG03QzdPdnJ0Nk80UE1scWNCRWs?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://blogs.timesofisrael.com/defeating-iran-a-perspective-from-history/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:16:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5059,7 +5721,7 @@
    "image": "",
    "url": "https://www.barrons.com/articles/nvidia-jensen-huang-house-testimony-takeaways-1d2e7735",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:14:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5075,7 +5737,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Q3ZkZndXUHJ3UTc4N2ZRWWVudWZWeWJ4dVQ1X2VhNWUySVJudk1DYThqbFVVcUw1R2RELTNJRG1KcjlqcUttTXFiRFdfckdfdTBwdHNfVkpZRHpnTGRBX2xJUXFsaWJBaGRXTHNR?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T22:13:52+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
@@ -5092,7 +5754,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Q3ZkZndXUHJ3UTc4N2ZRWWVudWZWeWJ4dVQ1X2VhNWUySVJudk1DYThqbFVVcUw1R2RELTNJRG1KcjlqcUttTXFiRFdfckdfdTBwdHNfVkpZRHpnTGRBX2xJUXFsaWJBaGRXTHNR?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T22:13:52+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
@@ -5109,9 +5771,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEp4X1NSSXFycE1VVm4wWE9VWkpEYm1uR01URWJuNktVVWUxNnlNQ00zY0JjTGVVcXVEUllITFB4WVc3Sk9BUFM0cVN1d0xuWnd5cklwYUNwcnZQYzFramJteUN1Wlh5VXBlMDdHcDBYUXowQkpDejRNQjRHNzFCdkRR?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126772/liveid-1126782/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:13:18+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5189,6 +5851,41 @@
    "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
+   "site": "Goal.com",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "Manchester City player ratings vs Brentford: Erling Haaland penalty not enough as Igor Thiago strikes late",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaE5NOWJoeGc3QWhRMV8xUTFQTzYxajA0eWFOUlF4dUllazhrdXFxQ3I4aU9RbDJzTlZJRjRpYjl6d0NuRWxDcFEtN2xWbEpsTkc3cThVVzlfVUFKdXFUb3pLR19BWksxM1lPN2xYZzBRTElPUmhQN1RFem95LU1BWFJsa0FqNmR5WHZsRWVoMGtnbjhuZGpaUS1HZEJHb3BZMDRBVDdUTC1Iem5YOFE?oc=5",
+   "image": "https://assets.goal.com/images/v3/getty-2308450042/crop/MM5DGMBYHA5DCNZTG45G433XMU5DGOBWHIZTAMQ=/GettyImages-2308450042.jpg",
+   "url": "https://www.goal.com/en/news/man-city-player-ratings-brentford-erling-haaland-igor-thiago/blt6fe425330351a87e",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T22:12:58+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "Reuters",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי",
+    "תוצאות"
+   ],
+   "title": "Manchester City held to 1-1 draw at Brentford",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOG56UHRtY0NIeGpZcm1uejdxZnhleFZkZmgtN2k1aFlsQ3FtZ21XZksteXJjUS12dmN1dlVuN3ZEVXRURXRvWlpKOXNSN0xLVmFJb1BoZ2M5YTdXcVBvVHF0R2RKQi1DQmtYWWY5T1FCVzRaR3d1em4yYUdYSjhtU1FCYWRoNVNxNUIzRXkxOXRtUGc?oc=5",
+   "image": "",
+   "url": "https://www.reuters.com/sports/soccer/manchester-city-held-1-1-draw-brentford-2026-12-05/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T22:11:43+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "UEFA.com",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -5201,7 +5898,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefafutsalchampionsleague/news/02ab-21fda70543af-5d88c0509234-1000--uefa-futsal-champions-league-round-of-16-quarter-final-tie/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:11:38+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5241,6 +5938,40 @@
    "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "ליגת האלופות",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnNDWE1Wc0hOc01jS0NpejlINTB1V1JpUDEyU3RkSC1icVd2aW1JdFl0NVFCVVJoRFFqSFhIYzNJT3UxVUdUanc3SEl0ZU5XcG1ITmlia2VmRU91bmEtejVDQ2xiZDdJZ2ZGeUphNGtRQnNsQTJTQjFISWlvQTBqSnJfWVV6NS1FUWlQSElNM2QzQ21F?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T22:10:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "ESPN",
+   "category": "ספורט",
+   "subcategory": "לה ליגה",
+   "keywords": [
+    "ברצלונה"
+   ],
+   "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnNDWE1Wc0hOc01jS0NpejlINTB1V1JpUDEyU3RkSC1icVd2aW1JdFl0NVFCVVJoRFFqSFhIYzNJT3UxVUdUanc3SEl0ZU5XcG1ITmlia2VmRU91bmEtejVDQ2xiZDdJZ2ZGeUphNGtRQnNsQTJTQjFISWlvQTBqSnJfWVV6NS1FUWlQSElNM2QzQ21F?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T22:10:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Reuters",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -5253,7 +5984,7 @@
    "image": "",
    "url": "https://www.reuters.com/sports/soccer/psgs-title-rivals-drop-points-paris-fc-lille-held-ligue-1-2026-12-05/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:09:19+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5338,7 +6069,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/news/politics/article/22003033",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:08:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5355,7 +6086,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/news/politics/article/22003033",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:08:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5390,7 +6121,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/news/politics/article/22002572",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:07:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5478,7 +6209,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-05T22:05:58+00:00",
    "first_seen": "2026-12-05T22:30:30+00:00"
   },
@@ -5528,9 +6259,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEVWbzFsOEFNaGFlY3I3b3QxSnhRdlF4NjBKc0k3NGZRSWJ5bENZWmRzN1BkQlYwZTlKUTYxSUZqSHZKcXBuVDR2UXVCSlc3QlVka0x2bDRmTE1ieWV2SjB5Sk5pSC0zaXh2aFpraG10dXZiYVlMVUJtb2pESVJUR2x3?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126772/liveid-1126786/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:05:18+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5546,9 +6277,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbEVWbzFsOEFNaGFlY3I3b3QxSnhRdlF4NjBKc0k3NGZRSWJ5bENZWmRzN1BkQlYwZTlKUTYxSUZqSHZKcXBuVDR2UXVCSlc3QlVka0x2bDRmTE1ieWV2SjB5Sk5pSC0zaXh2aFpraG10dXZiYVlMVUJtb2pESVJUR2x3?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126772/liveid-1126786/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T22:05:18+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5803,13 +6534,13 @@
    "keywords": [
     "פרמייר ליג"
    ],
-   "title": "Jason Cundy claims Chelsea have best midfield pair in Premier League leaving Jamie O'Hara baffled",
+   "title": "Cundy claims Chelsea have best midfield in Premier League leaving O'Hara baffled",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVERUUmhvYUZMa0MtX055YVZmeWtnQXhsdVQzTVViWlo0elowVE1fSWd1eWZzMVZtM2Q0Qmh5ZGNZdEpqRXhHR0VhZWpBTndvUHgzRzItRV9HaXN2bVNmcGF0Z1RzbU8zSktqQmRILTNybnFvM2FaZm1zQkt4ZnAxOVU1ekFGem9oa0pTWnlIXzE0Z1BBYTc0VUFvNTBESFU?oc=5",
    "image": "",
    "url": "https://talksport.com/football/4749816/jason-cundy-moises-caicedo-romeo-lavia-chelsea-jamie-ohara/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T22:02:21+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -5823,8 +6554,8 @@
    "title": "גם בלי החרדים: איזנקוט מתכנן להכריז \"עלה בידי\" ביממה הקרובה",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVEd3dWJULXdsWkdDNjJ6c0pEOGt5TjBoSFZfZld0NFl6VkpqN0hoV0FaWlJuWk5NVTFBTjBlVFQ3UVc0YW5pTmlMUjVaSzBLclhWTmlyRnc2bERRTjZQSUZtWmhJNF8tYzgwRjkwdzE4aVZDSC16OFZrUzdsRTNraGlWYXlGUQ?oc=5",
-   "image": "",
-   "url": "",
+   "image": "https://i.kikar.co.il/2026/12/05/99734c40-f0f5-11f1-8eb3-a51860060cb5__h1495_w2243.jpg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+   "url": "https://www.kikar.co.il/israel-news/eisenkot-plans-announcement-without-haredim",
    "gtried": 1,
    "itried": 0,
    "published": "2026-12-05T22:01:05+00:00",
@@ -5932,7 +6663,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-05T22:01:00+00:00",
    "first_seen": "2026-12-05T22:30:30+00:00"
   },
@@ -6193,8 +6924,8 @@
    "title": "צפו: מנצ'סטר סיטי ספגה שער ביזארי וסיימה רק ב-1:1 עם ברנטפורד",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LOFRTWTA1dFBFRTViYVY1cVJHVVZKWC1TZTh1b3ZaSEpHZHNsTlpjTU14bHkyaHQ0cjE1bmEzb2p2RTJMR1lzTnNFeGhFQzA2a3gxM1dGTTg5d1VJeDBzc2hoZFdleFh3bUdwWmM2dEY1UzlfVUVSME9R?oc=5",
-   "image": "",
-   "url": "",
+   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295800",
+   "url": "https://sport1.maariv.co.il/world-soccer/premier-league/video/2015128/",
    "gtried": 1,
    "itried": 0,
    "published": "2026-12-05T21:56:54+00:00",
@@ -6255,40 +6986,6 @@
    "first_seen": "2026-12-05T16:30:31+00:00"
   },
   {
-   "site": "N12",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ברצלונה"
-   ],
-   "title": "חי, דקה 90: ברצלונה - סלטה ויגו 1:4",
-   "summary": "לחצו לזירה: גאבי כבש שער גדול עם פצצה, גורדון וראפיניה (צמד) הוסיפו",
-   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-bef5d6d681842a1032.htm",
-   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815392_A.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T21:56:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
-  },
-  {
-   "site": "N12",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "ברצלונה"
-   ],
-   "title": "חי, דקה 90: ברצלונה - סלטה ויגו 1:4",
-   "summary": "לחצו לזירה: גאבי כבש שער גדול עם פצצה, גורדון וראפיניה (צמד) הוסיפו",
-   "link": "https://www.mako.co.il/Sports-football-world/spanish-league-q4_2026/Article-bef5d6d681842a1032.htm",
-   "image": "https://img.mako.co.il/2026/12/06/sportFive_1815392_A.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T21:56:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
-  },
-  {
    "site": "BBC Sport",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -6336,7 +7033,7 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0htSUs0X3hNSm1kV285bXVqTDNrYmNJdi1xUGxEcGF3TnM4ellzZmdwbDRIVFRXSGFXeXFZWEx3c2gwVldxY05jTWotYV9fMEw0cnF2T1U1bktyX3VoOGUtWWhjZkEyRk1VNlprOEhoSG9yTzYzcUFZSjYzeGQ4YTh3U1M4VmFIdFlYb0EyNUhrSHR3bjExVmV6ZERxRXln?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T21:54:44+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
@@ -6722,7 +7419,7 @@
    "image": "",
    "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:43:00+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -6827,9 +7524,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T21:39:02+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -6846,7 +7543,7 @@
    "image": "",
    "url": "https://www.bhol.co.il/news/1746513",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:39:00+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -7040,7 +7737,7 @@
    "image": "",
    "url": "https://www.bhol.co.il/news/1746516",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:34:00+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -7057,7 +7754,7 @@
    "image": "",
    "url": "https://www.bhol.co.il/news/1746516",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:34:00+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -7074,7 +7771,7 @@
    "image": "",
    "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:33:45+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -7415,43 +8112,6 @@
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
   {
-   "site": "Ynet",
-   "category": "פוליטיקה",
-   "subcategory": "מפלגות",
-   "keywords": [
-    "ביחד",
-    "ישר!"
-   ],
-   "title": "הח\"כים שמרדו בבנט יתמזגו עם איזנקוט",
-   "summary": "עם השלמת ההליך, סיעת ישר תמנה 27 ח\"כים, ותשתווה לליכוד. לפיד יחזור ל\"יש עתיד\", ובנט יישאר לבד.",
-   "link": "https://www.ynet.co.il/news/article/rjvswzfg7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SJGJlMleQx/SJGJlMleQx_0_0_850_479_0_medium.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T21:29:07+00:00",
-   "first_seen": "2026-12-05T22:00:39+00:00"
-  },
-  {
-   "site": "Ynet",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "איזנקוט",
-    "בנט",
-    "לפיד"
-   ],
-   "title": "הח\"כים שמרדו בבנט יתמזגו עם איזנקוט",
-   "summary": "עם השלמת ההליך, סיעת ישר תמנה 27 ח\"כים, ותשתווה לליכוד. לפיד יחזור ל\"יש עתיד\", ובנט יישאר לבד.",
-   "link": "https://www.ynet.co.il/news/article/rjvswzfg7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SJGJlMleQx/SJGJlMleQx_0_0_850_479_0_medium.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T21:29:07+00:00",
-   "first_seen": "2026-12-05T22:00:39+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -7481,7 +8141,7 @@
    "image": "",
    "url": "https://www.davar1.co.il/710921/",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:29:00+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -7498,7 +8158,7 @@
    "image": "",
    "url": "https://www.davar1.co.il/710921/",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T21:29:00+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -7520,6 +8180,23 @@
    "itried": 0,
    "published": "2026-12-05T21:28:00+00:00",
    "first_seen": "2026-12-05T18:54:04+00:00"
+  },
+  {
+   "site": "Goal.com",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "מנצ'סטר סיטי"
+   ],
+   "title": "A fresh blow? Manchester City star leaves the pitch in tears",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQblZ6bVR2bzlldEE4QW5ERFZOTGRELTlUaExSOHdtQi1wQ1RDZmdGWUQ3X1RsVW5NVEtJNlhzbFlDSjlSaXFFWWVQVnYtNkMxam5IaHkySjdQRmVubW9XQnczakVZaVBaMDlWVEtMOC1ZV2JIM2tvU1NQNTFSRkY2T29rRUFkQWVwSWxaVHdjS0Rra0tXejdzV2dTUm9hcWtSa2xPYkIxd0d2Skppam90QQ?oc=5",
+   "image": "https://assets.goal.com/images/v3/getty-2308445319/crop/MM5DIOJSGA5DENZWHA5G433XMU5DAORTGEZQ====/GettyImages-2308445319.jpg",
+   "url": "https://www.goal.com/en-za/news/a-fresh-blow-manchester-city-star-leaves-the-pitch-in-tears/bltf03c2d2fa8310b7d",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T21:26:42+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "ספורט 1",
@@ -7697,6 +8374,25 @@
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
   {
+   "site": "Bleacher Report",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "גולדן סטייט",
+    "סטף קרי",
+    "פציעות"
+   ],
+   "title": "Steph Curry Set to Return from Oblique Injury, Latest Rumors on Warriors Star's Status",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVBzOGYwTVpsMFlCdUxQanJwaDRRUEgyVG9pOFZscmdPQ2ZrVG83REljdXBBMjVmaERqSm83WXJucW1QZWZUZGpmbm50bzZKdElkd01Sam0xN18xMnRwUGkwdGFzT3d4eXB3bURjTUpPd0FTdEZHVk5MSk9wN3NjV293REtpVHdSMF9KMXY1c3dUbUdNbWtQTVJzN2x5Y0l4YnpuQXVtOS1ocTN3clFKYXZmZUZnQlNqS0E?oc=5",
+   "image": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2307588635_large_cropped.jpg?w=1120&h=630",
+   "url": "https://bleacherreport.com/articles/25541353-steph-curry-set-return-oblique-injury-latest-rumors-warriors-stars-status",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T21:21:55+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "NBC Sports",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -7828,9 +8524,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWp4MlYxc25UV3NoOVBGaXhGd0w0X0hpSF9YYTlYLUVIRFk0dXo5Ui1nVDZjWkhqTnNVaVdFaGJNT2tqQ2F3bmFacDJYWV83WTIzWkljVW5EaThJYXRlX1gycW01eXk0dnRoSG5OWEstVjZkWEtSNjMybzYxNWtqZGkyZ0l3cldMUEtoa0RHMTNQTzdUdVluX21FdUt5Q1BnU2h3LWFzZUdmbHpQNUtjNFMtQdIBuAFBVV95cUxNVHhXcVRGUEtPRGtRMW01MmlRSkx1TEllU2hJNWlRbDFSMHZ0SnhfUmJFdGlfX0xyV0RQOFFlcmIzV0VzZDhIeXplNEhjOHJVNVdEX1VwSU9RLUhTOVpNb2g0TzV4dWRDN3RqYktTT2cwa3M0U08wYU1ocWprc3pvYnIxcVowWUFGS1FnSVlMajNxOUhZVlRyVm5vNW41NUtocV91ZzVfZ3drVFRjdUw2dFhNTHpyM3ZR?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://www.timesofisrael.com/bennett-says-he-wants-netanyahu-out-as-pm-but-minority-government-endangers-israel/",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T21:12:58+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -8334,7 +9030,7 @@
    "image": "",
    "url": "https://www.kan.org.il/content/kan-news/politic/live-1126772/liveid-1126783/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T20:57:16+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -8582,6 +9278,23 @@
    "first_seen": "2026-12-05T21:00:33+00:00"
   },
   {
+   "site": "EuroLeague",
+   "category": "ספורט",
+   "subcategory": "יורוקאפ",
+   "keywords": [
+    "יורוקאפ"
+   ],
+   "title": "GIANNIS ODZEBE Records | EuroCup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGxlOS1tRlpyQ3FIVklocHpSUDUyZUp5OUwxUk1DRC1TcDJDTTBjUU9NdFlSNzZ4V2FELW04TUlVRGpHMDlxZTI2bEVWNWdyaXc0c0prUUhxTnVKck04WFdDTm53dHQwdlFfRGw1VnJGamVtcVJrTXYyN2txNXd0RUdWR1pRNUV1elNZaFFpWQ?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T20:44:47+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -8770,6 +9483,23 @@
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
+   "site": "ביזפורטל",
+   "category": "כלכלה",
+   "subcategory": "בנקים וביטוח",
+   "keywords": [
+    "חברות ביטוח"
+   ],
+   "title": "כלל קנתה מניות הפניקס ב-1.1 מיליארד שקל בעסקת בלוק",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oTDFqOWY2ZzJfMVYtdG5TeWdlYTVKSnliZGlzc280RmJzd2RPTDM2dVZVY0tVVlJVNzZLbTRwYjd0cC1ZYTJZUnpYQ1JVVHpGUWtNVGQtem5JdkhYOWd6RkhGNTYycjVzT1VoWnQzOHE?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T20:35:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Al Jazeera English",
    "category": "פוליטיקה",
    "subcategory": "מדיניות חוץ וביטחון",
@@ -8822,20 +9552,20 @@
    "first_seen": "2026-12-05T21:00:33+00:00"
   },
   {
-   "site": "כאן",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
+   "site": "ספורט 5",
+   "category": "ספורט",
+   "subcategory": "ליגת ווינר בכדורגל",
    "keywords": [
-    "איזנקוט",
-    "לפיד"
+    "מכבי חיפה",
+    "תוצאות"
    ],
-   "title": "איזנקוט ולפיד נפגשו לשיחת עדכון, יעקב אשר ביקר את הרב לנדו",
+   "title": "סיימה סיבוב בטעם טוב: 0:2 למכבי חיפה בדרבי",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WRjdvdXE5QmZkYjQ1ejdyazE0Z21USy1wU2h0SzVXZkgyc2lMSGtZc2t5Q3gtNGlEeWhkN3VfSGVzVWloVjV6R19kYVJrWDdZRzBTRzRrZGx5LTFRMW5zUE9ZdXZNZWRnbnN5QTBR?oc=5",
-   "image": "https://www.kan.org.il/media/rjbnrqdm/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-7.jpg?rmode=pad&width=1200&height=630",
-   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126576/",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vNzRXSUpTRWhwcUpIZ3gyYzBqRTZGZUhETDRnUU96b0tjN2VZbkV2NlpOSi1pd05QLXZsa3UtUnJjQnl6UWZpQ3prS1JpbThieWstVQ?oc=5",
+   "image": "",
+   "url": "https://vod.sport5.co.il/?Vc=893&Vi=570105",
    "gtried": 0,
-   "itried": 1,
+   "itried": 3,
    "published": "2026-12-05T20:30:02+00:00",
    "first_seen": "2026-12-05T21:00:33+00:00"
   },
@@ -8870,7 +9600,7 @@
    "image": "",
    "url": "https://www.euroleaguebasketball.net/el/euroleague/videos/euroleague-connections-chima-moneke-sylvain-francisco/",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T20:29:11+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -8892,24 +9622,6 @@
    "itried": 0,
    "published": "2026-12-05T20:28:56+00:00",
    "first_seen": "2026-12-05T18:30:26+00:00"
-  },
-  {
-   "site": "The Guardian",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "אינטר",
-    "תוצאות"
-   ],
-   "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
-   "summary": "Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito…",
-   "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
-   "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=140&quality=85&auto=format&fit=max&s=1f77c112e665ba24fd11ba3e1c416aff",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T20:28:45+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
    "site": "ערוץ 7",
@@ -9000,24 +9712,6 @@
    "first_seen": "2026-12-05T18:54:04+00:00"
   },
   {
-   "site": "ספורט 5",
-   "category": "ספורט",
-   "subcategory": "ליגת ווינר בכדורגל",
-   "keywords": [
-    "מכבי חיפה",
-    "תוצאות"
-   ],
-   "title": "סיימה סיבוב בטעם טוב: מכבי חיפה ניצחה 0:2 בדרבי",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vNzRXSUpTRWhwcUpIZ3gyYzBqRTZGZUhETDRnUU96b0tjN2VZbkV2NlpOSi1pd05QLXZsa3UtUnJjQnl6UWZpQ3prS1JpbThieWstVQ?oc=5",
-   "image": "",
-   "url": "https://vod.sport5.co.il/?Vc=893&Vi=570105",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T20:23:27+00:00",
-   "first_seen": "2026-12-05T21:00:33+00:00"
-  },
-  {
    "site": "TechCrunch",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -9068,24 +9762,6 @@
    "itried": 3,
    "published": "2026-12-05T20:22:14+00:00",
    "first_seen": "2026-12-05T21:00:33+00:00"
-  },
-  {
-   "site": "כאן",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "איזנקוט",
-    "לפיד"
-   ],
-   "title": "איזנקוט ביקר את לפיד \"לצורך עדכונים וסנכרון\" ושב לדן אכדיה",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelFxcUhyYXprc0U5TDVkbWU1dktIVXlTVWhRZ1JnOFVGVVlyQnVOZXBGbDNoRXF5TDZaLVIwclU4emJXUjB1bk1LZmY1QkxsY0x0bDhNNWpYRHZZd01qNE9lVXFSSUl4VnZuUXZiYU5rRGktVkF2TEJaakJYTzI2QjBR?oc=5",
-   "image": "",
-   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126576/liveid-1126760/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T20:22:04+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
    "site": "ONE",
@@ -9211,6 +9887,24 @@
    "itried": 0,
    "published": "2026-12-05T20:21:00+00:00",
    "first_seen": "2026-12-05T19:30:32+00:00"
+  },
+  {
+   "site": "כאן",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "לפיד"
+   ],
+   "title": "איזנקוט ביקר את לפיד \"לצורך עדכונים וסנכרון\" ושב לדן אכדיה",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOelFxcUhyYXprc0U5TDVkbWU1dktIVXlTVWhRZ1JnOFVGVVlyQnVOZXBGbDNoRXF5TDZaLVIwclU4emJXUjB1bk1LZmY1QkxsY0x0bDhNNWpYRHZZd01qNE9lVXFSSUl4VnZuUXZiYU5rRGktVkF2TEJaakJYTzI2QjBR?oc=5",
+   "image": "",
+   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126576/liveid-1126760/",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-12-05T20:20:46+00:00",
+   "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
    "site": "ספורט 1",
@@ -9490,23 +10184,6 @@
    "itried": 0,
    "published": "2026-12-05T20:11:34+00:00",
    "first_seen": "2026-12-05T20:30:25+00:00"
-  },
-  {
-   "site": "The New York Times",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "בית המשפט העליון בארה\"ב"
-   ],
-   "title": "Army Set to Execute Nidal Hasan by Firing Squad",
-   "summary": "The Supreme Court declined to intercede on Mr. Hasan’s behalf, and a firing squad was set to shoot him to death at Fort Hood, Texas, on Saturday.",
-   "link": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
-   "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-execution-HFO-bqcz/05dc-execution-HFO-bqcz-mediumSquareAt3X.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T20:07:27+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
   },
   {
    "site": "Al Jazeera English",
@@ -9873,42 +10550,6 @@
   {
    "site": "N12",
    "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ענן חלאילי",
-    "תוצאות"
-   ],
-   "title": "הדשא של השכן: מכבי חיפה ניצחה 0:2 בדרבי",
-   "summary": "חג שמח לירוקים: רן בן שמעון השיג את ניצחונו הראשון על הקווים, הודות לשערים של נובאקוביץ` (30) וחלאיילי (90+4). מכבי העפילה למקום החמישי, לפחות זמנית.",
-   "link": "https://www.mako.co.il/Sports-football-il/premier-league-q4_2026/Article-4a5f6c97da742a1026.htm",
-   "image": "https://img.mako.co.il/2026/12/05/sportFive_1815325_A.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T20:03:00+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
-  },
-  {
-   "site": "N12",
-   "category": "ספורט",
-   "subcategory": "ליגת ווינר בכדורגל",
-   "keywords": [
-    "מכבי חיפה",
-    "תוצאות"
-   ],
-   "title": "הדשא של השכן: מכבי חיפה ניצחה 0:2 בדרבי",
-   "summary": "חג שמח לירוקים: רן בן שמעון השיג את ניצחונו הראשון על הקווים, הודות לשערים של נובאקוביץ` (30) וחלאיילי (90+4). מכבי העפילה למקום החמישי, לפחות זמנית.",
-   "link": "https://www.mako.co.il/Sports-football-il/premier-league-q4_2026/Article-4a5f6c97da742a1026.htm",
-   "image": "https://img.mako.co.il/2026/12/05/sportFive_1815325_A.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T20:03:00+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
-  },
-  {
-   "site": "N12",
-   "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
    "keywords": [
     "מכבי תל אביב",
@@ -10122,7 +10763,7 @@
    "keywords": [
     "ברצלונה"
    ],
-   "title": "חי מהליגה הספרדית: ברצלונה – סלטה ויגו 0:0 (מחצית 1)",
+   "title": "ראפיניה נכנס וכבש צמד, ברצלונה הביסה 1:4 את סלטה ויגו; גורן לא שותף",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ib2liRng2RUZVMFNkMlRLa1lQWVpXN0tSUi1oLXNfc29SM1lVczlJTFNlUFlreS1mYTYwcy1KRVc0Qzd5bW5NbVRGQmJfQ082WXFsS01ydXp5MTBfbms3LTRLQmlQZFFLRlJwNzZJcE82Vms?oc=5",
    "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295791",
@@ -10140,7 +10781,7 @@
     "ברצלונה",
     "לה ליגה"
    ],
-   "title": "חי מהליגה הספרדית: ברצלונה – סלטה ויגו 0:0 (מחצית 1)",
+   "title": "ראפיניה נכנס וכבש צמד, ברצלונה הביסה 1:4 את סלטה ויגו; גורן לא שותף",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ib2liRng2RUZVMFNkMlRLa1lQWVpXN0tSUi1oLXNfc29SM1lVczlJTFNlUFlreS1mYTYwcy1KRVc0Qzd5bW5NbVRGQmJfQ082WXFsS01ydXp5MTBfbms3LTRLQmlQZFFLRlJwNzZJcE82Vms?oc=5",
    "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295791",
@@ -12000,6 +12641,23 @@
    "first_seen": "2026-12-05T19:30:32+00:00"
   },
   {
+   "site": "הכנסת",
+   "category": "פוליטיקה",
+   "subcategory": "חקיקה ומשפט",
+   "keywords": [
+    "הצעת חוק"
+   ],
+   "title": "הצעת חוק ההוצאה לפועל (תיקון - חיפוש על גוף החייב), התשנ\"ז-1996",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rVllwZmRMN3pFUW9EeHFhX3VXeUpOUGktSGNJdmI4LXBQYTNva2VPYmoyUWRXT2dOME9IUWpUQV96eEU0ZmIyR2tFeXhLaG1vZ1lMVXNmUG9aQUVjSTQ4RmxVQTBWaDBJUDJCcFJZZw?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T19:11:35+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "ספורט 1",
    "category": "ספורט",
    "subcategory": "הפרמייר ליג",
@@ -12975,6 +13633,23 @@
    "itried": 0,
    "published": "2026-12-05T18:48:24+00:00",
    "first_seen": "2026-12-05T19:00:30+00:00"
+  },
+  {
+   "site": "EuroLeague",
+   "category": "ספורט",
+   "subcategory": "יורוקאפ",
+   "keywords": [
+    "יורוקאפ"
+   ],
+   "title": "SELIM FOFANA Records | EuroCup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYW5lQURWUHo1dm5xTWZ4cUVsNjZmX2V4UHN4c3A1OE1MbkpQQS1TbGNuWnMyZTVkWTJVOGtRQkZqZVpjME1uYVdId3h0R2t6SmwxVGVkSG1Pc0dQdFIyV0tRb0twSHpaX0pCWVlyNFhiZnNuN3RKMTVPTFUzZUoxRzc0cllhLUV2YzF6QQ?oc=5",
+   "image": "",
+   "url": "https://www.euroleaguebasketball.net/it/eurocup/players/selim-fofana/015059/records/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T18:48:20+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "ספורט 1",
@@ -14139,24 +14814,6 @@
    "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
-   "site": "Daily Mail",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "קריסטל פאלאס",
-    "תוצאות"
-   ],
-   "title": "Crystal Palace suffer dramatic late collapse for second time in a week after conceding THREE times in final 11 minutes to draw with Aston Villa - as Unai Emery's side transform the boos into cheers yet again, writes JAMES SHARPE",
-   "summary": "JAMES SHARPE AT VILLA PARK: And yet, somehow, it was happening to them. 'Can we play you every week,' they sang.",
-   "link": "https://www.dailymail.com/sport/football/article-16342503/Crystal-Palace-suffer-dramatic-late-collapse-second-time-week-conceding-THREE-times-final-11-minutes-draw-Aston-Villa-Unai-Emerys-transform-boos-cheers-writes-JAMES-SHARPE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "image": "https://i.dailymail.com/1s/2026/12/05/17/112921611-0-image-a-30_1796492696751.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T18:14:19+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -14643,6 +15300,23 @@
    "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
+   "site": "ביזפורטל",
+   "category": "כלכלה",
+   "subcategory": "בנקים וביטוח",
+   "keywords": [
+    "בנק הפועלים"
+   ],
+   "title": "בנק הפועלים - כל הכתבות והמידע הקשורים לבנק הפועלים - עמוד 131",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jSW1oTVZiZU1lM29HclJWWk5SNzB6blFxUW5GdU5nTk5qamxMZUo0QmdRWXE3eFVxQWdFYUlUWVAtc3c0QXV3ZHZwMk9CcGNnUGp5T0Z3cW9XSVI4UGhTdW9R?oc=5",
+   "image": "https://res.cloudinary.com/bizportal/image/upload/f_auto,q_auto/giflib/news/rsPhoto/sz_215/rsz_277_155_poalim312.jpg",
+   "url": "https://www.bizportal.co.il/list/tags/27778/page-131",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T18:00:15+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "הארץ",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -15109,6 +15783,75 @@
    "itried": 0,
    "published": "2026-12-05T17:56:42+00:00",
    "first_seen": "2026-12-05T18:30:26+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "How Hawks' pressure could decide Sixers' NBA Cup quarterfinal",
+   "summary": "Atlanta forces mistakes at one of the NBA’s highest rates. The Sixers protect the ball better than almost anyone.",
+   "link": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/3c032a00848de1f690cdf1e9a11c4584da2754cb63a09923cc6f8d1cbfd57821/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F82f4d252a240e9b035ba020f2287164c.jpg_up.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T17:56:02+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "תוצאות"
+   ],
+   "title": "Observations after Sixers' NBA Cup run ends with loss to Hawks",
+   "summary": "The Sixers' NBA Cup run ended Friday night in Atlanta.",
+   "link": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/4aac75d6273119081a9a818869416f7cf6cc95e7646ce6060d2b17797d6b4466/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F2f77653e8db09de127eb48901d627f38.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T17:56:02+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
+   "summary": "Seven of the eight Cup contenders enter the start of the elimination round occupying a top-six playoff spot.",
+   "link": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html",
+   "image": "https://media.zenfs.com/en/csnphilly.com/51f03664d6cf4b9dd4c2756fdb08f7bb.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T17:56:02+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
+  },
+  {
+   "site": "Yahoo Sports",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "לברון ג'יימס"
+   ],
+   "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
+   "summary": "James posted his first Sixers triple-double, practiced the shot that sealed another win and remembered Warren Buffett.",
+   "link": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
+   "image": "https://s.yimg.com/lo/mysterio/api/fae29c513e1c5439645c8215ad09d15a814a2be59ffd780821d2659e88c46fb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F5ff6c5335f6c9f13ee1948f4a17f4296.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T17:56:02+00:00",
+   "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
    "site": "מעריב",
@@ -15618,6 +16361,23 @@
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
+   "site": "EuroLeague",
+   "category": "ספורט",
+   "subcategory": "יורוקאפ",
+   "keywords": [
+    "יורוקאפ"
+   ],
+   "title": "CHRISTIAN BISHOP Records | EuroCup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYk1KSi1uSEpkUW9fZU8ycWdHOEMyVGxHQTdIZ3VVR0NacU5IcjlkRVpWWjJDSmNodlI5bWRIRFRXWHlHTW5mSHlwQ1hDQzJwQ05iVGZ4TEtGUVp6d3F1dTl5bXVGOU9TQUVXVVZoV0ZzTmtDQk10YXlQS2pzNEFzOUNBUUVVa1dtZVNiNDZmOVRBUQ?oc=5",
+   "image": "",
+   "url": "https://www.euroleaguebasketball.net/lt/eurocup/players/christian-bishop/014843/records/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T17:44:54+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -15650,23 +16410,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-05T17:44:00+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "Goal.com",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ליברפול"
-   ],
-   "title": "'Should be disallowed' - Virgil van Dijk slams Chelsea opener but admits Liverpool 'have to be much better'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMTl6RlNocnB6eXpfNFVfYlNOYUFNT0pjVGJQQ3FiWkRkVkd2T1VQbjZ3ZlFtb3J4cWxwTENpOGhYaDdiQkljVC1MNnhfZnU3R1RwZXRpZmdRaHZjNHRXQzBqNkxaaFRacEYwX0tqWC15djFYMnRZM3pjLXd2bkY5aGh3cmxJaWw2MExETkZWVkNESUdTcENWV0ZjdFRnSGluSlVBcFlIWVBJWFNfRjczTUQtalVvMGZ4Z2k1YWJxNy1aYXA3cnBBZ3ppcEcyX2dXWDlpaGE4Ul9fV1g3TUp6cE9rYw?oc=5",
-   "image": "https://assets.goal.com/images/v3/getty-2308416282/crop/MM5DEMBWGQ5DCMJWGE5G433XMU5DCNZYHI4DM===/GettyImages-2308416282.jpg",
-   "url": "https://www.goal.com/en-sg/news/should-be-disallowed-virgil-van-dijk-slams-chelsea-opener-admits-liverpool-have-to-be-much-better/blt4b9ea1313ec89432",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:43:24+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
@@ -15738,23 +16481,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-05T17:42:44+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "ספורט 1",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "קריסטל פאלאס"
-   ],
-   "title": "\"התפרקו כמו פשטידת בשר זולה\": אנגליה בהלם מהקריסה של קריסטל פאלאס",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WNGJGU1RXeXN0QUJjNHo4VWp1WC15RXN1bXJIcE9SQjhGeV9NVkt3VjFoWXhWeUpyazB6ME1UMU9sT3gwc0pMM1ZzQ1FjRVR3ZklCSXNVbGFfYW5uS21YM2tpYmNoTmFOTkJxZEotUXVYX2xYT0ViY1RzcGw?oc=5",
-   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295724",
-   "url": "https://sport1.maariv.co.il/world-soccer/premier-league/article/2014757/",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:41:01+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
@@ -15916,38 +16642,20 @@
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
   {
-   "site": "ESPN",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
+   "site": "AP",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
    "keywords": [
-    "ליברפול"
+    "טראמפ"
    ],
-   "title": "What could have been: Xabi Alonso enjoys Chelsea high at the hands of Liverpool",
+   "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDJramtKOVR3Vkdwb1lrSF9pVEpua1lQNGxWSDVZMS1xSHVmUVFaMFhyTXpMTHZFUXVGdnFFNDNuSmhGd1JRY2k4a21ybkY4V2dHejBvQ2JsTk0wOHNBakpRZjdCVmhnWDRKdFZQQnJpeTJZZC1NYUR4SlJINlZLY3d5QmNaVlNFb3pLQUJyV19RMWo5cWlUcmhCT20wMm5F?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
    "image": "",
-   "url": "https://www.espn.com/soccer/story/_/id/50693083/chelsea-liverpool-premier-league-xabi-alonso-iraola",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-05T17:39:00+00:00",
-   "first_seen": "2026-12-05T18:30:26+00:00"
-  },
-  {
-   "site": "ספורט 1",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ענן חלאילי",
-    "קריסטל פאלאס"
-   ],
-   "title": "צפו: חלאילי נכנס כשפאלאס הייתה ביתרון 0:3, אסטון וילה חילצה 3:3 דרמטי",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vcF83djMwTXA5NUFOczBRejhKb2l5aWF1LUdoRE1ObUktSTFhcVZYaWZYVzZEVmljSEVuLUI4cXJSQkFCdEVRendqZ3RZQ0FzR2h1QXpJZEtVNUo5Wmg3T2gtcEg1LThMTnVYWjlvNHV4aGN0b1RKbmJ3?oc=5",
-   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295718",
-   "url": "https://sport1.maariv.co.il/world-soccer/premier-league/video/2014794/",
+   "url": "https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be",
    "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:38:56+00:00",
+   "itried": 3,
+   "published": "2026-12-05T17:39:15+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
@@ -15970,23 +16678,21 @@
    "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
-   "site": "The Guardian",
+   "site": "UEFA.com",
    "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
+   "subcategory": "נבחרות ישראל",
    "keywords": [
-    "פרמייר ליג",
-    "קריסטל פאלאס",
-    "תוצאות"
+    "ליגת האומות"
    ],
-   "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
-   "summary": "For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After squandering three points in stoppage time at Chelsea on Wednesday, here they threw away a 3-0 half-time lead, Aston Villa snatching a point with almost the last kick of the game.",
-   "link": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
-   "image": "https://i.guim.co.uk/img/media/3548b881923b45705e9be1c9bab1b67262269c19/321_91_2955_2366/master/2955.jpg?width=140&quality=85&auto=format&fit=max&s=bf39dbd31f9474f0d2dd6451a0373945",
-   "url": "",
+   "title": "Bulgaria-Gibraltar | UEFA Women's Nations League 2027/28",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3YwY3ZadF9vanRYN0xHd2tlUEJMbmJTd1lYZ1hRTVY4bkxOTm0xdWg0UDQ2SFQySFczNkk0OUJERmU1STEyNGdaMHE2bkN1WFkzcGQ1a3JGSjBkd09YUFQtckE5WlZ5U1l1NWZodmNQZFphWWtvMS04TzlDdzhaazFOM0ZoMDV0akhmZmFMRmI?oc=5",
+   "image": "",
+   "url": "https://www.uefa.com/womensnationsleague/match/2050836--bulgaria-vs-gibraltar/timeline/",
    "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:38:28+00:00",
-   "first_seen": "2026-12-05T17:30:29+00:00"
+   "itried": 1,
+   "published": "2026-12-05T17:38:53+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Bloomberg",
@@ -16093,43 +16799,6 @@
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
-   "site": "Football Italia",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ליברפול",
-    "תוצאות"
-   ],
-   "title": "How Palestra performed during Chelsea’s 3-0 victory over Liverpool",
-   "summary": "Italy international Marco Palestra started and earned a clean sheet during Chelsea’s 3-0 victory over...",
-   "link": "https://football-italia.net/how-palestra-performed-in-chelsea-liverpool/",
-   "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Chelsea-huddle.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:36:05+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ליברפול",
-    "פרמייר ליג",
-    "תוצאות"
-   ],
-   "title": "How Palestra performed during Chelsea’s 3-0 victory over Liverpool",
-   "summary": "Italy international Marco Palestra started and earned a clean sheet during Chelsea’s 3-0 victory over Liverpool in the Premier League on Saturday: Here is how the former Cagliari man got on at Stamf...",
-   "link": "https://sports.yahoo.com/soccer/articles/palestra-performed-during-chelsea-3-173600449.html",
-   "image": "https://media.zenfs.com/en/football_italia_articles_132/ae68c405bce5ab8858b99ac365014f79.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:36:00+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
    "site": "EuroLeague",
    "category": "ספורט",
    "subcategory": "יורוליג",
@@ -16225,23 +16894,6 @@
    ],
    "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
-   "image": "",
-   "url": "https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T17:31:00+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "טראמפ"
-   ],
-   "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches",
-   "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWmZFb2ZlVWZVbzkwUjEtLVBWRy1YWVhfa2JLQ3cxLWxqTmFDbWtYVl9ISnBEcmVoV09NRjRhbmxJR3l4QmVBYmFpMFkxMUY5MFl3a2ZnLUcxWHk4RUtITmtEQkNFNzNkcVJ2MVRKSFRvY3M3S0xWQXE0TkJhWElJTlhFTDhMX25GNTE0ZXc3Yk91ZDlvY3JnS3h3?oc=5",
    "image": "",
    "url": "https://apnews.com/article/trump-reagan-library-defense-forum-d8055217703c6269bd35717d3e39a249",
@@ -16325,23 +16977,6 @@
    "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
-   "site": "ESPN",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "ליברפול"
-   ],
-   "title": "Chelsea 3-0 Liverpool (Dec 5, 2026) Game Analysis",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lbVJqbHRkcTk2MjdXekUwUEdpQ1VxMzhVQTlQRkdEbEZfMDY4bFJPNmJoeEhnQlNGR1RJZFdydklXTTNRVDd5MTVzdThQYUI1SEsxbHlWM09udTJseGhoUnR2dw?oc=5",
-   "image": "",
-   "url": "https://www.espn.com/soccer/report/_/gameId/401879213",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T17:30:25+00:00",
-   "first_seen": "2026-12-05T16:00:32+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -16378,23 +17013,6 @@
    "first_seen": "2026-12-05T18:00:29+00:00"
   },
   {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "מנצ'סטר סיטי"
-   ],
-   "title": "\"Let Them Talk\" - Gianluigi Donnarumma Responds to Criticism After Recent Manchester City Struggles",
-   "summary": "Gianluigi Donnarumma has responded to the criticism aimed at him on social media and in the press following a difficult spell for Manchester City.Donnarumma, 27, has come under scrutiny during Manches...",
-   "link": "https://sports.yahoo.com/soccer/articles/let-them-talk-gianluigi-donnarumma-173000685.html",
-   "image": "https://media.zenfs.com/en/city_xtra_articles_863/afc651fcda1b997f3e407a97fc4c132f.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:30:00+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
    "site": "ONE",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
@@ -16412,25 +17030,6 @@
    "itried": 0,
    "published": "2026-12-05T17:30:00+00:00",
    "first_seen": "2026-12-05T18:30:26+00:00"
-  },
-  {
-   "site": "ONE",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "העברות וחוזים",
-    "ענן חלאילי",
-    "תוצאות"
-   ],
-   "title": "ניצחון בכורה לבן שמעון, 0:2 למכבי חיפה בדרבי",
-   "summary": "העיר ירוקה: המאמן חגג לראשונה 3 נקודות על הקווים והירוקים חזרו למסלול על חשבון הפועל חיפה, נובאקוביץ' (30') כבש ראשון, חלאילי (90+4') חתם",
-   "link": "https://www.one.co.il/Article/540793.html?ref=rss",
-   "image": "https://photo.one.co.il/Image/GG/7,1/1902379.webp",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:30:00+00:00",
-   "first_seen": "2026-12-05T19:30:32+00:00"
   },
   {
    "site": "Washington Examiner",
@@ -16482,6 +17081,23 @@
    "itried": 3,
    "published": "2026-12-05T17:27:40+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
+  },
+  {
+   "site": "Barron's",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
+   "keywords": [
+    "דוחות רבעוניים"
+   ],
+   "title": "Earnings Report",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdHFrOXlaekxiWktHWDNhTzlyNURiN0lpRXphN3BiYlZPTWhpQXJKaHY0c2pxMUpTMGxKSXJSdUlqd0tCbFN0MzY3S3lKTi02VmZDQkZQOTUtQQ?oc=5",
+   "image": "",
+   "url": "https://www.barrons.com/topics/earnings-report",
+   "gtried": 1,
+   "itried": 3,
+   "published": "2026-12-05T17:25:54+00:00",
+   "first_seen": "2026-12-02T00:30:26+00:00"
   },
   {
    "site": "ערוץ 7",
@@ -16864,9 +17480,10 @@
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
    "keywords": [
-    "הפועל תל אביב"
+    "הפועל תל אביב",
+    "תוצאות"
    ],
-   "title": "חי מליגת העל: עירוני נס ציונה – הפועל תל אביב 37:27 (מחצית)",
+   "title": "רצה בין הטיפות: הפועל ת\"א גירדה ניצחון 67:73 על נס ציונה",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjAzalp2cm9yd3lVSk1LRTNLLUdqNWJRMkd0ako2dUdibmRSRmVySFlFU1NtMC1VMVFCbjYtZkNfWDdaMkwxd19uR2hCeV9VVFRaTXN3WDVkWW8xZ1pmUWFITEdjZUtreUZoY1hZemlVZHdMWkRRVmtyQl9EQ24wNUMxQWNMbk01SkV6M1ZXNjdCdw?oc=5",
    "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295732",
@@ -16875,6 +17492,23 @@
    "itried": 0,
    "published": "2026-12-05T17:18:00+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
+  },
+  {
+   "site": "ספורט 1",
+   "category": "ספורט",
+   "subcategory": "ליגת ווינר בכדורגל",
+   "keywords": [
+    "הפועל תל אביב"
+   ],
+   "title": "חי מליגת העל: עירוני נס ציונה – הפועל תל אביב 4:11 (רבע 1)",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnVleTl5aUdDTWRlZlNvZy01T2FxRGdWcjJhU3dWdmQwM0VVdmwwNTlGazEyWlpUYVBSNi14al9walR4dF94UDU5Q3c1c01kTXZuWlBHZEk2VVdNT3RVQXFlSzBlcjdrNTFkMUU4ZU5zVmJPOExZV2JlcUdqV2FCei1CRDBVc3pVTDFQclZhT2w?oc=5",
+   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295774",
+   "url": "https://sport1.maariv.co.il/israeli-basketball/winner-basketball-league/article/2014771",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T17:18:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Washington Examiner",
@@ -17004,75 +17638,6 @@
    "itried": 0,
    "published": "2026-12-05T17:15:00+00:00",
    "first_seen": "2026-12-05T17:30:29+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA"
-   ],
-   "title": "How Hawks' pressure could decide Sixers' NBA Cup quarterfinal",
-   "summary": "Atlanta forces mistakes at one of the NBA’s highest rates. The Sixers protect the ball better than almost anyone.",
-   "link": "https://sports.yahoo.com/nba/articles/hawks-pressure-could-decide-sixers-162506242.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/3c032a00848de1f690cdf1e9a11c4584da2754cb63a09923cc6f8d1cbfd57821/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F82f4d252a240e9b035ba020f2287164c.jpg_up.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:15:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "תוצאות"
-   ],
-   "title": "Observations after Sixers' NBA Cup run ends with loss to Hawks",
-   "summary": "The Sixers' NBA Cup run ended Friday night in Atlanta.",
-   "link": "https://sports.yahoo.com/nba/articles/observations-sixers-nba-cup-run-170752342.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/4aac75d6273119081a9a818869416f7cf6cc95e7646ce6060d2b17797d6b4466/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F2f77653e8db09de127eb48901d627f38.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:15:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA"
-   ],
-   "title": "NBA Cup quarterfinals: Bracket, schedule and how to watch games",
-   "summary": "Seven of the eight Cup contenders enter the start of the elimination round occupying a top-six playoff spot.",
-   "link": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-bracket-schedule-141012755.html",
-   "image": "https://media.zenfs.com/en/csnphilly.com/51f03664d6cf4b9dd4c2756fdb08f7bb.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:15:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "לברון ג'יימס"
-   ],
-   "title": "LeBron Log No. 7: The cape, a half-court lob and Uncle Warren",
-   "summary": "James posted his first Sixers triple-double, practiced the shot that sealed another win and remembered Warren Buffett.",
-   "link": "https://sports.yahoo.com/nba/articles/lebron-log-no-7-cape-070000097.html",
-   "image": "https://s.yimg.com/lo/mysterio/api/fae29c513e1c5439645c8215ad09d15a814a2be59ffd780821d2659e88c46fb7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcsnphilly.com%2F5ff6c5335f6c9f13ee1948f4a17f4296.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T17:15:00+00:00",
-   "first_seen": "2026-12-05T22:30:30+00:00"
   },
   {
    "site": "ספורט 5",
@@ -18279,23 +18844,6 @@
    "first_seen": "2026-12-05T18:54:04+00:00"
   },
   {
-   "site": "The Times of Israel",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "לבנון"
-   ],
-   "title": "Hezbollah chief says protests to continue ‘indefinitely,’ accuses Beirut of cowing to Israel and US",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFo2LUdRNW1zWHFTaHpkbkljQ2hoYzc4UDR0QWVyZUo3eWZJRGVkeXVza0E3VlZfRG9jVjQ1elk4Q2VDMzRhVWl3ckFMZUo2UGduZkRIMndJUkR4Mm54VUI4UGJlTmIwU3BJY2RjbkJjVlAyQUd2YzhIbWo2ZFJpV0FLVFFZOElDWVpTYVFNd19TZmNpMFRnMXJLdWQ4V1NIQURCY3VSMzVKZ0g2cXJSSklrZ0nSAboBQVVfeXFMTUV1RzBTcnNJbFNLRzhMeUJlMk15a3ExMTNoQWtNWVBwWVh0QUxUZTJOdEQxTHI2TURZNW13SzFSMmJvakRVdU5lUnM0RDdDOWZGRkl5TVJTbEVIR0YxSlBVOXZHNzNVaHlaWHJsLWhmdXhMTWRuNDZCYW5XMGw3YXJ3YWViLXpvSklzZ2cwWHc2ZGFlSVN3eUxxVng3Z04tbnZhczVnNk9Xa015ZFdSR2g5SC1FN0VlazVR?oc=5",
-   "image": "",
-   "url": "https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T16:37:01+00:00",
-   "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -18518,6 +19066,24 @@
    "first_seen": "2026-12-05T17:30:29+00:00"
   },
   {
+   "site": "AP",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "אוקראינה",
+    "רוסיה"
+   ],
+   "title": "Russia-Ukraine | Breaking News & Live Updates",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
+   "image": "",
+   "url": "https://apnews.com/hub/russia-ukraine",
+   "gtried": 1,
+   "itried": 3,
+   "published": "2026-12-05T16:30:05+00:00",
+   "first_seen": "2026-12-05T18:30:26+00:00"
+  },
+  {
    "site": "Politico",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -18554,6 +19120,23 @@
    "first_seen": "2026-12-05T17:00:33+00:00"
   },
   {
+   "site": "The Times of Israel",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "לבנון"
+   ],
+   "title": "Hezbollah chief says protests to continue ‘indefinitely,’ accuses Beirut of cowing to Israel and US",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFo2LUdRNW1zWHFTaHpkbkljQ2hoYzc4UDR0QWVyZUo3eWZJRGVkeXVza0E3VlZfRG9jVjQ1elk4Q2VDMzRhVWl3ckFMZUo2UGduZkRIMndJUkR4Mm54VUI4UGJlTmIwU3BJY2RjbkJjVlAyQUd2YzhIbWo2ZFJpV0FLVFFZOElDWVpTYVFNd19TZmNpMFRnMXJLdWQ4V1NIQURCY3VSMzVKZ0g2cXJSSklrZ0nSAboBQVVfeXFMTUV1RzBTcnNJbFNLRzhMeUJlMk15a3ExMTNoQWtNWVBwWVh0QUxUZTJOdEQxTHI2TURZNW13SzFSMmJvakRVdU5lUnM0RDdDOWZGRkl5TVJTbEVIR0YxSlBVOXZHNzNVaHlaWHJsLWhmdXhMTWRuNDZCYW5XMGw3YXJ3YWViLXpvSklzZ2cwWHc2ZGFlSVN3eUxxVng3Z04tbnZhczVnNk9Xa015ZFdSR2g5SC1FN0VlazVR?oc=5",
+   "image": "",
+   "url": "https://www.timesofisrael.com/hezbollah-chief-vows-protests-to-continue-accuses-beirut-of-cowing-to-israel-and-us/",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-12-05T16:28:00+00:00",
+   "first_seen": "2026-12-05T18:00:29+00:00"
+  },
+  {
    "site": "Yahoo Finance",
    "category": "כלכלה",
    "subcategory": "הייטק וסטארטאפים",
@@ -18586,23 +19169,6 @@
    "itried": 0,
    "published": "2026-12-05T16:27:52+00:00",
    "first_seen": "2026-12-05T16:30:31+00:00"
-  },
-  {
-   "site": "Barron's",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "דוחות רבעוניים"
-   ],
-   "title": "Earnings Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tdHFrOXlaekxiWktHWDNhTzlyNURiN0lpRXphN3BiYlZPTWhpQXJKaHY0c2pxMUpTMGxKSXJSdUlqd0tCbFN0MzY3S3lKTi02VmZDQkZQOTUtQQ?oc=5",
-   "image": "",
-   "url": "https://www.barrons.com/topics/earnings-report",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-05T16:27:25+00:00",
-   "first_seen": "2026-12-02T00:30:26+00:00"
   },
   {
    "site": "ספורט 5",
@@ -18982,26 +19548,9 @@
    "image": "",
    "url": "https://www.washingtontimes.com/multimedia/image/ap_trump_23495jpg/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T16:19:15+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
-  },
-  {
-   "site": "כיכר השבת",
-   "category": "פוליטיקה",
-   "subcategory": "כנסת וממשלה",
-   "keywords": [
-    "כנסת"
-   ],
-   "title": "ירושלים: ילד נפל מטריבונה בבית הכנסת ונפצע | בני ברק: ילד נפל מגובה",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAySXBZRF9jSzJ5SEN1cVhaZ1NKbmlGeTlXVWNmYjBPbnkwNmxfaTdzYi1zQU9Vak03eld5eU5hbWhsVEpsOEtlcjh1S0tNTDdOOTN5cGU4ZlA2bGlwb1lkUktlYnNHNXNFR3JpMkdRaEhvUmZrX2RN?oc=5",
-   "image": "https://i.kikar.co.il/2026/11/25/8b6f0b90-e8d3-11f1-a577-d1963366cedb__h1200_w1600.jpeg?width=1200&quality=80&format=jpeg&aspect_ratio=1200%3A630",
-   "url": "https://www.kikar.co.il/haredim/boy-falls-synagogue-podium-jerusalem",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T16:19:08+00:00",
-   "first_seen": "2026-12-05T16:30:31+00:00"
   },
   {
    "site": "כלכליסט",
@@ -19210,6 +19759,23 @@
    "itried": 0,
    "published": "2026-12-05T16:13:43+00:00",
    "first_seen": "2026-12-05T17:30:29+00:00"
+  },
+  {
+   "site": "כאן",
+   "category": "פוליטיקה",
+   "subcategory": "מפלגות",
+   "keywords": [
+    "ביחד"
+   ],
+   "title": "פורשי מפלגת ביחד הצטרפו לאיזנקוט; הרבנים לנדו והירש נפגשים",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WRjdvdXE5QmZkYjQ1ejdyazE0Z21USy1wU2h0SzVXZkgyc2lMSGtZc2t5Q3gtNGlEeWhkN3VfSGVzVWloVjV6R19kYVJrWDdZRzBTRzRrZGx5LTFRMW5zUE9ZdXZNZWRnbnN5QTBR?oc=5",
+   "image": "https://www.kan.org.il/media/rjbnrqdm/%d7%a2%d7%99%d7%a6%d7%95%d7%91-%d7%9c%d7%9c%d7%90-%d7%a9%d7%9d-7.jpg?rmode=pad&width=1200&height=630",
+   "url": "https://www.kan.org.il/content/kan-news/politic/live-1126576/",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T16:13:35+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Barron's",
@@ -19454,23 +20020,6 @@
    "itried": 3,
    "published": "2026-12-05T16:06:07+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "Football365",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "פריז סן ז'רמן"
-   ],
-   "title": "PSG decision made as Chelsea, Man Utd launch enquiries for £57m star",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzc2SXVhb2M0OVF2cXpTQ1Z1UFB3a0llNy15dzhPMkpDQ0JfOEhCc0M1Ymk5UFVxZzJTYTBHaW1jM3REeENTRkktTFJWUmpDS3U0dnRoRFFnVGNTQXdJV0VpX08xcGNaSWFOYjdfVC1sZkJyU3VfdUlUU2dsSzJPZXlZaVVWdnpvMmc0QjJycGw3TGVmemk3TXo2VXRSTzlB?oc=5",
-   "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/03105525/man-utd-manager-mauricio-pochettino-chelsea-manager-xabi-alonso.jpg",
-   "url": "https://www.football365.com/news/psg-decision-made-as-chelsea-man-utd-launch-enquiries-for-57m-star",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T16:04:39+00:00",
-   "first_seen": "2026-12-05T20:30:25+00:00"
   },
   {
    "site": "France 24",
@@ -20187,6 +20736,23 @@
    "first_seen": "2026-12-05T14:30:25+00:00"
   },
   {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "מטבעות וסחורות",
+   "keywords": [
+    "ביטקוין וקריפטו"
+   ],
+   "title": "If Quantum Computers Break Encryption, What Happens to Bitcoin?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2hlUkRZYk9MdWdCMXBLZXV2RVlLQXp1NzluMXZPc21wWGphVkdGZEdjdFhBTkdlMnBaanNldjlrVjhQSnRIaHFkdHV2R1dOSUNtNGExa1hqWFFXNlJDenp3SkR0bzRNYXFQdm9WNzlYRHMwTjJTVTNQMGc2aUUzcmFBU1kwQTlWbTgxUUtyLWtnVHQ0R1pGNElONEtmWUNrM1Rtd1ladTBMRWc?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T15:48:32+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "JDN",
    "category": "פוליטיקה",
    "subcategory": "חקיקה ומשפט",
@@ -20628,7 +21194,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22000472",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T15:32:51+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -20978,6 +21544,40 @@
    "first_seen": "2026-12-05T15:30:29+00:00"
   },
   {
+   "site": "BasketNews",
+   "category": "ספורט",
+   "subcategory": "יורוליג",
+   "keywords": [
+    "יורוליג"
+   ],
+   "title": "NBA, EuroLeague and FIBA Basketball News - Basketnews.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qcHYwUlhZLTQtc25YVXBOdDZwNnQ4QlZxZ2w0ajVwbFpEZ3JDUW5abzN6T3gzdDVUZThJ?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T15:22:47+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
+   "site": "BasketNews",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA"
+   ],
+   "title": "NBA, EuroLeague and FIBA Basketball News - Basketnews.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1qcHYwUlhZLTQtc25YVXBOdDZwNnQ4QlZxZ2w0ajVwbFpEZ3JDUW5abzN6T3gzdDVUZThJ?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T15:22:47+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "ערוץ 7",
    "category": "פוליטיקה",
    "subcategory": "מדיניות חוץ וביטחון",
@@ -21232,24 +21832,6 @@
    "itried": 0,
    "published": "2026-12-05T15:15:09+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
-  },
-  {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "אוקראינה",
-    "רוסיה"
-   ],
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
-   "image": "",
-   "url": "https://apnews.com/hub/russia-ukraine",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-05T15:14:48+00:00",
-   "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
    "site": "The New York Times",
@@ -22780,7 +23362,7 @@
    "url": "https://apnews.com/hub/us-republican-party",
    "gtried": 0,
    "itried": 3,
-   "published": "2026-12-05T14:24:25+00:00",
+   "published": "2026-12-05T14:24:34+00:00",
    "first_seen": "2026-12-05T18:54:04+00:00"
   },
   {
@@ -22797,7 +23379,7 @@
    "url": "https://www.kan.org.il/content/kan-news/defense/live-1126561/liveid-1126675/",
    "gtried": 0,
    "itried": 3,
-   "published": "2026-12-05T14:24:19+00:00",
+   "published": "2026-12-05T14:23:15+00:00",
    "first_seen": "2026-12-05T17:00:33+00:00"
   },
   {
@@ -23441,23 +24023,6 @@
    "first_seen": "2026-12-05T16:30:31+00:00"
   },
   {
-   "site": "ספורט 1",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ליגת האלופות"
-   ],
-   "title": "הליגיונר זכה באליפות, אך המקום בליגת האלופות מוטל בספק",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1JZdzUwUlRmTGo0VEQ4WlhWa0xoU0t2eUZXZFFBTWZMTjFvN1dqTE9nZnd1TGVnSFhxdlUtTV9lMnk3a1M1UnhLOVV1a1hQX3U5ZVk0Tlo5UVpkcFZRYkhZNVpWdEt4ZWkzLXRJM0ZMTmdwcnEtekU1ZWRQUFBNeQ?oc=5",
-   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1295686",
-   "url": "https://sport1.maariv.co.il/israeli-soccer/israelis-abroad/article/2014536/",
-   "gtried": 1,
-   "itried": 0,
-   "published": "2026-12-05T14:06:52+00:00",
-   "first_seen": "2026-12-05T14:30:25+00:00"
-  },
-  {
    "site": "The Hill",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -23475,6 +24040,23 @@
    "first_seen": "2026-12-05T14:30:25+00:00"
   },
   {
+   "site": "Yahoo Finance",
+   "category": "כלכלה",
+   "subcategory": "וול סטריט ושווקים",
+   "keywords": [
+    "S&P 500"
+   ],
+   "title": "A Once-in-a-Decade Opportunity: 1 S&P 500 Dividend Stock Down 68% to Buy in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzJpQjdNNFJfMVVyQl90eUNHTXI4M2hqUXM4a3JPdk5VZl9zakozV1BZbVdKbTV5QmFsNm9mdHdkaUdsbThJV2luRE9lR3FfLXNURUtSN1JBSEd1eTJhMEIyemVaUzg3aUxlT2U5SUFfMlVwSFk1OFdmdVY3OE9pRUdzT2JRTGlYZzBoS2J3dTNCTzd6VnRn?oc=5",
+   "image": "https://s.yimg.com/lo/mysterio/api/9fa63b0fbac2d098de154f1a15fda2361a4751831f0b4946560dfd2f7b194a45/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F9286a92c87d5ecc9863a2236c6f09ca5.jpg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/once-decade-opportunity-1-p-140502444.html",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-05T14:05:02+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Reuters",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -23490,6 +24072,23 @@
    "itried": 3,
    "published": "2026-12-05T14:04:30+00:00",
    "first_seen": "2026-12-05T18:00:29+00:00"
+  },
+  {
+   "site": "EuroLeague",
+   "category": "ספורט",
+   "subcategory": "יורוקאפ",
+   "keywords": [
+    "יורוקאפ"
+   ],
+   "title": "GERALD AYAYI Records | EuroCup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkZnU0FKZEpjTzJ4UFpYbE1ELTlKb3NkMmd4ZXQyM3FfQTI0NXJ0aV9CV25zb3B2ei1WQWhhLS14SS01SVJDUDl6emw1Z2VSMHo4Y2dPTm1IWkRONzFNRmFqcjNibXdwSUpZemNMVkxhdDdkdjhmbjF4X3pnOThfRzBWZzFuR29OT3lnMg?oc=5",
+   "image": "",
+   "url": "https://www.euroleaguebasketball.net/es/eurocup/players/gerald-ayayi/014890/records/",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T14:04:19+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -23556,7 +24155,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefanationsleague/teams/players/250130781--filip-prebsl/statistics/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T14:01:54+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -23800,23 +24399,6 @@
    "itried": 0,
    "published": "2026-12-05T13:53:12+00:00",
    "first_seen": "2026-12-05T14:00:30+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ריאל מדריד"
-   ],
-   "title": "Athletic Club manager expresses admiration for Mourinho ahead of Real Madrid clash: ‘He’s an exceptional coach’",
-   "summary": "Speaking to the media ahead of Sunday’s La Liga clash against Real Madrid, Athletic Club manager Edin Terzic has expressed his admiration for Jose Mourinho, calling him an ‘exceptional coach’.Lo...",
-   "link": "https://sports.yahoo.com/soccer/articles/athletic-club-manager-expresses-admiration-135200450.html",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/725eddfb68384fe9d5ff036d60244fb3.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:52:00+00:00",
-   "first_seen": "2026-12-05T14:30:25+00:00"
   },
   {
    "site": "Yahoo Sports",
@@ -24076,23 +24658,6 @@
    "first_seen": "2026-12-05T14:00:30+00:00"
   },
   {
-   "site": "The Times of Israel",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "איראן"
-   ],
-   "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
-   "image": "",
-   "url": "https://www.timesofisrael.com/us-f-16-crashes-near-strait-of-hormuz-pentagon-said-to-suspect-iran-downed-it-with-missile/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T13:47:08+00:00",
-   "first_seen": "2026-12-05T03:00:32+00:00"
-  },
-  {
    "site": "ספורט 1",
    "category": "ספורט",
    "subcategory": "יורוליג",
@@ -24190,7 +24755,7 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWhuVlZpTEpnc09xdUEwTkFvQ3NhcVRqR1M5Q0hrQjFiWllpaWJMMm1hZXpQRmxnYTlTSTN6MEVQdXZkTEdIb3p4Y0tmVkxteklQX1RxREwyT0Q2SGtZWUR1S2w0QThmbXAyQkJ0cXBqYVlma0w0cnMzT0oxcFVwdWw2ajVwQ29kSnNrZjZlNWdqdlUwb1ZkTGpSak9wOWZYenlYd2wtUlJsZk1QVzhOOUxDU2djWkgzQkE5OXd4ZlIydVNCMjVYWDh3?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T13:45:47+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
@@ -24207,27 +24772,10 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWhuVlZpTEpnc09xdUEwTkFvQ3NhcVRqR1M5Q0hrQjFiWllpaWJMMm1hZXpQRmxnYTlTSTN6MEVQdXZkTEdIb3p4Y0tmVkxteklQX1RxREwyT0Q2SGtZWUR1S2w0QThmbXAyQkJ0cXBqYVlma0w0cnMzT0oxcFVwdWw2ajVwQ29kSnNrZjZlNWdqdlUwb1ZkTGpSak9wOWZYenlYd2wtUlJsZk1QVzhOOUxDU2djWkgzQkE5OXd4ZlIydVNCMjVYWDh3?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T13:45:47+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
-  },
-  {
-   "site": "ישראל היום",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ברצלונה"
-   ],
-   "title": "מאמן ברצלונה שוחח עם אוריין גורן - וזו הבשורה הגדולה",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55NlpiNFR2TGVXdmpGRDJWa2JaLWJjcEx3SDNRV0lvb093Nm9IY1o5czNpUHM2bjJSbExtNndQaWpOaUY2UzNsX3V2b3VVaFFUczNGMlVHekFsdjhTYkNZcVBfcVJvX3ZTeUd6OXJzQ19mTGc?oc=5",
-   "image": "",
-   "url": "https://www.israelhayom.co.il/sport/world-soccer/article/21999936",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T13:45:27+00:00",
-   "first_seen": "2026-12-05T14:00:30+00:00"
   },
   {
    "site": "ישראל היום",
@@ -24282,22 +24830,21 @@
    "first_seen": "2026-12-05T14:00:30+00:00"
   },
   {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
+   "site": "The Times of Israel",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
    "keywords": [
-    "באיירן מינכן",
-    "תוצאות"
+    "עזה"
    ],
-   "title": "Stand-in Bayern Munich captain Jonathan Tah hails match-winner Sven Ulreich after narrow SC Paderborn triumph",
-   "summary": "Jonathan Tah paid glowing tribute to third-choice goalkeeper Sven Ulreich after the veteran shot-stopper produced a six-save masterclass to protect Bayern Munich's gritty 1-0 victory over newly promoted SC Paderborn. The veteran goalkeeper stepped up in the absence of senior…",
-   "link": "https://sports.yahoo.com/soccer/articles/stand-bayern-munich-captain-jonathan-134132943.html",
-   "image": "https://media.zenfs.com/en/goal_com_505/fe7abbafaeaaa2bf6a417187bd705ad1.jpg",
-   "url": "",
+   "title": "Nuance, Israel’s Strategic Choice, Arab Parties, and Hamas’s Trap",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaGFXLXVvNWRsVm5pb0lnQW9FdGZyZnJwYVA0UC1ELVQxdTRwckkteldlaHRTaE5HOWJOSHNvRGs0Q3VCVU9yNlBIR0lDQTZuRFZlS3FrSWhvREk4NlYyczl0YTBiZE41eF9hMUV0MXFwR19RQXdyT1BIeDY4RVpod1B5UmJyc3lTM2dvY241LURTTjFpSkxmbA?oc=5",
+   "image": "",
+   "url": "https://blogs.timesofisrael.com/nuance-israels-strategic-choice-arab-parties-and-hamass-trap/",
    "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:41:32+00:00",
-   "first_seen": "2026-12-05T14:00:30+00:00"
+   "itried": 1,
+   "published": "2026-12-05T13:40:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "Euronews",
@@ -24351,23 +24898,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-05T13:33:39+00:00",
-   "first_seen": "2026-12-05T14:00:30+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "ריאל מדריד"
-   ],
-   "title": "Former Real Madrid defender with buy-back clause changes agent amid Man United, Chelsea interest",
-   "summary": "It is known that Real Madrid are monitoring Jacobo Ramon’s progress at Como, with the possibility of bringing the former academy defender back to the Santiago Bernabeu. Now, according to a report f...",
-   "link": "https://sports.yahoo.com/soccer/articles/former-real-madrid-defender-buy-133300938.html",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/0ce16614abb79a13759a47a2dc2a22bb.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:33:00+00:00",
    "first_seen": "2026-12-05T14:00:30+00:00"
   },
   {
@@ -24747,25 +25277,6 @@
    "itried": 0,
    "published": "2026-12-05T13:22:35+00:00",
    "first_seen": "2026-12-05T11:00:34+00:00"
-  },
-  {
-   "site": "וואלה",
-   "category": "ספורט",
-   "subcategory": "ליגת האלופות",
-   "keywords": [
-    "אתלטיקו מדריד",
-    "רוי רביבו",
-    "ריאל מדריד"
-   ],
-   "title": "רוי רביבו וחבריו ינסו להתאושש, ריאל מדריד תתארח בסן ממס",
-   "summary": "המחזור ה-16 בלה ליגה יימשך מחר (ראשון) עם ארבעה נוספים, כשלמעגל המשחקים ייכנסו גם רוי רביבו, אתלטיקו מדריד וריאל מדריד.",
-   "link": "https://sports.walla.co.il/item/3878593",
-   "image": "https://images.wcdn.co.il/f_auto,q_auto,w_300/4/1/1/7/4117485-46.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:21:00+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
   },
   {
    "site": "וואלה",
@@ -25185,6 +25696,23 @@
    "first_seen": "2026-12-05T13:30:25+00:00"
   },
   {
+   "site": "כלכליסט",
+   "category": "פוליטיקה",
+   "subcategory": "כנסת וממשלה",
+   "keywords": [
+    "קואליציה"
+   ],
+   "title": "מנכ\"ל התאגיד נגד הקואליציה: \"ה־BDS מנסים לחנוק את התרבות הישראלית - אתם עושים אותו דבר\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ON3JCVFNIVll6Q3cwcjN4LTlxN2ljQTZHUEFQbEotQUZnaUY1WU53VXd0b2dJeGNDSXRFQ21MQ2tKOXdMbVdnYktydXhwYnpheDJpZk1NdDdDMjk4dVlveVRvZnhfLVBP?oc=5",
+   "image": "",
+   "url": "https://www.calcalist.co.il/local_news/article/bjc7tyeyzx",
+   "gtried": 0,
+   "itried": 1,
+   "published": "2026-12-05T13:03:00+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "NBA",
@@ -25302,41 +25830,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-05T13:00:23+00:00",
-   "first_seen": "2026-12-05T13:30:25+00:00"
-  },
-  {
-   "site": "Sports Illustrated",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "תוצאות"
-   ],
-   "title": "2 Good, 2 Bad 76ers Box Score Surprises in Loss to Hawks",
-   "summary": "Looking at some positive and negative box score surprises from the Philadelphia 76ers loss to the Atlanta Hawks in the NBA Cup.",
-   "link": "https://www.si.com/nba/76ers/onsi/2-good-2-bad-76ers-box-score-surprises-loss-to-hawks-01m925c7zarj?utm_source=RSS",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_3240,h_1822,x_0,y_178/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_76ers/01m927gjpt7snpzqned8.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:00:04+00:00",
-   "first_seen": "2026-12-05T13:30:25+00:00"
-  },
-  {
-   "site": "Sports Illustrated",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "לברון ג'יימס"
-   ],
-   "title": "Mavericks' Cooper Flagg Continues Putting Himself on Early LeBron James Trajectory",
-   "summary": "Cooper Flagg has been on a tenacious path this season.",
-   "link": "https://www.si.com/nba/mavericks/onsi/dallas-mavericks-cooper-flagg-continues-putting-himself-early-lebron-james-trajectory-?utm_source=RSS",
-   "image": "https://images2.minutemediacdn.com/image/upload/c_crop,w_1780,h_1001,x_326,y_178/c_fill,w_2880,ar_16:9,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/dallas_basketball/01m92enwy9rss498wrgr.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T13:00:03+00:00",
    "first_seen": "2026-12-05T13:30:25+00:00"
   },
   {
@@ -26216,7 +26709,7 @@
    "image": "",
    "url": "https://www.euroleaguebasketball.net/es/euroleague/videos/besiktas-vs-panathinaikos-round-15-highlights-2026-27-euroleague/?game=150&homeTeamCode=PAN&awayTeamCode=RED&title=Panathinaikos%20Athens%20vs%20Crvena%20Zvezda%20Meridianbet%20Belgrade&season=E2023",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T12:11:40+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -26356,42 +26849,6 @@
    "itried": 3,
    "published": "2026-12-05T12:01:08+00:00",
    "first_seen": "2026-12-05T15:00:39+00:00"
-  },
-  {
-   "site": "The Guardian",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "טראמפ"
-   ],
-   "title": "‘It’s just an empty tax’: small retailers reel from Trump tariffs as holiday season heats up",
-   "summary": "Store owners reliant on imported goods say slew of levies means they have been forced to pass cost rises to shoppers As the holiday season gets into full swing, US small business retailers reliant on holiday shopping sales are reeling from wide-ranging tariffs imposed by the…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/05/us-small-retailers-tariffs",
-   "image": "https://i.guim.co.uk/img/media/774d9cd4716a4d9f4905736c8596592d681ca772/347_0_6718_5374/master/6718.jpg?width=140&quality=85&auto=format&fit=max&s=2c898dd4c709dd6185572ca41e8704bc",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T12:00:26+00:00",
-   "first_seen": "2026-12-05T12:30:25+00:00"
-  },
-  {
-   "site": "Fox News",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "הקונגרס",
-    "הרפובליקנים",
-    "טראמפ"
-   ],
-   "title": "Nancy Mace reveals what killed her political career, says she would to do it again",
-   "summary": "South Carolina Republican Congresswoman Nancy Mace says the Trump administration begged her not to push the Epstein files, and she'd do it again.",
-   "link": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/06b781cd-rep-nancy-mace-march-2026.jpg?ve=1&tl=1",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T12:00:09+00:00",
-   "first_seen": "2026-12-05T12:30:25+00:00"
   },
   {
    "site": "Ynet",
@@ -26995,6 +27452,23 @@
    "itried": 3,
    "published": "2026-12-05T11:26:45+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
+  },
+  {
+   "site": "AP",
+   "category": "פוליטיקה",
+   "subcategory": "המזרח התיכון והעולם",
+   "keywords": [
+    "סין"
+   ],
+   "title": "Beijing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1wcnpTX1liaHBsY1lKS1N1UmtEelpRWHo4QnhEM0xyRnZ0UUtkVUZXY01qc01WQk1uRzBWRWI2dEZ3ZXd0?oc=5",
+   "image": "",
+   "url": "https://apnews.com/hub/beijing",
+   "gtried": 0,
+   "itried": 3,
+   "published": "2026-12-05T11:21:35+00:00",
+   "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
    "site": "כלכליסט",
@@ -27840,24 +28314,6 @@
    "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
-   "site": "Goal.com",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "ברצלונה",
-    "ריאל מדריד"
-   ],
-   "title": "\"You're given a script\": Barcelona chief Deco hits out at Real Madrid and responds to Jose Mourinho",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN1JUdXRJOWtwWGxHSDZvamxfeGxXUWRaMmJRZzhJbHNMWWw4NTJaNDBKMElEb1lVaGdWNGlvNEJnbmNGMlNNako2OHdSRmhjclRJVDhEYnlZallsREdwOWlkX3pnbjNUVTI1LWJCYTB5R3ZORlc4M240WlZNODhHbDdFNzJmRTRsTk1NR0Y0dTBsWjFlZ0h1cms5S0JrRm05SGxtZk93RzZrNlN1SU5hM0xTcHBsQ19EMnJyUjA2MkxjbTIwcnd3eHRtdXF0TDJuQ2t0V2JEdzZoNVVveWc?oc=5",
-   "image": "https://assets.goal.com/images/v3/imago-sport-1071167803/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/imago-image.jpeg;%20charset=utf-8",
-   "url": "https://www.goal.com/en/news/you-re-given-a-script-barcelona-chief-deco-hits-out-at-real-madrid-and-responds-to-jose-mourinho/blt20f43a837b9f56e5",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T10:28:18+00:00",
-   "first_seen": "2026-12-05T15:00:39+00:00"
-  },
-  {
    "site": "Deutsche Welle",
    "category": "פוליטיקה",
    "subcategory": "אירופה",
@@ -27890,24 +28346,6 @@
    "itried": 0,
    "published": "2026-12-05T10:23:00+00:00",
    "first_seen": "2026-12-05T11:00:34+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "ברצלונה",
-    "ריאל מדריד"
-   ],
-   "title": "Real Madrid TV’s explosive reply to Barcelona director Deco: ‘You don’t worry about Real Madrid players’",
-   "summary": "Barcelona and Real Madrid’s relationship is clearly at an all-time low, especially given how developments have proceeded on the Negreira scandal.While the Catalans insist they are not guilty, Real M...",
-   "link": "https://sports.yahoo.com/soccer/articles/real-madrid-tv-explosive-reply-102200747.html",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/10201eb896b4982c66d910ece39668b8.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T10:22:00+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
   },
   {
    "site": "France 24",
@@ -27993,23 +28431,6 @@
    "itried": 0,
    "published": "2026-12-05T10:17:51+00:00",
    "first_seen": "2026-12-05T10:30:25+00:00"
-  },
-  {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "המזרח התיכון והעולם",
-   "keywords": [
-    "סין"
-   ],
-   "title": "Beijing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1wcnpTX1liaHBsY1lKS1N1UmtEelpRWHo4QnhEM0xyRnZ0UUtkVUZXY01qc01WQk1uRzBWRWI2dEZ3ZXd0?oc=5",
-   "image": "",
-   "url": "https://apnews.com/hub/beijing",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-05T10:17:50+00:00",
-   "first_seen": "2026-12-05T18:30:26+00:00"
   },
   {
    "site": "France 24",
@@ -28149,42 +28570,6 @@
    "first_seen": "2026-12-05T10:30:25+00:00"
   },
   {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "לה ליגה"
-   ],
-   "title": "📅 LALIGA announces matchweek 18: Espanyol-Barça, 2 January at 21:00",
-   "summary": "LALIGA has confirmed the kick-off times for Matchday 18 of the top-flight season. It will begin on Saturday, January 2 with Rayo Vallecano vs Atlético de Madrid (14:00).Saturday continues with Levant...",
-   "link": "https://sports.yahoo.com/soccer/articles/laliga-announces-matchweek-18-espanyol-101200265.html",
-   "image": "https://media.zenfs.com/en/onefootball_articles_802/728a9562194927a0d79421474d97226a.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T10:12:00+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
-  },
-  {
-   "site": "Yahoo Sports",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "אתלטיקו מדריד",
-    "ברצלונה",
-    "לה ליגה"
-   ],
-   "title": "Adeyemi, Gavi start in a 4-2-3-1: How Barcelona can line up against Celta Vigo",
-   "summary": "Barcelona are back in action later tonight at the Spotify Camp Nou as they take on Celta Vigo in Matchday 15 of the 2026/27 La Liga.Having seen off Atletico Madrid earlier in the week, the Blaugrana h...",
-   "link": "https://sports.yahoo.com/soccer/articles/adeyemi-gavi-start-4-2-101200289.html",
-   "image": "https://media.zenfs.com/en/barca_universal_articles_732/844bb41837980382d1385c0ebfae77d0.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T10:12:00+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
-  },
-  {
    "site": "UEFA.com",
    "category": "ספורט",
    "subcategory": "נבחרות ישראל",
@@ -28217,23 +28602,6 @@
    "itried": 3,
    "published": "2026-12-05T10:08:43+00:00",
    "first_seen": "2026-12-05T18:54:04+00:00"
-  },
-  {
-   "site": "talkSPORT",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "ברצלונה"
-   ],
-   "title": "Could injuries derail Yamal's career? Barcelona sensation suffers latest blow",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjFJb3NnSDdGcWxidmdnUlZQSElYeGc0VzVvd0o3QnM5VnQ5UWhQNHUxN2Yxb2RKVjh5LUZfbnJVdk51TV9DUTd0QlJNNDlLc3IybTlIdnc0d214R2JhMHhEdms4S2dNMFl5YmFiVkk1b0pSakFWanV2amlqeHRCTDd3NkJLa3E4WExlZFNHeXM?oc=5",
-   "image": "",
-   "url": "https://talksport.com/football/4747972/lamine-yamal-injury-record-barcelona-spain-2027/",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-05T10:02:54+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
   },
   {
    "site": "EuroLeague",
@@ -28282,7 +28650,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefanationsleague/teams/players/250128702--dermot-mee/statistics/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T10:00:43+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -28477,23 +28845,6 @@
    "first_seen": "2026-12-05T07:00:37+00:00"
   },
   {
-   "site": "ספורט 1",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "ריאל מדריד"
-   ],
-   "title": "המסכה של מוריניו נשמטה: כך נחשף הפרצוף האמיתי של מאמן ריאל מדריד",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QaXo3enNpMktYNHppbU9YbkVIbHoxbGVGcjNOVFVERlVna1V3VGZKczMwbzNDdThJTUFyWnVZVnBULWJiQzZJQTY0UUVzdmJEZlh5aERGeHdwSzVFNVpkNHpLSnNLYVJZ?oc=5",
-   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1289936",
-   "url": "https://sport1.maariv.co.il/world-soccer/article/2014392/",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T09:53:09+00:00",
-   "first_seen": "2026-12-05T10:00:35+00:00"
-  },
-  {
    "site": "דה מרקר",
    "category": "כלכלה",
    "subcategory": "מטבעות וסחורות",
@@ -28540,7 +28891,7 @@
    "image": "",
    "url": "https://www.calcalist.co.il/market/article/gokjoon52",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T09:48:22+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -28580,21 +28931,21 @@
    "first_seen": "2026-12-05T13:00:31+00:00"
   },
   {
-   "site": "ONE",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
+   "site": "Bloomberg",
+   "category": "כלכלה",
+   "subcategory": "מאקרו ישראל",
    "keywords": [
-    "ויניסיוס"
+    "אינפלציה"
    ],
-   "title": "למה צריך לבחור? התשובה של ויניסיוס ודיומנדה",
-   "summary": "הקיצוניים יכולים להפוך משחק מנומנם למופע כדורגל בתוך שניות, מי אמר שהם צריכים לבוא אחד במקום השני? וגם: הכישרון שאסור לאלף והקשר שלמד להעז",
-   "link": "https://www.one.co.il/Article/540619.html?ref=rss",
-   "image": "https://photo.one.co.il/Image/GG/7,1/1901929.webp",
+   "title": "Philippine Central Bank Chief Keeps Door Open to Further Hike",
+   "summary": "Philippines Central Bank Governor Eli Remolona signaled that another interest-rate increase remains possible this month, saying policymakers are more concerned about the outlook for inflation than a recent easing in price pressures.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+   "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T09:44:00+00:00",
-   "first_seen": "2026-12-05T10:00:35+00:00"
+   "itried": 1,
+   "published": "2026-12-05T09:45:02+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "דה מרקר",
@@ -28614,24 +28965,6 @@
    "first_seen": "2026-12-05T10:00:35+00:00"
   },
   {
-   "site": "Goal.com",
-   "category": "ספורט",
-   "subcategory": "לה ליגה",
-   "keywords": [
-    "העברות וחוזים",
-    "ריאל מדריד"
-   ],
-   "title": "Bellingham: the final piece in Real Madrid's plan to escape the treachery of the transfer market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmtUMEY3cFJQOUJmbGJZSkVITDd4b0haQ0F4SUxqeEhfU1l3RXBnNVBEUDlSM0dXOXpJN1lRNUlULVUzQkJ4MFBsVUtUakw2c05ubWNvM09nejZLNkpxb21xdEhCek1fYzA5SlJTbmc5M2VVNWVKblNZTmRVdlJsbTU1RkR0by1PNXhoWGFvWG02bHpUMUdhZEdpczU1SmFnUktVUEZORHRPWlYzWnFWMEV2eVRWcUYwMkhudXY2cGVHQ0dlUERVVkRsVlVDSjBrWDRBdU1iRkVycHFF?oc=5",
-   "image": "https://assets.goal.com/images/v3/getty-2306795207/crop/MM5DEOJZGI5DCNRYGM5G433XMU5DCMBWGQ5DEOBR/GettyImages-2306795207.jpg",
-   "url": "https://www.goal.com/en/news/bellingham-the-final-piece-in-real-madrid-s-plan-to-escape-the-treachery-of-the-transfer-market/blta4ffa378bb6cf0ff",
-   "gtried": 1,
-   "itried": 0,
-   "published": "2026-12-05T09:39:38+00:00",
-   "first_seen": "2026-12-05T10:30:25+00:00"
-  },
-  {
    "site": "פאנדר",
    "category": "כלכלה",
    "subcategory": "מטבעות וסחורות",
@@ -28644,7 +28977,7 @@
    "image": "",
    "url": "https://www.funder.co.il/article/216916",
    "gtried": 2,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T09:38:51+00:00",
    "first_seen": "2026-12-05T22:00:39+00:00"
   },
@@ -29351,7 +29684,7 @@
    "image": "",
    "url": "https://www.uefa.com/womensnationsleague/match/2050763--georgia-vs-azerbaijan/statistics/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T08:22:12+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -29775,7 +30108,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTVDcDVLSVp3dlNQZmZUNGVwRkJjS3FfVENiVW04TU9UZWUyTGpzaXp3REsyZUZpTHYwaTdSZUt0VnBTX0l5bDNiVUZ2cmp4RmtYTWlLSEZUeGVXbk5KNHdmVHJ0aXRWRUxsOEEzUm1oLU0tRE04U0pRNTJEbnJIOG1IeHNPTkNLSElrUzRoSlk0UlFxSXVQUnNDTWFRNEpTbW9r?oc=5",
    "image": "",
    "url": "",
-   "gtried": 1,
+   "gtried": 2,
    "itried": 0,
    "published": "2026-12-05T07:54:56+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
@@ -30260,6 +30593,23 @@
    "first_seen": "2026-12-05T07:30:26+00:00"
   },
   {
+   "site": "Barron's",
+   "category": "כלכלה",
+   "subcategory": "הייטק וסטארטאפים",
+   "keywords": [
+    "אקזיט"
+   ],
+   "title": "MNBS Acquisition Financials | MNBSU",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwdkxEbFEzVzRUVHA5cEZRRmNfLTVOMndmOW15azZ0NHFCZC1IQk1MeXBRblF6LW1pRFRiNDFjWm0td2JxcFpULXlBbmo2emRSLU92U1FTZHd5aGRHcE8wVUFJYjRSQlN1ajlPOG9CbXNJdTg0UVNwWDhR?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T06:58:50+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "BasketNews",
    "category": "ספורט",
    "subcategory": "יורוליג",
@@ -30718,9 +31068,9 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSHdqTVh6Q3JvZXh4dHFZMXZvaDhpcExjRUw3bUdkbk1GbXVkLWNhTWhSZW5PSXpORmdjNEFVY21LU25KYmUxaHQ3X3R6ZW9za19CMXlJTjZDRk1DVHFzU1lFcEx1anhOSEpKaFlDM2hhNU9OR0ZrNmloWkE2em5QUC1wdWJ4SXdHZTg3MmJ6cEp0dFo0N1pmSGUyOHphdHpwbjhiZ3BBZTR6RHphcGxxc3F4dWxKQ3YyR1g0UnZTWjZKRER1cnAxZ2EyWHR1c25hOUlKdVBuYnpGVWhaX0VpRUlaSXVJTkhTT1ZxMVM4UVFqLTdDYkh4V0JBNi02aVJBNGh0NndwRQ?oc=5",
    "image": "",
-   "url": "",
+   "url": "https://www.euroleaguebasketball.net/el/euroleague/videos/olympiacos-piraeus-ldlc-asvel-villeurbanne-round-15-highlights-2026-27-euroleague/?team=OLY&title=Olympiacos%20Piraeus",
    "gtried": 1,
-   "itried": 0,
+   "itried": 1,
    "published": "2026-12-05T06:01:01+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -31793,7 +32143,7 @@
    "image": "",
    "url": "https://www.euroleaguebasketball.net/el/euroleague/videos/besiktas-vs-panathinaikos-round-15-highlights-2026-27-euroleague/?feedId=60dee8825eb4fd8da365da78&title=%CE%A0%CF%81%CF%8C%CF%83%CF%86%CE%B1%CF%84%CE%B1%20%CE%B2%CE%AF%CE%BD%CF%84%CE%B5%CE%BF",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-05T04:01:22+00:00",
    "first_seen": "2026-12-05T23:00:37+00:00"
   },
@@ -32495,6 +32845,23 @@
    "first_seen": "2026-12-05T21:00:33+00:00"
   },
   {
+   "site": "הכנסת",
+   "category": "פוליטיקה",
+   "subcategory": "כנסת וממשלה",
+   "keywords": [
+    "כנסת"
+   ],
+   "title": ",, . j , , /; ) ) ר בh נז יו ד,\" חבר-הכנסת \\",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BbTlFenVaWlBlWW9MNkVKVmRyamFnTUpra3Q5VGdWcERQSXN1TUNXazBqdDlLdjJ2VUo5eTU1b0JIVGNSTi00UnFTQXJBOGotdGtmclczcXZuZ1pURnc?oc=5",
+   "image": "",
+   "url": "",
+   "gtried": 1,
+   "itried": 0,
+   "published": "2026-12-05T02:28:13+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
+  },
+  {
    "site": "EuroLeague",
    "category": "ספורט",
    "subcategory": "יורוליג",
@@ -32612,23 +32979,6 @@
    "itried": 3,
    "published": "2026-12-05T02:00:58+00:00",
    "first_seen": "2026-12-05T09:30:25+00:00"
-  },
-  {
-   "site": "The Times of Israel",
-   "category": "פוליטיקה",
-   "subcategory": "חקיקה ומשפט",
-   "keywords": [
-    "חוק הגיוס"
-   ],
-   "title": "Eisenkot said planning to declare he can form gov’t even if no Haredi draft deal reached",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnpyR3p1cG1pbjdhQjlVQWdFcFRkWTMwZVgwSWlaQmsxT3EzNVViMjNDSUpJOFpHUFlFZUtuQmhsVzVQNnZSZzZNbm1LWnhuWGdSYkpOR1MzaklqUHRKaklDRUtES3R0S1o5b25LUDJUX0gtVWlEVUhjQWJYS3c4UHhqcGtQWGRJdi1rZXR2aFk4ejhpMDhzbV92UnF1aE9lTXJmU2x3SmpaVFFlQUhrZVpTWmVLdGJXLVZtRGFxWXBMc1Y3cmt1bUZzajdDUQ?oc=5",
-   "image": "",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-05T01:51:15+00:00",
-   "first_seen": "2026-12-05T04:00:29+00:00"
   },
   {
    "site": "Bloomberg",
@@ -32765,6 +33115,23 @@
    "itried": 3,
    "published": "2026-12-05T01:43:34+00:00",
    "first_seen": "2026-12-05T20:30:25+00:00"
+  },
+  {
+   "site": "The Times of Israel",
+   "category": "פוליטיקה",
+   "subcategory": "חקיקה ומשפט",
+   "keywords": [
+    "חוק הגיוס"
+   ],
+   "title": "Eisenkot said planning to declare he can form gov’t even if no Haredi draft deal reached",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUnpyR3p1cG1pbjdhQjlVQWdFcFRkWTMwZVgwSWlaQmsxT3EzNVViMjNDSUpJOFpHUFlFZUtuQmhsVzVQNnZSZzZNbm1LWnhuWGdSYkpOR1MzaklqUHRKaklDRUtES3R0S1o5b25LUDJUX0gtVWlEVUhjQWJYS3c4UHhqcGtQWGRJdi1rZXR2aFk4ejhpMDhzbV92UnF1aE9lTXJmU2x3SmpaVFFlQUhrZVpTWmVLdGJXLVZtRGFxWXBMc1Y3cmt1bUZzajdDUQ?oc=5",
+   "image": "",
+   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-said-planning-to-declare-he-can-form-govt-even-if-no-haredi-draft-deal-reached/",
+   "gtried": 1,
+   "itried": 3,
+   "published": "2026-12-05T01:43:00+00:00",
+   "first_seen": "2026-12-05T04:00:29+00:00"
   },
   {
    "site": "Reuters",
@@ -33325,23 +33692,6 @@
    "gtried": 0,
    "itried": 3,
    "published": "2026-12-05T00:18:43+00:00",
-   "first_seen": "2026-12-05T00:30:25+00:00"
-  },
-  {
-   "site": "TechCrunch",
-   "category": "כלכלה",
-   "subcategory": "הייטק וסטארטאפים",
-   "keywords": [
-    "בינה מלאכותית"
-   ],
-   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-05T00:14:47+00:00",
    "first_seen": "2026-12-05T00:30:25+00:00"
   },
   {
@@ -41389,24 +41739,6 @@
    "first_seen": "2026-12-04T15:30:30+00:00"
   },
   {
-   "site": "ספורט 1",
-   "category": "ספורט",
-   "subcategory": "ליגת ווינר בכדורגל",
-   "keywords": [
-    "מכבי חיפה",
-    "פציעות"
-   ],
-   "title": "עוד מכה קשה: מכבי חיפה הודיעה על חומרת הפציעה של ברזאו",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vNm0tWWhmb0MzbVpqdENRYXlzQlR5YVkxMHB2Q2hXUnBjNTB4T0wyaU1jdFZ2djIwandwU3JsWktvYnNGOUlaOVZRbTdORXJfS1JDUXdZd1lGWWJsd2Y1dEdwbWZ3MlM2V1F4VkpueVRQNnBBVkhFSFhn?oc=5",
-   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1288078",
-   "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2014030/",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-04T13:48:00+00:00",
-   "first_seen": "2026-12-04T15:30:30+00:00"
-  },
-  {
    "site": "ערוץ 7",
    "category": "פוליטיקה",
    "subcategory": "מפלגות",
@@ -41577,23 +41909,6 @@
    "itried": 0,
    "published": "2026-12-04T13:42:00+00:00",
    "first_seen": "2026-12-04T08:30:28+00:00"
-  },
-  {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוליג",
-   "keywords": [
-    "יורוליג"
-   ],
-   "title": "Euroleague Basketball",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajRFY3pDUTQxNVlrSi1MOTVRZnpNNE04OTlycG95UllFNU9VSXJvN3pHejNhRklRYWFOclR1TkZocGJTcHVMRnlJcDVwZ25TMGJSeTNWTmZlN2FueE9vaWZBQjktQXAyb1lic1V2a2hWUmdpRGE0cGVBdmRaM0JscmEwamFOVVJIaW5HMm9IcWxtRW9tMVVIOVNFdU9UZw?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/es/one-team/our-programs-cosea-jl-bourg-en-bresse-2026-2027/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-04T13:41:33+00:00",
-   "first_seen": "2026-12-04T18:56:00+00:00"
   },
   {
    "site": "The Guardian",
@@ -42681,23 +42996,6 @@
    "first_seen": "2026-12-04T13:30:26+00:00"
   },
   {
-   "site": "כיפה",
-   "category": "פוליטיקה",
-   "subcategory": "מפלגות",
-   "keywords": [
-    "יהדות התורה"
-   ],
-   "title": "נתניהו בקריאה נוספת לממשלת אחדות: \"מוכנים לוועדת חקירה ממלכתית\"",
-   "summary": "בזמן שלדברי נתניהו גדי איזנקוט פועל במרץ להקים ממשלה עם יהדות התורה בתמיכת המפלגות הערביות, שלח ראש הממשלה מסר נוסף ליו\"ר מפלגת \"ישר\", שבו הוא קורא להקמת ממשלת אחדות. נתניהו אף הצהיר כי הוא מסכים להקמת ועדת חקירה ממלכתית עם שופט מוסכם",
-   "link": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1238131-0/",
-   "image": "https://www.kipa.co.il/userFiles/post_u342586_6b0afedf45476_1795882719.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-04T12:46:00+00:00",
-   "first_seen": "2026-12-04T13:00:34+00:00"
-  },
-  {
    "site": "France 24",
    "category": "פוליטיקה",
    "subcategory": "אירופה",
@@ -42866,23 +43164,6 @@
    "itried": 0,
    "published": "2026-12-04T12:36:00+00:00",
    "first_seen": "2026-12-04T17:00:43+00:00"
-  },
-  {
-   "site": "Ynet",
-   "category": "פוליטיקה",
-   "subcategory": "מפלגות",
-   "keywords": [
-    "הליכוד"
-   ],
-   "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
-   "summary": "רגע לפני פקיעת המנדט של איזנקוט, ובניסיון לסכל הקמת ממשלה ללא הליכוד, רה\"מ הביע לראשונה הסכמה לוועדת חקירה ממלכתית ל-7/10 - עם כוכבית. הוא גם הביע נכונות \"להקפיא את הרפורמה\".",
-   "link": "https://www.ynet.co.il/news/article/hkuagnxeqe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/BJ0ZX4lxmx/BJ0ZX4lxmx_0_146_714_402_0_medium.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-04T12:35:26+00:00",
-   "first_seen": "2026-12-04T13:00:34+00:00"
   },
   {
    "site": "Ynet",
@@ -43248,24 +43529,6 @@
    "subcategory": "כנסת וממשלה",
    "keywords": [
     "כנסת"
-   ],
-   "title": "Six former Bennett MKs secure two ministerial portfolios as Eisenkot coalition talks continue",
-   "summary": "Gadi Eisenkot faces mounting coalition challenges as six former Bennett MKs negotiate independently and haredi rabbis weigh the proposed military conscription agreement.",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917104",
-   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748399",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-04T12:14:43+00:00",
-   "first_seen": "2026-12-04T10:30:27+00:00"
-  },
-  {
-   "site": "The Jerusalem Post",
-   "category": "פוליטיקה",
-   "subcategory": "מפלגות",
-   "keywords": [
-    "יהדות התורה",
-    "ישר!"
    ],
    "title": "Six former Bennett MKs secure two ministerial portfolios as Eisenkot coalition talks continue",
    "summary": "Gadi Eisenkot faces mounting coalition challenges as six former Bennett MKs negotiate independently and haredi rabbis weigh the proposed military conscription agreement.",
@@ -45087,23 +45350,6 @@
    "itried": 0,
    "published": "2026-12-04T09:38:13+00:00",
    "first_seen": "2026-12-04T10:30:27+00:00"
-  },
-  {
-   "site": "גלובס",
-   "category": "כלכלה",
-   "subcategory": "מטבעות וסחורות",
-   "keywords": [
-    "דולר-שקל"
-   ],
-   "title": "ירידות בת\"א בהובלת מניות השבבים; השקל מאבד גובה",
-   "summary": "המסחר בת\"א נפתח גם הבוקר על רקע הדרמה הפוליטית • הבוקר ירידות חדות באסיה ובוול סטריט בעקבות חשש מהאטה בעסקי ה-AI • הדואליות חזרו לת\"א בפערי ארביטרז' מעורבים • נתוני התעסוקה של ארה\"ב שיפורסמו אחר הצהריים, צפויים להצביע על האטה בקצב יצירת המשרות • גולדמן זאקס: המשקיעים בוול…",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001566260#utm_source=RSS",
-   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1645696020/direct/IMG_20200309_140608_vvycxq.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-04T09:38:00+00:00",
-   "first_seen": "2026-12-04T08:30:28+00:00"
   },
   {
    "site": "Fortune",
@@ -49708,23 +49954,6 @@
    "first_seen": "2026-12-03T18:00:41+00:00"
   },
   {
-   "site": "וואלה",
-   "category": "פוליטיקה",
-   "subcategory": "כנסת וממשלה",
-   "keywords": [
-    "כנסת"
-   ],
-   "title": "האיש שבנט נתן לו את המפתחות למפלגה - והוביל את המהלך נגדו",
-   "summary": "האיש שהיה אמור להיות הגב של נפתלי בנט, מי שקיבל ממנו את המפתחות למפלגה והיה שותף לבניית כוחו הפוליטי, הפך לאיש המפתח במהלך נגדו. ניר נובק, איש העסקים וראש המטה של בנט, פעל מאחורי גבו במהלך שהוביל להתייצבותם של שישה מחברי הכנסת של מפלגתו נגדו.",
-   "link": "https://www.walla.co.il/news/politics/383964489",
-   "image": "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796284541628_walla-media-picture_1600x900.webp?width=500",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-03T21:27:32+00:00",
-   "first_seen": "2026-12-03T21:30:27+00:00"
-  },
-  {
    "site": "N12",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורסל",
@@ -49901,23 +50130,6 @@
    "first_seen": "2026-12-03T21:30:27+00:00"
   },
   {
-   "site": "The Times of Israel",
-   "category": "פוליטיקה",
-   "subcategory": "כנסת וממשלה",
-   "keywords": [
-    "כנסת"
-   ],
-   "title": "Eisenkot’s party said to offer key Knesset posts to UTJ in proposed coalition deal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObVZlQlFKSmFiUkR4dEtuSExac0JmZlVObDZRYWI0a3FsbDVJaEZ1M2dVMU0xMnZQSDI5Y1JPSXhCM1V1S1R3UzBfTkRuOEZDbEVveVVHV2F3QmhTS05EWVQxRWp5LWQ5LU5Qa0hpZURaMkw1N0NYMHRBM2lQbW5vZ3VmaDlGWTJPcWV3c3hOYzdhb0pXTzVKTDFob19XRmRSZ2dka09YdVA1V29kUkxsUTQzcWpsSHBDZU9UR2hfdWlsaVQzcEE?oc=5",
-   "image": "",
-   "url": "https://www.timesofisrael.com/liveblog_entry/eisenkots-party-said-to-offer-key-knesset-posts-to-utj-in-proposed-coalition-deal/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-03T21:00:47+00:00",
-   "first_seen": "2026-12-04T06:00:34+00:00"
-  },
-  {
    "site": "גלובס",
    "category": "כלכלה",
    "subcategory": "וול סטריט ושווקים",
@@ -50071,23 +50283,6 @@
    "itried": 0,
    "published": "2026-12-03T20:20:18+00:00",
    "first_seen": "2026-12-03T21:30:27+00:00"
-  },
-  {
-   "site": "הכנסת",
-   "category": "פוליטיקה",
-   "subcategory": "כנסת וממשלה",
-   "keywords": [
-    "כנסת"
-   ],
-   "title": "אתר הכנסת",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wejV0TGpSODlwY3B1RVVlOVZhbWl4akMzRlV3eXUyS1R4R2IyZjJCR2xNNUU3M2RaSGk0S0p1aGRLYW9IQ1JCTVB5TVBpOVpCT0EyVlp1LVFjLXpYeERlTzY0N0V4a3Y0ZFVNYWtvVmZzRGJvb0FES0dB?oc=5",
-   "image": "",
-   "url": "https://main.knesset.gov.il/APPS/secondaryLaw/potentialDetails/2246232",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-03T20:19:52+00:00",
-   "first_seen": "2026-12-03T22:00:31+00:00"
   },
   {
    "site": "The Guardian",
@@ -50449,23 +50644,6 @@
    "itried": 3,
    "published": "2026-12-03T19:41:15+00:00",
    "first_seen": "2026-12-03T23:00:34+00:00"
-  },
-  {
-   "site": "Barron's",
-   "category": "כלכלה",
-   "subcategory": "וול סטריט ושווקים",
-   "keywords": [
-    "דוחות רבעוניים"
-   ],
-   "title": "C3.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HT2Y4a0t5T3REbC1wNGFJT3dtNWc2QktmNm1OOE1IZTJHVWdaamEwLS1BcWlJVEtOb09TWDlVdVR6QjNtY0dWZHlnT0VRMkpWOEJMNWFZV3V4SGYzcnV5YjFqWEU1bmtVMXVIVTZMaUJ5MGcwMUlj?oc=5",
-   "image": "",
-   "url": "https://www.barrons.com/articles/c3-ai-earnings-stock-price-dbda3480",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-03T19:39:00+00:00",
-   "first_seen": "2026-12-02T23:00:35+00:00"
   },
   {
    "site": "Axios",
@@ -50863,23 +51041,6 @@
    "first_seen": "2026-12-04T18:00:41+00:00"
   },
   {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוקאפ",
-   "keywords": [
-    "יורוקאפ"
-   ],
-   "title": "LUCAS FISCHER Records | EuroCup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQelFZU21xRGI4dUJjODlNa24tOTZIeDhsdEVKNVVGWngyeWw5WDM5UzdQSzAtWVBLcGEtbUwwQUxCREU0dmlOelk0dFo5aHpLNzhiUUQ1a1pudks1eU5kZTZZZkpMcWpDN3F3Qm83V2c5dFpaQW4zNEdWWTNIU0JnaTBobW5qZEpBVE1EcTFB?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/ru/eurocup/players/lucas-fischer/014918/records/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-03T18:52:48+00:00",
-   "first_seen": "2026-12-04T02:00:34+00:00"
-  },
-  {
    "site": "Ynet",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורסל",
@@ -51104,57 +51265,6 @@
    "itried": 0,
    "published": "2026-12-03T18:18:18+00:00",
    "first_seen": "2026-12-03T18:30:31+00:00"
-  },
-  {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוקאפ",
-   "keywords": [
-    "יורוקאפ"
-   ],
-   "title": "HECTOR ALDERETE Records | EuroCup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFM2NVNzaEdDOS12WHIzRXRWUDJLX3E4cVNfYnVobnh4X2hYTVNUaWVuQnpSdURVTXJVdW9MTklPbTRiOXV6X29hMDdoTEdoVkhhVWY0UEk1TTNHX2lFSE1uS1BtRHVNbk94YjhVLW1HS1VsVmNqQzhkNUt0TFFTQjE2SHNJcDZ1bWxLaHBCRmY?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/tr/eurocup/players/hector-alderete/007723/records/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-03T18:13:15+00:00",
-   "first_seen": "2026-12-04T01:30:25+00:00"
-  },
-  {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוקאפ",
-   "keywords": [
-    "יורוקאפ"
-   ],
-   "title": "RADII CAISIN Records | EuroCup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdXZ0aVFvdHRwYnlYMnMzLVNEcXVjb3lIWkgzbExrUG9qRElSZ2pNYVY4c2lEVU9EUndLdmRwQWd5ekY3SkNYYmZUdk1aMW83am1wSzZWWi1xc1ZaeHB3czJiM0JyQ0dzZ0wxRWJkS05YQkFHWmVMZTkyd3JuV042eW1hRWF4ano5MVFkXw?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/it/eurocup/players/radii-caisin/009077/records/",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-03T18:12:32+00:00",
-   "first_seen": "2026-12-04T05:30:25+00:00"
-  },
-  {
-   "site": "EuroLeague",
-   "category": "ספורט",
-   "subcategory": "יורוקאפ",
-   "keywords": [
-    "יורוקאפ"
-   ],
-   "title": "NIKOLAY GROZEV Profile | EuroCup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYThZdzZGRElvVkFGWlo0THllZlhVRjkxR2tsc1gwc3NJWi1BdUJmTzk1NVhhQXpqZnZ6bV9qbUJpQUdXaDVLMUc5RUFaQ1U0TXJtM0ZocUk2NTlZWmQyYV9LeVU4NlhsMTJSRTQ1ZkNBY2xpSmVOUnNrNDNxVzVkQjNMVmctSVBqOUE0eDBlTQ?oc=5",
-   "image": "",
-   "url": "https://www.euroleaguebasketball.net/fr/eurocup/players/nikolay-grozev/015157/profile/",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-03T18:11:56+00:00",
-   "first_seen": "2026-12-03T23:00:34+00:00"
   },
   {
    "site": "Daily Mail",
@@ -53868,23 +53978,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-03T12:18:00+00:00",
-   "first_seen": "2026-12-03T12:30:27+00:00"
-  },
-  {
-   "site": "JDN",
-   "category": "פוליטיקה",
-   "subcategory": "חקיקה ומשפט",
-   "keywords": [
-    "בג\"ץ"
-   ],
-   "title": "סוף לעוקץ המכולות: הופסקו העברות כספי המכס לרש\"פ",
-   "summary": "בעקבות עתירות שהגישו פורום קהלת וארגון לביא, מחק בג\"ץ היום את העתירות לאחר שהמדינה עדכנה את תקנות המכס וביטלה פרצה שאפשרה העברת מיסי יבוא לרשות הפלסטינית על בסיס הצהרות יבואנים בלבד. מעתה יועברו כספים רק עבור סחורה שעברה בפועל לשטחי הרשות הפוסט סוף לעוקץ המכולות: הופסקו…",
-   "link": "https://www.jdn.co.il/economy/2778435/",
-   "image": "https://www.jdn.co.il/wp-content/uploads/2025/11/F250609YS11.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-03T12:16:55+00:00",
    "first_seen": "2026-12-03T12:30:27+00:00"
   },
   {
@@ -62462,23 +62555,6 @@
   {
    "site": "Bloomberg",
    "category": "כלכלה",
-   "subcategory": "מאקרו ישראל",
-   "keywords": [
-    "אינפלציה"
-   ],
-   "title": "Australia’s Economic Growth Misses Estimates After RBA Hikes",
-   "summary": "Australia’s economy expanded less than expected in the third quarter, signaling activity is slowing in response to the Reserve Bank’s rapid interest-rate increases to contain inflation.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-02T00:31:19+00:00",
-   "first_seen": "2026-12-02T01:00:37+00:00"
-  },
-  {
-   "site": "Bloomberg",
-   "category": "כלכלה",
    "subcategory": "סחר ומכסים",
    "keywords": [
     "יבוא"
@@ -62489,7 +62565,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-02T00:31:19+00:00",
    "first_seen": "2026-12-02T02:00:31+00:00"
   },
@@ -62577,23 +62653,6 @@
    "itried": 0,
    "published": "2026-12-01T23:00:00+00:00",
    "first_seen": "2026-12-01T23:00:37+00:00"
-  },
-  {
-   "site": "Bloomberg",
-   "category": "כלכלה",
-   "subcategory": "מאקרו ישראל",
-   "keywords": [
-    "אינפלציה"
-   ],
-   "title": "South Korea Inflation Still Sticky Even as BOK Stays Hawkish",
-   "summary": "South Korea’s inflation remained elevated in November, highlighting the challenge for policymakers seeking to rein in persistent price pressures and backing the case for the central bank to maintain its restrictive policy stance.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias",
-   "image": "",
-   "url": "",
-   "gtried": 0,
-   "itried": 3,
-   "published": "2026-12-01T23:00:00+00:00",
-   "first_seen": "2026-12-01T23:30:26+00:00"
   },
   {
    "site": "Reuters",
@@ -73254,6 +73313,23 @@
    "itried": 3,
    "published": "2026-11-29T00:16:45+00:00",
    "first_seen": "2026-11-29T02:00:35+00:00"
+  },
+  {
+   "site": "The Jerusalem Post",
+   "category": "ספורט",
+   "subcategory": "טניס",
+   "keywords": [
+    "טניס"
+   ],
+   "title": "First Arab-Jewish tennis doubles tournament debuts in Haifa, promoting unity through sports",
+   "summary": "“On our courts, Arabs and Jews play together, make friends and demonstrate that partnership is the only way forward,\" said Jane Krivine, founder of the Freddie Krivine Initiative.",
+   "link": "https://www.jpost.com/israel-news/sports/article-916400",
+   "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748307",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-11-28T22:49:39+00:00",
+   "first_seen": "2026-12-05T23:30:24+00:00"
   },
   {
    "site": "BasketNews",
