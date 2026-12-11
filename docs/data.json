@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:58:29+00:00",
+ "updated": "2026-12-11T18:00:32+00:00",
  "feeds": [
   {
    "site": "Ynet",
@@ -116,18 +116,18 @@
   {
    "site": "וואלה",
    "url": "https://rss.walla.co.il/feed/2686",
-   "ok": true,
-   "found": 30,
-   "matched": 29,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "site": "וואלה",
    "url": "https://rss.walla.co.il/feed/1?type=main",
-   "ok": true,
-   "found": 13,
-   "matched": 8,
-   "error": ""
+   "ok": false,
+   "found": 0,
+   "matched": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "site": "וואלה",
@@ -174,7 +174,7 @@
    "url": "https://www.one.co.il/rss/",
    "ok": true,
    "found": 53,
-   "matched": 22,
+   "matched": 21,
    "error": ""
   },
   {
@@ -262,7 +262,7 @@
    "url": "https://www.skysports.com/rss/11095",
    "ok": true,
    "found": 20,
-   "matched": 11,
+   "matched": 12,
    "error": ""
   },
   {
@@ -270,7 +270,7 @@
    "url": "https://www.theguardian.com/sport/rss",
    "ok": true,
    "found": 25,
-   "matched": 10,
+   "matched": 9,
    "error": ""
   },
   {
@@ -350,7 +350,7 @@
    "url": "https://sports.yahoo.com/soccer/rss/",
    "ok": true,
    "found": 50,
-   "matched": 24,
+   "matched": 23,
    "error": ""
   },
   {
@@ -358,7 +358,7 @@
    "url": "https://www.cbssports.com/rss/headlines/",
    "ok": true,
    "found": 36,
-   "matched": 11,
+   "matched": 10,
    "error": ""
   },
   {
@@ -422,7 +422,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Aisraelhayom.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 24,
+   "matched": 26,
    "error": ""
   },
   {
@@ -542,7 +542,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Agoal.com/en%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 52,
+   "matched": 51,
    "error": ""
   },
   {
@@ -612,10 +612,10 @@
   {
    "site": "Fox Sports",
    "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "ok": true,
+   "found": 19,
+   "matched": 2,
+   "error": ""
   },
   {
    "site": "NBC Sports",
@@ -629,7 +629,7 @@
    "site": "Sports Illustrated",
    "url": "https://www.si.com/feed",
    "ok": true,
-   "found": 83,
+   "found": 84,
    "matched": 6,
    "error": ""
   },
@@ -718,7 +718,7 @@
    "url": "https://news.google.com/rss/search?q=site%3A13tv.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 15,
+   "matched": 13,
    "error": ""
   },
   {
@@ -750,7 +750,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Azman.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
    "found": 100,
-   "matched": 31,
+   "matched": 30,
    "error": ""
   },
   {
@@ -788,10 +788,10 @@
   {
    "site": "ערוץ 7",
    "url": "https://www.inn.co.il/Rss.aspx",
-   "ok": false,
-   "found": 0,
-   "matched": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "ok": true,
+   "found": 10,
+   "matched": 7,
+   "error": ""
   },
   {
    "site": "כיפה",
@@ -813,8 +813,8 @@
    "site": "בחדרי חרדים",
    "url": "https://news.google.com/rss/search?q=site%3Abhol.co.il%20when%3A1d&hl=he&gl=IL&ceid=IL%3Ahe",
    "ok": true,
-   "found": 77,
-   "matched": 48,
+   "found": 76,
+   "matched": 47,
    "error": ""
   },
   {
@@ -1182,7 +1182,7 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "ok": true,
    "found": 25,
-   "matched": 12,
+   "matched": 11,
    "error": ""
   },
   {
@@ -1230,7 +1230,7 @@
    "url": "https://abcnews.go.com/abcnews/politicsheadlines",
    "ok": true,
    "found": 25,
-   "matched": 16,
+   "matched": 17,
    "error": ""
   },
   {
@@ -1534,7 +1534,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Afinance.yahoo.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 31,
+   "matched": 29,
    "error": ""
   },
   {
@@ -1542,7 +1542,7 @@
    "url": "https://news.google.com/rss/search?q=site%3Abarrons.com%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen",
    "ok": true,
    "found": 100,
-   "matched": 19,
+   "matched": 20,
    "error": ""
   },
   {
@@ -3463,6 +3463,24 @@
    "first_seen": "2026-12-11T15:30:26+00:00"
   },
   {
+   "site": "The Athletic",
+   "category": "ספורט",
+   "subcategory": "NBA",
+   "keywords": [
+    "NBA",
+    "בוסטון סלטיקס"
+   ],
+   "title": "Spurs vs. Celtics live updates: 2026 NBA Cup final score, predictions, odds and latest",
+   "summary": "Follow live coverage as San Antonio and Boston battle for the NBA Cup title, including cash prizes",
+   "link": "https://www.nytimes.com/athletic/live-blogs/spurs-vs-celtics-live-updates-score-nba-cup-2026-final-championship-result/5QGufchn5jvO/",
+   "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/5QGufchn5jvO_hPSmgWx3RFLq_1440x960.jpg",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T18:00:05+00:00",
+   "first_seen": "2026-12-11T15:30:26+00:00"
+  },
+  {
    "site": "וואלה",
    "category": "ספורט",
    "subcategory": "ליגת ווינר בכדורגל",
@@ -3478,6 +3496,58 @@
    "itried": 0,
    "published": "2026-12-11T18:00:00+00:00",
    "first_seen": "2026-12-11T15:30:26+00:00"
+  },
+  {
+   "site": "מעריב",
+   "category": "פוליטיקה",
+   "subcategory": "פוליטיקאים",
+   "keywords": [
+    "איזנקוט",
+    "נתניהו"
+   ],
+   "title": "\"הגיע הזמן, אתה לא חושב?\": טראמפ מגיב לעזיבת נתניהו",
+   "summary": "בריאיון לאקסיוס הגיב דונלד טראמפ לעזיבת נתניהו, הביע תקווה לשיפור מעמדה של ישראל תחת איזנקוט וחשף את סדר העדיפויות שלו מול הממשלה החדשה, כשברקע שאלת חידוש המלחמה באיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1397733",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1046916",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T17:58:39+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
+  },
+  {
+   "site": "מעריב",
+   "category": "פוליטיקה",
+   "subcategory": "מדיניות חוץ וביטחון",
+   "keywords": [
+    "איראן"
+   ],
+   "title": "\"הגיע הזמן, אתה לא חושב?\": טראמפ מגיב לעזיבת נתניהו",
+   "summary": "בריאיון לאקסיוס הגיב דונלד טראמפ לעזיבת נתניהו, הביע תקווה לשיפור מעמדה של ישראל תחת איזנקוט וחשף את סדר העדיפויות שלו מול הממשלה החדשה, כשברקע שאלת חידוש המלחמה באיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1397733",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1046916",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T17:58:39+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
+  },
+  {
+   "site": "מעריב",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "טראמפ"
+   ],
+   "title": "\"הגיע הזמן, אתה לא חושב?\": טראמפ מגיב לעזיבת נתניהו",
+   "summary": "בריאיון לאקסיוס הגיב דונלד טראמפ לעזיבת נתניהו, הביע תקווה לשיפור מעמדה של ישראל תחת איזנקוט וחשף את סדר העדיפויות שלו מול הממשלה החדשה, כשברקע שאלת חידוש המלחמה באיראן",
+   "link": "https://www.maariv.co.il/news/world/article-1397733",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1046916",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T17:58:39+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
   },
   {
    "site": "Financial Times",
@@ -3701,7 +3771,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:52:52+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -3718,7 +3788,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:52:51+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -3735,7 +3805,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:52:50+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -3752,7 +3822,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:52:49+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -3820,7 +3890,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:52:45+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -3872,9 +3942,31 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:51:47+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
+  },
+  {
+   "site": "The Guardian",
+   "category": "פוליטיקה",
+   "subcategory": "ארצות הברית",
+   "keywords": [
+    "הבית הלבן",
+    "הדמוקרטים (ארה\"ב)",
+    "הסנאט",
+    "הקונגרס",
+    "הרפובליקנים",
+    "טראמפ"
+   ],
+   "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
+   "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43 Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+   "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T17:49:48+00:00",
+   "first_seen": "2026-12-11T11:30:26+00:00"
   },
   {
    "site": "The Hill",
@@ -3884,7 +3976,7 @@
     "איראן"
    ],
    "title": "Jeffries says defense bill is dead this year without tough Iran limits",
-   "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Friday that any defense authorization bill must include tough new restrictions on the use of force against Iran, or it’s going nowhere in the lame duck session. “The reason why the National Defense Authorization Act is not…",
+   "summary": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Friday that any Defense authorization bill must include tough new restrictions on the use of force against Iran, or it’s going nowhere in the lame-duck session. “The reason why the National Defense Authorization Act is not…",
    "link": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/jeffrieshakeem_110926gn04_w.jpg?w=900",
    "url": "",
@@ -4020,24 +4112,6 @@
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
   {
-   "site": "The Athletic",
-   "category": "ספורט",
-   "subcategory": "NBA",
-   "keywords": [
-    "NBA",
-    "בוסטון סלטיקס"
-   ],
-   "title": "Spurs vs. Celtics live updates: 2026 NBA Cup final score, predictions, odds and latest",
-   "summary": "Follow live coverage as San Antonio and Boston battle for the NBA Cup title, including cash prizes",
-   "link": "https://www.nytimes.com/athletic/live-blogs/spurs-vs-celtics-live-updates-score-nba-cup-2026-final-championship-result/5QGufchn5jvO/",
-   "image": "https://theathletic-media-production.s3-us-west-2.amazonaws.com/5QGufchn5jvO_hPSmgWx3RFLq_1440x960.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-11T17:45:04+00:00",
-   "first_seen": "2026-12-11T15:30:26+00:00"
-  },
-  {
    "site": "Yahoo Sports",
    "category": "ספורט",
    "subcategory": "ליגת האלופות",
@@ -4103,9 +4177,26 @@
    "image": "",
    "url": "https://www.barrons.com/articles/nvidia-leasing-hardware-megaspeed-exports-219f1d1b",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:45:00+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
+  },
+  {
+   "site": "Sky Sports",
+   "category": "ספורט",
+   "subcategory": "הפרמייר ליג",
+   "keywords": [
+    "ווסטהאם"
+   ],
+   "title": "West Ham latest: Kretinsky announced as new Hammers chairman",
+   "summary": "",
+   "link": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+   "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg?20261103095817",
+   "url": "",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T17:45:00+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
   },
   {
    "site": "The Washington Times",
@@ -4120,7 +4211,7 @@
    "image": "",
    "url": "https://www.washingtontimes.com/news/2026/dec/11/senate-takes-first-step-avoid-midnight-shutdown-temporary-funding/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:44:35+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -4385,28 +4476,6 @@
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
   {
-   "site": "The Guardian",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "הבית הלבן",
-    "הדמוקרטים (ארה\"ב)",
-    "הסנאט",
-    "הקונגרס",
-    "הרפובליקנים",
-    "טראמפ"
-   ],
-   "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
-   "summary": "Hopes grow shutdown can be avoided after Republican leaders ditch plans to push through broader spending package; bill to support farmers passes House 376-43 Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-   "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-11T17:39:37+00:00",
-   "first_seen": "2026-12-11T11:30:26+00:00"
-  },
-  {
    "site": "The Hill",
    "category": "פוליטיקה",
    "subcategory": "ארצות הברית",
@@ -4438,7 +4507,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:38:09+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -4455,7 +4524,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:38:09+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -4508,7 +4577,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:37:04+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -4519,8 +4588,8 @@
    "keywords": [
     "סין"
    ],
-   "title": "Elon Musk building 64ft wall around data center campus after noise complaints – reports",
-   "summary": "Proposed wall planned to be taller than highest sections of Great Wall of China at US complex that reportedly covers more than 600 acres Elon Musk is reportedly building a 64ft wall around his sprawling datacenter campus in Mississipi and Tennessee, in an effort to minimize…",
+   "title": "Elon Musk building 64ft wall around datacenter campus after noise complaints – reports",
+   "summary": "Proposed wall planned to be taller than Great Wall of China at US complex that reportedly covers more than 600 acres Elon Musk is reportedly building a 64ft wall around his sprawling datacenter campus in Mississipi and Tennessee, in an effort to minimize the noise from the…",
    "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
    "image": "https://i.guim.co.uk/img/media/7cafd0b743f4b30a10ebf4d0d070a6882b4fc40e/670_0_6696_5357/master/6696.jpg?width=140&quality=85&auto=format&fit=max&s=e0f85d3d86aaa766ae9992e6525a7da7",
    "url": "",
@@ -4723,7 +4792,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:32:42+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -4829,7 +4898,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:30:29+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5459,7 +5528,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:19:01+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5477,7 +5546,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:19:01+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5567,7 +5636,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:16:45+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5584,7 +5653,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:16:45+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5777,7 +5846,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefaeuropaleague/video/assists/02ac-22484a37506b-20920319db9e-1000--europa-league-route-to-goal-matchday-6-assists/",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T17:12:59+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -5812,7 +5881,7 @@
    "image": "",
    "url": "https://13tv.co.il/item/news/abroad/tf2qd-905512581/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:12:10+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5830,7 +5899,7 @@
    "image": "",
    "url": "https://13tv.co.il/item/news/abroad/tf2qd-905512581/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:12:10+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -5882,7 +5951,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T17:10:32+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -6107,7 +6176,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefaeuropaleague/video/fresh-picks/02ac-22483da68554-4634f5d404c2-1000--europa-league-matchday-6-fresh-picks/",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T17:06:59+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -6347,7 +6416,7 @@
    "image": "",
    "url": "https://www.calcalist.co.il/market/article/h1quwstxmg",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T17:01:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -6381,7 +6450,7 @@
    "image": "",
    "url": "https://www.washingtontimes.com/news/2026/dec/11/democrats-get-big-win-house-advances-farm-bill/",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T17:00:38+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -6559,7 +6628,7 @@
    "image": "",
    "url": "",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T16:58:04+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -6749,7 +6818,7 @@
    "image": "",
    "url": "https://www.reuters.com/world/us/us-house-passes-five-year-farm-bill-including-food-aid-provision-backed-by-2026-12-11/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:55:04+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -7355,7 +7424,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/israelnow/article/22046309",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:44:11+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -7372,7 +7441,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/israelnow/article/22046309",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:44:11+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -7424,7 +7493,7 @@
    "image": "",
    "url": "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:43:50+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -9448,7 +9517,7 @@
    "image": "",
    "url": "https://www.reuters.com/world/us-senate-democrats-probe-trump-use-300-million-tiktok-settlement-arch-2026-12-11/",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:10:18+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -9534,7 +9603,7 @@
    "image": "",
    "url": "https://www.reuters.com/world/us/trump-loyalist-laura-loomer-escalates-attacks-vance-he-eyes-white-house-run-2026-12-11/",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:08:32+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -9691,7 +9760,7 @@
    "image": "",
    "url": "https://www.reuters.com/world/home-ransacked-by-israeli-settlers-palestinian-hopes-eisenkot-will-be-good-his-2026-12-11/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T16:03:31+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -10152,7 +10221,7 @@
    "image": "",
    "url": "https://apnews.com/article/congress-farm-bill-snap-ethanol-776d9ada83725235ce650b4cb83e5e43",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T15:55:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -10936,7 +11005,7 @@
    "image": "",
    "url": "https://www.bizportal.co.il/wallstreet/news/article/20052560",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T15:40:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -12169,7 +12238,7 @@
     "טורקיה"
    ],
    "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
-   "summary": "Food producers express dismay as price war means some ingredients are sold at less than cost of production Business live – latest updates Supermarkets have slashed the cost of the traditional main Christmas meal to just over £1 a head, but the aggressive discounting has been…",
+   "summary": "Food producers express dismay as price war means some ingredients are sold at less than cost of production Supermarkets have slashed the cost of the traditional main Christmas meal to just over £1 a head, but the aggressive discounting has been described as a “race to the…",
    "link": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi",
    "image": "https://i.guim.co.uk/img/media/11012baa40b4074145a3efe53f482bb0448c3b07/999_0_6142_4912/master/6142.jpg?width=140&quality=85&auto=format&fit=max&s=95e00b7fb634bab517f8f59856d66822",
    "url": "",
@@ -12644,25 +12713,6 @@
    "gtried": 0,
    "itried": 0,
    "published": "2026-12-11T15:13:00+00:00",
-   "first_seen": "2026-12-11T15:30:26+00:00"
-  },
-  {
-   "site": "The Hill",
-   "category": "פוליטיקה",
-   "subcategory": "ארצות הברית",
-   "keywords": [
-    "בחירות האמצע",
-    "הרפובליקנים",
-    "טראמפ"
-   ],
-   "title": "Trump approval slips to new low: Survey",
-   "summary": "President Trump earned a 35 percent job approval rating in the latest Emerson College Poll, marking his lowest approval levels ever measured by the polling firm while the president was in office. The president’s approval dipped from 37 percent in November following a blowout…",
-   "link": "https://thehill.com/homenews/administration/6274301-trump-job-approval-rating-emerson/",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341731869654-e1796674951975.jpg?w=900",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-11T15:12:53+00:00",
    "first_seen": "2026-12-11T15:30:26+00:00"
   },
   {
@@ -14156,7 +14206,7 @@
    "image": "",
    "url": "https://www.timesofisrael.com/liberman-renews-administrative-detention-for-extremist-jews-to-tackle-settler-violence/",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T14:38:04+00:00",
    "first_seen": "2026-12-11T17:58:29+00:00"
   },
@@ -16684,7 +16734,7 @@
    "image": "",
    "url": "https://www.calcalist.co.il/local_news/article/r1aagsmrzg",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T13:47:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -17965,7 +18015,7 @@
    "image": "",
    "url": "https://www.bizportal.co.il/globalmarkets/news/article/20052551",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T13:17:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -18629,24 +18679,6 @@
    "itried": 0,
    "published": "2026-12-11T13:00:00+00:00",
    "first_seen": "2026-12-11T13:30:28+00:00"
-  },
-  {
-   "site": "מעריב",
-   "category": "פוליטיקה",
-   "subcategory": "פוליטיקאים",
-   "keywords": [
-    "איזנקוט",
-    "נתניהו"
-   ],
-   "title": "אנשי המפתח של נתניהו לשעבר והאיש שעבד עם אוריך: הכוורת של איזנקוט",
-   "summary": "אנשי אמונו מהצבא, בכירים שעבדו בעבר לצד נתניהו, כלכלנים ומשפטנים: עם כניסתו ללשכת ראש הממשלה, גדי איזנקוט מגבש את הצוות שילווה אותו בניהול המדינה",
-   "link": "https://www.maariv.co.il/news/politics/article-1397665",
-   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_675,w_1200/1172163",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-11T12:59:10+00:00",
-   "first_seen": "2026-12-11T13:00:31+00:00"
   },
   {
    "site": "Bloomberg",
@@ -20094,7 +20126,7 @@
    "image": "",
    "url": "https://www.barrons.com/articles/s-p-500-futures-up-in-premarket-trading-healthequity-maase-lead-000dd798",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T12:30:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -21432,24 +21464,6 @@
    "first_seen": "2026-12-11T12:30:26+00:00"
   },
   {
-   "site": "Football365",
-   "category": "ספורט",
-   "subcategory": "הפרמייר ליג",
-   "keywords": [
-    "העברות וחוזים",
-    "ליברפול"
-   ],
-   "title": "Man Utd star wants shock move to Liverpool as INEOS refuse to block transfer - 'things could accelerate'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdnF3QWN0UTZZd2pTZ3BkOVgyQXBTWVFxSFoxMkhNaXlsYVZOWm84YWVkWTM4N3h1SmIxaXVYaGgyMURGRUVjQVh6cEtzWHNxNFhlMVV2b0xkWlBiMV9MN1dIRlpsS1hlWm1CVlZueE01Um1WVVQyNmQ0bjhRSlhVZks2TFdkM1kta3JNRFMwb2UtZzZpNVRZZWwwZWVsNU9kdXc?oc=5",
-   "image": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/01115647/Lisandro-Martinez-and-Bruno-Fernandes-Man-Utd-F365.jpg",
-   "url": "https://www.football365.com/news/man-utd-star-wants-shock-move-liverpool-ineos-refuse-block-transfer",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-11T11:56:43+00:00",
-   "first_seen": "2026-12-11T17:58:29+00:00"
-  },
-  {
    "site": "דה מרקר",
    "category": "כלכלה",
    "subcategory": "עבודה ושכר",
@@ -22138,7 +22152,7 @@
    "image": "",
    "url": "https://basketnews.com/?lang=en",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T11:33:47+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -22727,7 +22741,7 @@
    "image": "",
    "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121126/card/oil-prices-sink-sending-chevron-and-exxon-stocks-lower-BWzkfW1kEa3rFri5OWGu",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T11:18:00+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -22744,7 +22758,7 @@
    "image": "",
    "url": "https://staging.euroleaguebasketball.net/el/euroleague/game-center/",
    "gtried": 1,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-11T11:16:07+00:00",
    "first_seen": "2026-12-11T17:00:32+00:00"
   },
@@ -24680,7 +24694,7 @@
    "image": "",
    "url": "https://main.knesset.gov.il/apps/legislation/main/bills/570153",
    "gtried": 1,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-11T10:12:10+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -29484,23 +29498,6 @@
    "first_seen": "2026-12-11T08:30:25+00:00"
   },
   {
-   "site": "AP",
-   "category": "פוליטיקה",
-   "subcategory": "מדיניות חוץ וביטחון",
-   "keywords": [
-    "איראן"
-   ],
-   "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT0drbm9DLUcxa3l4MU1VTTlFYk5KQzhOYlNxM2xkV3A1MU1CZDF5ZkVTdXMxeFBYRXpxMGlmNFhmMmZlSVl0a0FTdksyT3J0RUtBVThad09TX3pTQ0JKXy12YnJyNG56LXhyNlZfbUNlR2xmZ0Y1ZHRXSUwwRTNBQ1BtLTBwVWFDQ2RhbXR1dnRKU2xwSmN0bHpwX0dqSXVwaHU3Nw?oc=5",
-   "image": "",
-   "url": "https://apnews.com/article/ndaa-defense-budget-military-trump-hegseth-b49a62fa840d3f07852ac4d8a1e23993",
-   "gtried": 1,
-   "itried": 3,
-   "published": "2026-12-11T07:11:00+00:00",
-   "first_seen": "2026-12-11T01:30:27+00:00"
-  },
-  {
    "site": "Investing.com",
    "category": "כלכלה",
    "subcategory": "מאקרו ישראל",
@@ -30646,6 +30643,45 @@
    "itried": 0,
    "published": "2026-12-11T05:28:41+00:00",
    "first_seen": "2026-12-11T07:00:30+00:00"
+  },
+  {
+   "site": "ספורט 1",
+   "category": "ספורט",
+   "subcategory": "יורוליג",
+   "keywords": [
+    "הפועל תל אביב",
+    "יורוליג",
+    "מכבי תל אביב",
+    "תוצאות"
+   ],
+   "title": "חנוכת בית: מכבי ת\"א ניצחה את הפועל ת\"א גם ביורוליג",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hYUpwUnNvWDYzWnE2TkRDYU1yMnEyelZ5dFRiVzNUSGpDdFY2YjVVNTVDMUIwTWRVdXpDOHZaM09HUktVZkVDYXRpcmZXZkVMRUliWldtUzBwT2FxZDA3YVlmVTlLZ3ljb2FCQTBB?oc=5",
+   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1292900",
+   "url": "https://sport1.maariv.co.il/world-basketball/article/1996037/",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T05:27:26+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
+  },
+  {
+   "site": "ספורט 1",
+   "category": "ספורט",
+   "subcategory": "ליגת ווינר בכדורסל",
+   "keywords": [
+    "הפועל תל אביב",
+    "מכבי תל אביב",
+    "תוצאות"
+   ],
+   "title": "חנוכת בית: מכבי ת\"א ניצחה את הפועל ת\"א גם ביורוליג",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hYUpwUnNvWDYzWnE2TkRDYU1yMnEyelZ5dFRiVzNUSGpDdFY2YjVVNTVDMUIwTWRVdXpDOHZaM09HUktVZkVDYXRpcmZXZkVMRUliWldtUzBwT2FxZDA3YVlmVTlLZ3ljb2FCQTBB?oc=5",
+   "image": "https://sport1images.maariv.co.il/image/upload/f_auto,fl_lossy,c_thumb,g_north,w_1200,h_630/1292900",
+   "url": "https://sport1.maariv.co.il/world-basketball/article/1996037/",
+   "gtried": 0,
+   "itried": 0,
+   "published": "2026-12-11T05:27:26+00:00",
+   "first_seen": "2026-12-11T18:00:32+00:00"
   },
   {
    "site": "UEFA.com",
@@ -33785,7 +33821,7 @@
    "image": "",
    "url": "https://www.uefa.com/uefaeuropaleague/video/highlights/02ac-2246a9fac559-90535912d734-1000--europa-league-highlights-h-beer-sheva-1-5-juventus/",
    "gtried": 0,
-   "itried": 2,
+   "itried": 3,
    "published": "2026-12-10T23:16:31+00:00",
    "first_seen": "2026-12-11T17:30:26+00:00"
   },
@@ -51127,7 +51163,7 @@
    "image": "",
    "url": "https://www.bizportal.co.il/capitalmarket/news/article/20052385",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-10T02:46:00+00:00",
    "first_seen": "2026-12-10T09:00:33+00:00"
   },
@@ -51144,7 +51180,7 @@
    "image": "",
    "url": "https://www.bizportal.co.il/capitalmarket/news/article/20052385",
    "gtried": 0,
-   "itried": 1,
+   "itried": 2,
    "published": "2026-12-10T02:46:00+00:00",
    "first_seen": "2026-12-10T15:30:27+00:00"
   },
@@ -54735,23 +54771,6 @@
    "itried": 3,
    "published": "2026-12-09T16:33:55+00:00",
    "first_seen": "2026-12-09T22:00:31+00:00"
-  },
-  {
-   "site": "Eurohoops",
-   "category": "ספורט",
-   "subcategory": "יורוליג",
-   "keywords": [
-    "יורוליג"
-   ],
-   "title": "Crvena Zvezda without Butler and Kramer against Valencia",
-   "summary": "Ibon Navarro confirmed two absences, while Chris Jones is back and Nick Weiler-Babb is recovering from a virus The post Crvena Zvezda without Butler and Kramer against Valencia appeared first on Eurohoops .",
-   "link": "https://www.eurohoops.net/en/euroleague/2046927/crvena-zvezda-without-butler-and-kramer-against-valencia/",
-   "image": "https://images.eurohoops.net/2026/12/6662fc7c-batler.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-09T16:29:09+00:00",
-   "first_seen": "2026-12-09T16:30:29+00:00"
   },
   {
    "site": "CBS Sports",
@@ -65245,23 +65264,6 @@
    "itried": 0,
    "published": "2026-12-07T22:00:00+00:00",
    "first_seen": "2026-12-07T23:30:26+00:00"
-  },
-  {
-   "site": "וואלה",
-   "category": "ספורט",
-   "subcategory": "ליגת ווינר בכדורסל",
-   "keywords": [
-    "מכבי תל אביב"
-   ],
-   "title": "חי מליגת העל: מכבי אשדוד - מכבי תל אביב 18:14 (רבע 1)",
-   "summary": "בצל המאזן העגום ביורוליג, האלופה מחפשת המשכיות ופתיחה מוצלחת לרצף משחקי החוץ. בעיית שעונים דחתה את הפתיחה",
-   "link": "https://sports.walla.co.il/item/3878789",
-   "image": "https://images.wcdn.co.il/f_auto,q_auto,w_300/4/0/0/9/4009012-46.jpg",
-   "url": "",
-   "gtried": 0,
-   "itried": 0,
-   "published": "2026-12-07T21:55:00+00:00",
-   "first_seen": "2026-12-07T19:33:37+00:00"
   },
   {
    "site": "חדשות מקומיות",
